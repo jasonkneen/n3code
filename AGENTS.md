@@ -82,6 +82,11 @@ See [00_development.md](docs/operations/00_development.md) for setup, ports, see
 - Proof of a fix is not automatically a permanent test: commit a new test only when it clears the keep bar in [15_testing.md](docs/internals/15_testing.md) (zero new tests is valid, and almost never add a new standalone test file for a single bug fix). Follow [15_testing.md](docs/internals/15_testing.md) for draining async work (no sleeps/polling), web browser tests (`await using screen = await render(...)`), and real-app [Scenarios](docs/internals/15_testing.md#scenarios) (`vp run scenarios:prove`).
 - Give user-visible frontend changes one integrated pass in a real client: `test-t3-app` for web, `test-t3-mobile` for mobile (primary agent only; subagents do not launch dev servers). Inspect the rendered result and walk the flow as a user using the feature—checking layout, visual hierarchy, and ergonomics—and fix anything rough until you are satisfied before handing back. Use the free `Replay (dev)` provider unless the change depends on a real provider (then pick its cheapest model, e.g. Haiku or Luna). On mobile, run `vp run mobile:install <ios|android> [device-id]` before Metro rather than rebuilding from scratch.
 
+## N3 native macOS nightlies
+
+- For a requested release, read the [N3 nightly runbook](docs/operations/03_release.md#n3-code-native-macos-nightly) and run `vp run nightly` from a clean `n3-code` checkout on Apple Silicon. This merges upstream main, bumps the version, builds, commits, pushes the branch and tag, and publishes a GitHub prerelease. Use the native workflow instead of the upstream Electron release jobs.
+- For verification alone, run `vp run release:n3`. Review any failed checks before considering `--allow-check-failures`. Confirm the remote tag and uploaded checksums before reporting success.
+
 ## Evals
 
 `evals/` checks how real models behave with N3 Code's model-facing text: agent instructions, MCP tool descriptions and schemas, and generated titles. Before changing that text, read [evals/README.md](evals/README.md) and run the evals it names. When fixing a model behavior bug, add a case that fails before the fix.

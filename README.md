@@ -128,6 +128,10 @@ node apps/server/scripts/build-native.mjs
 
 This produces a signed standalone `apps/desktop/dist/N3Code.app`.
 
+### Publish a native macOS nightly
+
+From a clean `n3-code` checkout, run **`vp run nightly`** to sync upstream, build, tag, push and publish a GitHub prerelease. Use `vp run release:n3` to verify existing artifacts locally. See the [nightly runbook](docs/operations/03_release.md#n3-code-native-macos-nightly) for prerequisites and recovery.
+
 ### Sign in to an agent
 
 N3 Code needs at least one agent installed and signed in — for example [Claude Code](https://claude.com/product/claude-code) (`claude auth login`) or [Codex CLI](https://developers.openai.com/codex/cli) (`codex login`), or any agent from the [ACP Registry](./docs/user/providers-acp.md).

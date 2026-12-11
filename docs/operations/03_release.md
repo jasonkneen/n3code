@@ -1,5 +1,26 @@
 # Release Runbook
 
+## N3 Code native macOS nightly
+
+```bash
+vp run nightly
+```
+
+This local script is equivalent to `vp run release:n3 --publish`. Run it from a clean `n3-code` checkout on an Apple Silicon Mac with the N3 HTTPS origin, authenticated GitHub CLI, Xcode tools, Vite+, scriptc, dpty and libnode.137.dylib (see `apps/desktop/scripts/bundle-macos.mjs` for lookup paths). Install dependencies with `vp i` first.
+
+The command incorporates origin/n3-code and upstream main. Resolve and commit merge conflicts before rerunning. A tagged, unchanged HEAD is skipped. New builds use the UTC date and increment the fork's own nightly counter. The server build includes the web client. The command verifies the ad-hoc signed app, DMG and checksums, pushes the branch and fork tag atomically, then creates a GitHub prerelease with DMG, ZIP and SHA-256 files. There is no notarization or npm publication.
+
+Use `vp run release:n3` to verify existing local artifacts without publishing. If the changed-file checks fail, inspect the diagnostics before deciding whether to rerun with `vp run nightly --allow-check-failures`. That option leaves native build and artifact checks enabled. If uploading fails after push, inspect the release for the pushed tag and finish uploading the matching files from `apps/desktop/dist` to that tag.
+
+Confirm the release tag points to the pushed commit and compare the GitHub asset digests with the local files. Replace `TAG` with the fork tag printed by Git, in the form `v<version>-n3.1`.
+
+```bash
+git ls-remote origin refs/heads/n3-code 'refs/tags/TAG^{}'
+gh release view TAG -R jasonkneen/n3code --json assets --jq '.assets[] | [.name, .digest]'
+```
+
+## Upstream release automation
+
 Unified release workflow: `.github/workflows/release.yml`. Beta is a product label, not a release channel—channels remain `stable` and `nightly` (plus `preview` for maintainer test builds).
 
 ## Channels and triggers
@@ -67,11 +88,3 @@ Set secrets `AZURE_TENANT_ID`, `AZURE_CLIENT_ID`, `AZURE_CLIENT_SECRET`, `AZURE_
 2. Dispatch **Release** on `main` with `channel=stable` (leave `version` blank unless overriding the nightly's base version).
 3. Confirm `Resolve release commit` matches the verified nightly, then verify `release` → `publish_cli` → `deploy_web` all succeed.
 4. Smoke-test the published artifacts.
-
-## N3 Code native macOS nightly
-
-Run `vp run release:n3 --publish` from a clean `n3-code` checkout on an Apple Silicon Mac with the N3 HTTPS origin, authenticated GitHub CLI, Xcode tools, Vite+, scriptc, dpty and libnode.137.dylib (see `apps/desktop/scripts/bundle-macos.mjs` for lookup paths). Install dependencies with `vp i` first.
-
-The command incorporates origin/n3-code and upstream main. Resolve and commit merge conflicts before rerunning. A tagged, unchanged HEAD is skipped. New builds use the UTC date and increment the fork's own nightly counter. The server build includes the web client. The command verifies the ad-hoc signed app, DMG and checksums, pushes the branch and fork tag atomically, then creates a GitHub prerelease with DMG, ZIP and SHA-256 files. There is no notarization or npm publication.
-
-Use `vp run release:n3` to verify existing local artifacts without publishing. If the changed-file checks fail, inspect the diagnostics before deciding whether to rerun with `--publish --allow-check-failures`. That option leaves native build and artifact checks enabled. If uploading fails after push, inspect the release for the pushed tag and finish uploading the matching files from `apps/desktop/dist` to that tag.
