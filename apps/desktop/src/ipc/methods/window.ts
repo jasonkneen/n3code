@@ -482,6 +482,44 @@ export const readMedia = DesktopIpc.makeIpcMethod({
           return { status: response.status, mimeType, data: new Uint8Array() };
         }
         // The whole body crosses IPC, so stop before a huge file can exhaust main-process memory.
+        const contentLengthHeader = response.headers.get("content-length");
+        const contentLength =
+          contentLengthHeader !== null ? Number.parseInt(contentLengthHeader, 10) : Number.NaN;
+        if (Number.isFinite(contentLength) && contentLength > READ_MEDIA_MAX_BYTES) {
+          await response.body.cancel();
+          return { status: 413, mimeType, data: new Uint8Array() };
+        }
+        if (Number.isFinite(contentLength) && contentLength > 0) {
+          const out = Buffer.allocUnsafe(contentLength);
+          let offset = 0;
+          for await (const chunk of response.body) {
+            if (offset + chunk.byteLength > READ_MEDIA_MAX_BYTES) {
+              return { status: 413, mimeType, data: new Uint8Array() };
+            }
+            if (offset + chunk.byteLength <= out.byteLength) {
+              out.set(chunk, offset);
+              offset += chunk.byteLength;
+            } else {
+              const chunks: Uint8Array[] = [out.subarray(0, offset), chunk];
+              let size = offset + chunk.byteLength;
+              for await (const rest of response.body) {
+                size += rest.byteLength;
+                if (size > READ_MEDIA_MAX_BYTES) {
+                  return { status: 413, mimeType, data: new Uint8Array() };
+                }
+                chunks.push(rest);
+              }
+              const combined = Buffer.concat(chunks, size);
+              chunks.length = 0;
+              return { status: response.status, mimeType, data: combined };
+            }
+          }
+          return {
+            status: response.status,
+            mimeType,
+            data: offset === out.byteLength ? out : out.subarray(0, offset),
+          };
+        }
         const chunks: Uint8Array[] = [];
         let size = 0;
         for await (const chunk of response.body) {
@@ -491,7 +529,9 @@ export const readMedia = DesktopIpc.makeIpcMethod({
           }
           chunks.push(chunk);
         }
-        return { status: response.status, mimeType, data: Buffer.concat(chunks) };
+        const data = chunks.length === 1 ? chunks[0]! : Buffer.concat(chunks, size);
+        chunks.length = 0;
+        return { status: response.status, mimeType, data };
       },
       catch: (cause) => new MediaReadError({ message: "Could not read media.", cause }),
     }).pipe(Effect.orElseSucceed(() => null));
@@ -506,7 +546,7 @@ export const writeClipboardPng = DesktopIpc.makeIpcMethod({
     yield* Effect.promise(() =>
       Electron.clipboard.write([
         new Electron.ClipboardItem({
-          "image/png": new Blob([Uint8Array.from(png)], { type: "image/png" }),
+          "image/png": new Blob([new Uint8Array(png.buffer, png.byteOffset, png.byteLength)], { type: "image/png" }),
         }),
       ]),
     );

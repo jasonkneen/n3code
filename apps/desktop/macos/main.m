@@ -6,6 +6,7 @@
  * browser previews and native macOS menus/dialogs. */
 
 #import <Cocoa/Cocoa.h>
+#import <ImageIO/ImageIO.h>
 #import <QuartzCore/QuartzCore.h>
 #import <Security/Security.h>
 #import <WebKit/WebKit.h>
@@ -396,7 +397,7 @@ static NSData *pngDataFlattenedOntoWhite(NSImage *image, NSUInteger *outW, NSUIn
   CGColorSpaceRef cs = CGColorSpaceCreateDeviceRGB();
   CGContextRef ctx = CGBitmapContextCreate(
       NULL, w, h, 8, w * 4, cs,
-      kCGImageAlphaPremultipliedLast | kCGBitmapByteOrder32Big);
+      kCGImageAlphaNoneSkipLast | kCGBitmapByteOrder32Big);
   CGColorSpaceRelease(cs);
   if (!ctx) return nil;
 
@@ -407,11 +408,20 @@ static NSData *pngDataFlattenedOntoWhite(NSImage *image, NSUInteger *outW, NSUIn
   CGContextRelease(ctx);
   if (!flat) return nil;
 
-  NSBitmapImageRep *rep = [[NSBitmapImageRep alloc] initWithCGImage:flat];
+  NSMutableData *png = [NSMutableData data];
+  CGImageDestinationRef dest =
+      CGImageDestinationCreateWithData((__bridge CFMutableDataRef)png, CFSTR("public.png"), 1, NULL);
+  BOOL ok = NO;
+  if (dest) {
+    CGImageDestinationAddImage(dest, flat, NULL);
+    ok = CGImageDestinationFinalize(dest);
+    CFRelease(dest);
+  }
   CGImageRelease(flat);
+  if (!ok || png.length == 0) return nil;
   if (outW) *outW = (NSUInteger)w;
   if (outH) *outH = (NSUInteger)h;
-  return [rep representationUsingType:NSBitmapImageFileTypePNG properties:@{}];
+  return png;
 }
 
 /* ── Child WKWebView Container Record ───────────────────────────────────── */
@@ -562,7 +572,7 @@ static NSString *mimeTypeForExtension(NSString *ext) {
     }
   }
 
-  NSData *body = resolvedPath ? [NSData dataWithContentsOfFile:resolvedPath] : nil;
+  NSData *body = resolvedPath ? [NSData dataWithContentsOfFile:resolvedPath options:NSDataReadingMappedIfSafe error:nil] : nil;
   if (!body) {
     NSHTTPURLResponse *resp = [[NSHTTPURLResponse alloc] initWithURL:reqUrl
                                                           statusCode:404
@@ -2016,7 +2026,7 @@ static NSString *mimeTypeForExtension(NSString *ext) {
     @"    var arr = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes || []);\n"
     @"    var chunks = [];\n"
     @"    for (var i = 0; i < arr.length; i += 8192) {\n"
-    @"      chunks.push(String.fromCharCode.apply(null, Array.prototype.slice.call(arr, i, i + 8192)));\n"
+    @"      chunks.push(String.fromCharCode.apply(null, arr.subarray(i, i + 8192)));\n"
     @"    }\n"
     @"    return btoa(chunks.join(''));\n"
     @"  }\n"
@@ -2567,6 +2577,10 @@ static NSString *mimeTypeForExtension(NSString *ext) {
 
 - (void)webView:(WKWebView *)webView didStartProvisionalNavigation:(WKNavigation *)navigation {
   (void)navigation;
+  if (webView == self.webView) {
+    [self teardownAllChildWebViews];
+    return;
+  }
   NSString *wvId = [self idForChildWebView:webView];
   if (wvId) {
     [self cancelPendingPickForTab:wvId sendCancel:NO];
@@ -2661,6 +2675,14 @@ static NSString *mimeTypeForExtension(NSString *ext) {
   fprintf(stderr, "[t3-webview] webContentProcessDidTerminate (main=%d)\n",
           webView == self.webView ? 1 : 0);
   fflush(stderr);
+  if (webView == self.webView) {
+    [self teardownAllChildWebViews];
+  } else {
+    NSString *wvId = [self idForChildWebView:webView];
+    if (wvId) {
+      [self unmaterializeChildWebView:wvId];
+    }
+  }
 }
 
 - (void)webView:(WKWebView *)webView
@@ -2749,9 +2771,17 @@ static const NSUInteger kMaxLiveChildWebViews = 4;
 }
 
 /** Tears down the live WKWebView but keeps the record (parked URL/zoom/colorScheme) for reopening. */
+- (void)teardownAllChildWebViews {
+  NSArray<NSString *> *allIds = [self.childWebViews.allKeys copy];
+  for (NSString *wvId in allIds) {
+    [self closeChildWebView:wvId];
+  }
+}
+
 - (void)unmaterializeChildWebView:(NSString *)wvId {
   ChildWebViewRecord *rec = self.childWebViews[wvId];
   if (!rec || !rec.webView) return;
+  [self cancelPendingPickForTab:wvId sendCancel:NO];
   rec.parkedURL = rec.webView.URL.absoluteString ?: rec.parkedURL;
   rec.zoomFactor = rec.webView.pageZoom;
   [self teardownChildWebView:rec.webView];
@@ -2805,6 +2835,7 @@ static const NSUInteger kMaxLiveChildWebViews = 4;
         NSURL *target = [NSURL URLWithString:urlStr];
         if (target) [rec.webView loadRequest:[NSURLRequest requestWithURL:target]];
       }
+      [self evictLeastRecentlyActiveHiddenChildWebViewsExcept:nil];
     }
     return;
   }
@@ -2864,6 +2895,7 @@ static const NSUInteger kMaxLiveChildWebViews = 4;
       rec.container.hidden = !vis;
       [CATransaction commit];
       [self setChildWebView:rec.webView mediaPlaybackSuspended:!vis];
+      if (!vis) [self evictLeastRecentlyActiveHiddenChildWebViewsExcept:nil];
     }
     if (vis) rec.lastActiveAt = CFAbsoluteTimeGetCurrent();
   } else if ([action isEqualToString:@"zoom"]) {
@@ -3022,41 +3054,43 @@ static const NSUInteger kMaxLiveChildWebViews = 4;
 
     [child takeSnapshotWithConfiguration:snapCfg
                        completionHandler:^(NSImage *snapshotImage, NSError *error) {
-                         [self sendToChild:tabId channel:@"preview:annotation-captured" args:@[]];
-                         NSMutableDictionary *mutablePayload = [payload mutableCopy];
-                         NSUInteger imgW = 0, imgH = 0;
-                         NSData *png = (!error && snapshotImage)
-                             ? pngDataFlattenedOntoWhite(snapshotImage, &imgW, &imgH)
-                             : nil;
-                         if (png.length > 0) {
-                           NSString *dataUrl = [NSString stringWithFormat:@"data:image/png;base64,%@",
-                                                [png base64EncodedStringWithOptions:0]];
-                           mutablePayload[@"screenshot"] = @{
-                             @"dataUrl": dataUrl,
-                             @"width": @(imgW),
-                             @"height": @(imgH),
-                             @"cropRect": @{
-                               @"x": @(cropRect.origin.x),
-                               @"y": @(cropRect.origin.y),
-                               @"width": @(cropRect.size.width),
-                               @"height": @(cropRect.size.height),
-                             },
-                           };
-                           [self sendReply:@{
-                             @"id": reqId,
-                             @"ok": @YES,
-                             @"result": @{ @"annotation": mutablePayload, @"submission": submission },
-                           }];
-                         } else {
-                           [self sendReply:@{
-                             @"id": reqId,
-                             @"ok": @YES,
-                             @"result": @{
-                               @"annotation": mutablePayload,
-                               @"submission": submission,
-                               @"screenshotFailed": @YES,
-                             },
-                           }];
+                         @autoreleasepool {
+                           [self sendToChild:tabId channel:@"preview:annotation-captured" args:@[]];
+                           NSMutableDictionary *mutablePayload = [payload mutableCopy];
+                           NSUInteger imgW = 0, imgH = 0;
+                           NSData *png = (!error && snapshotImage)
+                               ? pngDataFlattenedOntoWhite(snapshotImage, &imgW, &imgH)
+                               : nil;
+                           if (png.length > 0) {
+                             NSString *dataUrl = [NSString stringWithFormat:@"data:image/png;base64,%@",
+                                                  [png base64EncodedStringWithOptions:0]];
+                             mutablePayload[@"screenshot"] = @{
+                               @"dataUrl": dataUrl,
+                               @"width": @(imgW),
+                               @"height": @(imgH),
+                               @"cropRect": @{
+                                 @"x": @(cropRect.origin.x),
+                                 @"y": @(cropRect.origin.y),
+                                 @"width": @(cropRect.size.width),
+                                 @"height": @(cropRect.size.height),
+                               },
+                             };
+                             [self sendReply:@{
+                               @"id": reqId,
+                               @"ok": @YES,
+                               @"result": @{ @"annotation": mutablePayload, @"submission": submission },
+                             }];
+                           } else {
+                             [self sendReply:@{
+                               @"id": reqId,
+                               @"ok": @YES,
+                               @"result": @{
+                                 @"annotation": mutablePayload,
+                                 @"submission": submission,
+                                 @"screenshotFailed": @YES,
+                               },
+                             }];
+                           }
                          }
                        }];
   }
@@ -3065,11 +3099,21 @@ static const NSUInteger kMaxLiveChildWebViews = 4;
 /* ── IPC Message Handler ────────────────────────────────────────────────── */
 
 - (void)sendReply:(NSDictionary *)reply {
-  NSData *replyData = [NSJSONSerialization dataWithJSONObject:reply options:0 error:nil];
-  if (!replyData) return;
-  NSString *replyJson = [[NSString alloc] initWithData:replyData encoding:NSUTF8StringEncoding];
-  NSString *js = [NSString stringWithFormat:@"window.__scriptcNativeReply(%@);", replyJson];
-  [self.webView evaluateJavaScript:js completionHandler:nil];
+  @autoreleasepool {
+    if (@available(macOS 11.0, *)) {
+      [self.webView callAsyncJavaScript:@"window.__scriptcNativeReply(msg);"
+                              arguments:@{ @"msg": reply ?: @{} }
+                                inFrame:nil
+                         inContentWorld:[WKContentWorld pageWorld]
+                      completionHandler:nil];
+      return;
+    }
+    NSData *replyData = [NSJSONSerialization dataWithJSONObject:reply options:0 error:nil];
+    if (!replyData) return;
+    NSString *replyJson = [[NSString alloc] initWithData:replyData encoding:NSUTF8StringEncoding];
+    NSString *js = [NSString stringWithFormat:@"window.__scriptcNativeReply(%@);", replyJson];
+    [self.webView evaluateJavaScript:js completionHandler:nil];
+  }
 }
 
 - (void)userContentController:(WKUserContentController *)userContentController
@@ -3340,58 +3384,83 @@ static const NSUInteger kMaxLiveChildWebViews = 4;
     }
     [rec.webView takeSnapshotWithConfiguration:nil
                              completionHandler:^(NSImage *image, NSError *error) {
-                               NSUInteger w = 0, h = 0;
-                               NSData *png = (!error && image)
-                                   ? pngDataFlattenedOntoWhite(image, &w, &h)
-                                   : nil;
-                               if (png.length == 0) {
-                                 reply[@"ok"] = @NO;
-                                 reply[@"error"] = error.localizedDescription ?: @"Snapshot failed";
+                               @autoreleasepool {
+                                 NSUInteger w = 0, h = 0;
+                                 NSData *png = (!error && image)
+                                     ? pngDataFlattenedOntoWhite(image, &w, &h)
+                                     : nil;
+                                 if (png.length == 0) {
+                                   reply[@"ok"] = @NO;
+                                   reply[@"error"] = error.localizedDescription ?: @"Snapshot failed";
+                                   [self sendReply:reply];
+                                   return;
+                                 }
+                                 NSString *artDir = [self.t3HomeDir stringByAppendingPathComponent:@"preview-artifacts"];
+                                 [[NSFileManager defaultManager] createDirectoryAtPath:artDir
+                                                           withIntermediateDirectories:YES
+                                                                            attributes:nil
+                                                                                 error:nil];
+                                 NSString *artId = [[NSUUID UUID] UUIDString].lowercaseString;
+                                 NSString *filePath = [artDir stringByAppendingPathComponent:
+                                     [NSString stringWithFormat:@"%@.png", artId]];
+                                 [png writeToFile:filePath atomically:YES];
+                                 self.artifactPaths[artId] = filePath;
+                                 [self.artifactOrder addObject:artId];
+                                 [self evictOldPreviewArtifacts];
+                                 NSISO8601DateFormatter *iso = [[NSISO8601DateFormatter alloc] init];
+                                 reply[@"result"] = @{
+                                   @"id": artId,
+                                   @"tabId": tabId,
+                                   @"path": filePath,
+                                   @"mimeType": @"image/png",
+                                   @"sizeBytes": @(png.length),
+                                   @"createdAt": [iso stringFromDate:[NSDate date]],
+                                 };
                                  [self sendReply:reply];
-                                 return;
                                }
-                               NSString *artDir = [self.t3HomeDir stringByAppendingPathComponent:@"preview-artifacts"];
-                               [[NSFileManager defaultManager] createDirectoryAtPath:artDir
-                                                         withIntermediateDirectories:YES
-                                                                          attributes:nil
-                                                                               error:nil];
-                               NSString *artId = [[NSUUID UUID] UUIDString].lowercaseString;
-                               NSString *filePath = [artDir stringByAppendingPathComponent:
-                                   [NSString stringWithFormat:@"%@.png", artId]];
-                               [png writeToFile:filePath atomically:YES];
-                               self.artifactPaths[artId] = filePath;
-                               [self.artifactOrder addObject:artId];
-                               [self evictOldPreviewArtifacts];
-                               NSISO8601DateFormatter *iso = [[NSISO8601DateFormatter alloc] init];
-                               reply[@"result"] = @{
-                                 @"id": artId,
-                                 @"tabId": tabId,
-                                 @"path": filePath,
-                                 @"mimeType": @"image/png",
-                                 @"sizeBytes": @(png.length),
-                                 @"createdAt": [iso stringFromDate:[NSDate date]],
-                               };
-                               [self sendReply:reply];
                              }];
     return;
   } else if ([op isEqualToString:@"preview.readArtifact"]) {
-    NSString *payload = req[@"payload"] ?: @"{}";
-    NSDictionary *p = [NSJSONSerialization JSONObjectWithData:[payload dataUsingEncoding:NSUTF8StringEncoding] options:0 error:nil];
-    NSString *artId = [p isKindOfClass:[NSDictionary class]] ? (p[@"artifactId"] ?: @"") : @"";
-    NSUInteger maxBytes = [p isKindOfClass:[NSDictionary class]] ? [p[@"maxBytes"] unsignedIntegerValue] : 26214400;
-    NSString *filePath = self.artifactPaths[artId];
-    if (filePath.length == 0 && artId.length > 0) {
-      NSString *candidate = [[self.t3HomeDir stringByAppendingPathComponent:@"preview-artifacts"]
-          stringByAppendingPathComponent:[NSString stringWithFormat:@"%@.png", artId.lastPathComponent]];
-      if ([[NSFileManager defaultManager] fileExistsAtPath:candidate]) filePath = candidate;
+    @autoreleasepool {
+      NSString *payload = req[@"payload"] ?: @"{}";
+      NSDictionary *p = [NSJSONSerialization JSONObjectWithData:[payload dataUsingEncoding:NSUTF8StringEncoding] options:0 error:nil];
+      NSString *artId = [p isKindOfClass:[NSDictionary class]] ? (p[@"artifactId"] ?: @"") : @"";
+      NSUInteger maxBytes = [p isKindOfClass:[NSDictionary class]] ? [p[@"maxBytes"] unsignedIntegerValue] : 26214400;
+      NSString *filePath = self.artifactPaths[artId];
+      if (filePath.length == 0 && artId.length > 0) {
+        NSString *candidate = [[self.t3HomeDir stringByAppendingPathComponent:@"preview-artifacts"]
+            stringByAppendingPathComponent:[NSString stringWithFormat:@"%@.png", artId.lastPathComponent]];
+        if ([[NSFileManager defaultManager] fileExistsAtPath:candidate]) filePath = candidate;
+      }
+      NSDictionary *attrs = filePath.length > 0
+          ? [[NSFileManager defaultManager] attributesOfItemAtPath:filePath error:nil]
+          : nil;
+      if (!attrs) {
+        reply[@"ok"] = @NO;
+        reply[@"error"] = @"Artifact not found";
+      } else if ([attrs fileSize] > maxBytes) {
+        reply[@"ok"] = @NO;
+        reply[@"error"] = @"Artifact exceeds maxBytes";
+      } else {
+        NSString *b64 = nil;
+        @autoreleasepool {
+          NSData *data = [NSData dataWithContentsOfFile:filePath
+                                                options:NSDataReadingMappedIfSafe
+                                                  error:nil];
+          if (data && data.length <= maxBytes) {
+            b64 = [data base64EncodedStringWithOptions:0];
+          }
+        }
+        if (b64) {
+          reply[@"result"] = b64;
+        } else {
+          reply[@"ok"] = @NO;
+          reply[@"error"] = @"Artifact not found";
+        }
+      }
+      [self sendReply:reply];
     }
-    NSData *data = filePath.length > 0 ? [NSData dataWithContentsOfFile:filePath] : nil;
-    if (!data || data.length > maxBytes) {
-      reply[@"ok"] = @NO;
-      reply[@"error"] = data ? @"Artifact exceeds maxBytes" : @"Artifact not found";
-    } else {
-      reply[@"result"] = [data base64EncodedStringWithOptions:0];
-    }
+    return;
   } else if ([op isEqualToString:@"preview.revealArtifact"]) {
     NSString *path = req[@"payload"] ?: @"";
     if (path.length > 0) {
@@ -3399,21 +3468,33 @@ static const NSUInteger kMaxLiveChildWebViews = 4;
     }
     reply[@"result"] = @"ok";
   } else if ([op isEqualToString:@"preview.copyArtifactToClipboard"]) {
-    NSString *path = req[@"payload"] ?: @"";
-    NSData *png = path.length > 0 ? [NSData dataWithContentsOfFile:path] : nil;
-    if (png.length > 0) {
-      NSPasteboard *pb = [NSPasteboard generalPasteboard];
-      [pb clearContents];
-      [pb setData:png forType:NSPasteboardTypePNG];
+    @autoreleasepool {
+      NSString *path = req[@"payload"] ?: @"";
+      NSDictionary *attrs = path.length > 0
+          ? [[NSFileManager defaultManager] attributesOfItemAtPath:path error:nil]
+          : nil;
+      unsigned long long fileSize = [attrs fileSize];
+      if (fileSize > 0 && fileSize <= 50ULL * 1024ULL * 1024ULL) {
+        NSData *png = [NSData dataWithContentsOfFile:path
+                                             options:NSDataReadingMappedIfSafe
+                                               error:nil];
+        if (png.length > 0) {
+          NSPasteboard *pb = [NSPasteboard generalPasteboard];
+          [pb clearContents];
+          [pb setData:png forType:NSPasteboardTypePNG];
+        }
+      }
     }
     reply[@"result"] = @"ok";
   } else if ([op isEqualToString:@"clipboard.writePng"]) {
-    NSString *b64 = req[@"payload"] ?: @"";
-    NSData *png = [[NSData alloc] initWithBase64EncodedString:b64 options:0];
-    if (png.length > 0) {
-      NSPasteboard *pb = [NSPasteboard generalPasteboard];
-      [pb clearContents];
-      [pb setData:png forType:NSPasteboardTypePNG];
+    @autoreleasepool {
+      NSString *b64 = req[@"payload"] ?: @"";
+      NSData *png = [[NSData alloc] initWithBase64EncodedString:b64 options:0];
+      if (png.length > 0) {
+        NSPasteboard *pb = [NSPasteboard generalPasteboard];
+        [pb clearContents];
+        [pb setData:png forType:NSPasteboardTypePNG];
+      }
     }
     reply[@"result"] = @"ok";
   } else if ([op isEqualToString:@"preview.findInPage"]) {
