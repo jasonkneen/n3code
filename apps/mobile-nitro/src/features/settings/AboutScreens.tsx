@@ -352,14 +352,14 @@ export function LicenseDetailScreen() {
   );
 }
 
-const LEGAL_URL = "https://t3.codes/legal";
+const LEGAL_URL = "https://github.com/jasonkneen/n3code/blob/n3-code/LICENSE";
 
 // apps/mobile's legal-document-url allow list: the legal index and the pages it links to.
 const LEGAL_DOCUMENT_URLS = [
   LEGAL_URL,
-  "https://t3.codes/privacy-policy",
-  "https://t3.codes/terms-of-service",
-  "https://t3.codes/security-policy",
+  "https://github.com/jasonkneen/n3code/blob/n3-code/docs/user/telemetry.md",
+  "https://github.com/jasonkneen/n3code/blob/n3-code/TRADEMARK.md",
+  "https://github.com/jasonkneen/n3code/blob/n3-code/SECURITY.md",
 ];
 
 function isLegalDocumentUrl(value: string): boolean {

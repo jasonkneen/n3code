@@ -2,7 +2,7 @@
 
 The `t3` command runs and manages N3 Code servers, background services, remote access, threads, workflows, and diagnostics. Run `t3 --help` or `t3 <command> --help` for full flags.
 
-See [Install N3 Code](./install.md#command-line) for installation (`curl -fsSL https://t3.codes/install.sh | sh`, `irm https://t3.codes/install.ps1 | iex`, or `npx t3@latest`).
+See [Install N3 Code](./install.md#command-line) for installation (`curl -fsSL https://raw.githubusercontent.com/jasonkneen/n3code/n3-code/scripts/install.sh | sh`, `irm https://raw.githubusercontent.com/jasonkneen/n3code/n3-code/scripts/install.ps1 | iex`, or `npx t3@latest`).
 
 ## Running and connecting
 
