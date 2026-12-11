@@ -1,4 +1,4 @@
-// @effect-diagnostics globalDate:off globalTimers:off - Isolated guest script for native WKWebView previews.
+// oxlint-disable effecttsgo/global-date, effecttsgo/global-timers -- This isolated WKWebView guest does not run inside an Effect runtime.
 import { ipcRenderer } from "./WkGuestBridge.ts";
 import { matchesKeybindingShortcut } from "../../../packages/shared/src/keybindingMatching.ts";
 import type {
