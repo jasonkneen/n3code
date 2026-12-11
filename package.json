@@ -29,6 +29,7 @@
     "build:resource-monitor": "cargo build --locked --release --manifest-path native/resource-monitor/Cargo.toml",
     "check": "vp run --filter @t3tools/marketing typecheck && effect-tsgo vp check",
     "check:changed": "node scripts/check-changed.ts",
+    "release:n3": "node scripts/release-n3.ts",
     "report:server": "node scripts/metrics/server/server-metrics.ts",
     "report:client": "node scripts/metrics/web/client-metrics.ts",
     "report:wire": "node scripts/metrics/wire/wire-metrics.ts",
