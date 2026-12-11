@@ -1,6 +1,6 @@
 {
   "name": "@t3tools/desktop",
-  "version": "0.1.16-nightly.20261211.6096",
+  "version": "0.1.16-nightly.20261211.6097",
   "private": true,
   "type": "module",
   "scripts": {
