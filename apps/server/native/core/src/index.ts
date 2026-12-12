@@ -14,7 +14,7 @@ import type {
 } from "./types.ts";
 
 const APP_NAME = "N3 Code";
-const SERVER_VERSION = "0.1.16-nightly.20261211.6097";
+const SERVER_VERSION = "0.1.16-nightly.20261212.6098";
 const RUNTIME_TAG = "scriptc-native";
 
 function cleanTrailingSlash(p: string): string {
