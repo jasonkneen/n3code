@@ -83,7 +83,23 @@ if (NodeFS.existsSync(nativeServerBin) && libnodeDylib) {
     }
     return null;
   };
+  const speechDependency = (parent, dependency) =>
+    NodePath.resolve(
+      NodeFS.realpathSync(NodePath.join(serverNodeModules, parent)),
+      "..",
+      dependency,
+    );
   const speechPkgs = [
+    {
+      name: "onnxruntime-node",
+      src: NodePath.join(serverNodeModules, "onnxruntime-node"),
+      skip: new Set(["script", "lib"]),
+    },
+    {
+      name: "onnxruntime-common",
+      src: speechDependency("onnxruntime-node", "onnxruntime-common"),
+      skip: new Set(["lib"]),
+    },
     {
       name: "transcribe-cpp",
       src: NodePath.join(serverNodeModules, "transcribe-cpp"),
@@ -91,7 +107,7 @@ if (NodeFS.existsSync(nativeServerBin) && libnodeDylib) {
     },
     {
       name: "@transcribe-cpp/darwin-arm64-metal",
-      src: findPnpmPkg("@transcribe-cpp+darwin-arm64-metal@", "@transcribe-cpp/darwin-arm64-metal"),
+      src: speechDependency("transcribe-cpp", "@transcribe-cpp/darwin-arm64-metal"),
       skip: new Set(),
     },
     {
@@ -120,6 +136,14 @@ if (NodeFS.existsSync(nativeServerBin) && libnodeDylib) {
       filter: (srcPath) => {
         if (srcPath === realSrc) return true;
         const rel = NodePath.relative(realSrc, srcPath);
+        if (pkg.name === "onnxruntime-node" && rel.startsWith("bin/napi-v6/")) {
+          return (
+            rel === "bin/napi-v6/darwin" ||
+            rel === "bin/napi-v6/darwin/arm64" ||
+            rel === "bin/napi-v6/darwin/arm64/onnxruntime_binding.node" ||
+            rel === "bin/napi-v6/darwin/arm64/libonnxruntime.1.dylib"
+          );
+        }
         const top = rel.split(NodePath.sep)[0];
         return !pkg.skip.has(top) && !srcPath.endsWith(".map");
       },
