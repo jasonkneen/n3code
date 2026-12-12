@@ -267,7 +267,9 @@ export async function rewindToMessage(input: {
       });
     }
     const images: ComposerImageAttachment[] = [];
+    const acceptedImageIds = new Set<string>();
     const restoredFiles: ComposerFileAttachment[] = [];
+    try {
     const chipsByAttachmentId = new Map<string, string>();
     files.forEach((file, index) => {
       const attachment = {
@@ -370,9 +372,18 @@ export async function rewindToMessage(input: {
         store.addReviewComment(draftTarget, comment, { appendReference: false });
       }
     }
-    store.addImages(draftTarget, images, { allowDuplicates: true });
+    for (const id of store.addImages(draftTarget, images, { allowDuplicates: true })) {
+      acceptedImageIds.add(id);
+    }
     store.addFiles(draftTarget, restoredFiles, { allowDuplicates: true });
     return { error: null, prompt: nextPrompt };
+    } finally {
+      for (const image of images) {
+        if (!acceptedImageIds.has(image.id)) {
+          URL.revokeObjectURL(image.previewUrl);
+        }
+      }
+    }
   } catch (error) {
     return {
       error: error instanceof Error ? error.message : m(msg("Failed to revert thread state.")),

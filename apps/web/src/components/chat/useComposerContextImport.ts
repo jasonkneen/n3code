@@ -346,6 +346,7 @@ export function useComposerContextImport(input: {
       const image = { ...stagedImage, previewUrl: URL.createObjectURL(file) };
       const accepted = addComposerDraftImages(attachmentDraftTarget, [image], { allowDuplicates });
       if (!accepted.includes(localId)) {
+        URL.revokeObjectURL(image.previewUrl);
         fail(m(msg("The draft rejected this attachment (duplicate or attachment limit reached).")));
         return;
       }

@@ -165,6 +165,7 @@ export function makeRevisionedAssetUrlFamily(
   // It holds one short entry per file shown, and goes with the registry.
   const mintedUnder = new WeakMap<AtomRegistry.AtomRegistry, Map<string, string | null>>();
   // Also per resource: a new revision builds a new node, which must keep the URL on screen.
+  const SHOWN_UNDER_CAPACITY = 256;
   const shownUnder = new WeakMap<
     AtomRegistry.AtomRegistry,
     Map<string, AsyncResult.AsyncResult<AssetCreateUrlResult, unknown>>
@@ -197,7 +198,12 @@ export function makeRevisionedAssetUrlFamily(
         const show = (value: AsyncResult.AsyncResult<AssetCreateUrlResult, unknown>) => {
           const previous = shownByResource.get(resourceKey);
           const shown = previous === undefined ? value : keepUnchangedFile(previous, value, now());
+          shownByResource.delete(resourceKey);
           shownByResource.set(resourceKey, shown);
+          if (shownByResource.size > SHOWN_UNDER_CAPACITY) {
+            const oldestKey = shownByResource.keys().next().value;
+            if (oldestKey !== undefined) shownByResource.delete(oldestKey);
+          }
           return shown;
         };
         get.subscribe(query, (value) => {
