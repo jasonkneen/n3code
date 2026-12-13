@@ -3,6 +3,7 @@
   "ee478f4526b4ca8f": "スレッド",
   "e059497cb4d3306a": [["machine"], " 上のスレッド"],
   "921d084f1108785b": "マシン",
+  "d168aa43f84324d6": "プロジェクトとベースブランチを確認",
   "246f4ced8ab2303e": "ベースブランチをフェッチ",
   "3086508951da85a5": "ファイルをチェックアウト",
   "fcf990eb937638a9": "サブモジュールを初期化",
@@ -16,10 +17,11 @@
   "ece7c59acc26a52f": "差分を解決しています",
   "72ff7998c0bc5796": "ファイルをチェックアウトしています",
   "f999afca00c8768e": "停滞中",
-  "74a9afd7ec277fc8": [["organization"], " manages N3 Code updates."],
+  "74a9afd7ec277fc8": ["N3 Code の更新は ", ["organization"], " が管理しています。"],
   "08e24a306bf53b7f": [
+    "N3 Code の更新は ",
     ["organization"],
-    " manages N3 Code updates. Only stable releases can be installed."
+    " が管理しています。インストールできるのは安定版のみです。"
   ],
   "78f24f0bffc911e5": [["organization"], " により、スレッドは「要承認」に制限されています。"],
   "3d01047596ba4f86": [
@@ -62,7 +64,7 @@
   "173fdc5b4643db9d": "このマシンにはインストールされていません。",
   "844111bf06abda7b": "Cookie を読み取るにはキーチェーンへのアクセスが必要です。",
   "5200d1e06ba2b6af": "キーチェーンに暗号化キーがありません。そのブラウザーに一度サインインしてから、再試行してください。",
-  "20ad31ab51aad4d6": "Give N3 Code Full Disk Access in System Settings → Privacy & Security, then retry.",
+  "20ad31ab51aad4d6": "システム設定 → プライバシーとセキュリティで N3 Code にフルディスクアクセスを許可してから、再試行してください。",
   "0014fd338f658c7e": "Cookie データベースを読み取れるように、先にブラウザーを終了してください。",
   "a9c9b92f663fa340": "このプラットフォームでは、このブラウザーからインポートできません。",
   "d8429a8868b599d8": "システムのキーリングにアクセスできませんでした。デスクトップのキーリングが実行中でロック解除されていることを確認してから、再試行してください。",
@@ -470,6 +472,8 @@
     ["number"],
     " には body、headers、query 配下のパスと値が必要です。"
   ],
+  "ae5217891f33d8de": "エージェントに24h開示",
+  "e2e8254c030c566c": "エージェントには非表示",
   "56bee13ecd65205d": "安全に保存され、エージェントには表示されません",
   "8e204ff0a93b163a": "チャットには表示せず、このエージェントのコマンドが 24 時間読み取れる非公開ファイルに保存します",
   "a378af4be3c2c500": "チャットには表示せず、このエージェントのコマンドが 24 時間読み取れる非公開ファイルに保存します",
@@ -2442,27 +2446,31 @@
     " に接続するには、アプリを更新するか、互換性のあるリリースを使用してください。"
   ],
   "68aee3020d8832bb": [
-    "This client requires a newer server. Update N3 Code on ",
+    "このクライアントには新しいサーバーが必要です。接続するには ",
     ["host"],
-    " to connect."
+    " の N3 Code を更新してください。"
   ],
   "061db4286660c980": "このデバイスはオフラインです",
   "7ada273df5553bca": "このデバイスは T3 Connect のサインイン情報を読み込み中です",
   "bc1e9f13486ec3a5": [["host"], " はこのデバイスの承認を待っています"],
-  "47b53af33b185029": [["host"], " runs an older N3 Code"],
+  "47b53af33b185029": [["host"], " の N3 Code は古いバージョンです"],
   "1264a8595d7f54c0": "このデバイスの時計がずれています",
   "4b3c32488aeb6888": ["このデバイスの ", ["host"], " でのセッションが期限切れになりました"],
   "4f999b756625e3c9": ["このデバイスの ", ["host"], " へのアクセスが取り消されました"],
-  "b122d743c4d35988": ["N3 Code on ", ["host"], " did not receive this device's sign-in"],
+  "b122d743c4d35988": [["host"], " の N3 Code がこのデバイスのサインインを受け取れませんでした"],
   "96b19540d3b0d48b": "T3 Connect がこのデバイスのサインイン証明を拒否しました",
-  "aa6a1fee8ddacfbb": ["N3 Code on ", ["host"], " rejected this device's sign-in proof"],
+  "aa6a1fee8ddacfbb": [["host"], " の N3 Code がこのデバイスのサインイン証明を拒否しました"],
   "7f1fbbeca06af652": [["host"], " はあなたの T3 Connect アカウントにリンクされていません"],
   "a74cb03733de05dd": "T3 Connect がエラーを返しました",
   "9cb566bb725d2984": [["host"], " のトンネルはまだ設定中です"],
   "57dea97fc7fb406f": [["host"], " で T3 Connect が有効になっていません"],
   "ec84381209552a7a": [["host"], " のトンネルはオフラインです"],
-  "2410d153059591de": ["Tunnel works, but N3 Code on ", ["host"], " did not answer"],
-  "2c71f50941abce60": ["N3 Code on ", ["host"], " sent an unexpected answer"],
+  "2410d153059591de": [
+    "トンネルは動作していますが、",
+    ["host"],
+    " の N3 Code が応答しませんでした"
+  ],
+  "2c71f50941abce60": [["host"], " の N3 Code から予期しない応答がありました"],
   "1eaee247ae41504e": [["host"], " のトンネルアドレスを解決できませんでした"],
   "e10f24b8aaffb6cc": [["host"], " のトンネルへの安全な接続に失敗しました"],
   "89afd6fd3f7e1da0": [["host"], " のトンネルが接続を拒否しました"],
@@ -2473,15 +2481,15 @@
   "8f820ec6dbabefd2": ["このデバイスから ", ["host"], " のトンネルに接続できません"],
   "5ec39810fe974f5c": ["T3 Connect が ", ["host"], " のトンネルに接続できませんでした"],
   "99764ff16fb386f2": ["このデバイスには ", ["host"], " にアクセスする権限がありません"],
-  "f23872f8fd5a68b7": ["N3 Code on ", ["host"], " did not accept this device"],
-  "02252a80aaf30227": ["N3 Code on ", ["host"], " did not answer"],
+  "f23872f8fd5a68b7": [["host"], " の N3 Code がこのデバイスを受け付けませんでした"],
+  "02252a80aaf30227": [["host"], " の N3 Code が応答しませんでした"],
   "bb54c41bcdcd711b": [
     ["host"],
     " で [設定] > [共有とアクセス] を確認するか、`t3 connect status` を実行してください。"
   ],
-  "1658ad301e798125": "Connect this device to the internet. N3 Code reconnects on its own.",
-  "ba01c02ea1981f0d": "Wait a moment. N3 Code retries on its own.",
-  "23fbd7d565661dc7": "If it keeps waiting, reload or restart N3 Code on this device.",
+  "1658ad301e798125": "このデバイスをインターネットに接続してください。N3 Code は自動的に再接続します。",
+  "ba01c02ea1981f0d": "しばらくお待ちください。N3 Code は自動的に再試行します。",
+  "23fbd7d565661dc7": "待機が続く場合は、このデバイスで N3 Code を再読み込みまたは再起動してください。",
   "d8acbd125d2486c5": [
     ["host"],
     " に接続済みのデバイスで [設定] > [共有とアクセス] を開き、",
@@ -2499,7 +2507,7 @@
     ["code"],
     "` を実行してください。"
   ],
-  "68d1045e65fa4d91": ["Update N3 Code on ", ["host"], "."],
+  "68d1045e65fa4d91": [["host"], " の N3 Code を更新してください。"],
   "1bac9f2b328d0f1a": [
     "このデバイスと ",
     ["host"],
@@ -2548,17 +2556,20 @@
     ["host"],
     " で [設定] > [共有とアクセス] を開き、T3 Connect をオンにしてください。"
   ],
-  "2254eedd2167b7cc": "Wait a minute. N3 Code retries on its own.",
-  "7ffa0560fa0360c3": "Wait a few minutes. N3 Code retries on its own.",
+  "2254eedd2167b7cc": "1 分ほどお待ちください。N3 Code は自動的に再試行します。",
+  "7ffa0560fa0360c3": "数分お待ちください。N3 Code は自動的に再試行します。",
   "e3f82d69d5f4af68": "失敗が続く場合は、診断情報をコピーして報告してください。",
-  "dbfb97923408cce1": ["Make sure ", ["host"], " is awake and N3 Code is running on it."],
+  "dbfb97923408cce1": [
+    ["host"],
+    " がスリープしておらず、N3 Code が実行中であることを確認してください。"
+  ],
   "39eb7a38b5f05efa": [
     ["host"],
     " の VPN や Tailscale の出口ノードがトンネル (ポート 7844) をブロックしている可能性があります。オフにするか、トンネルを許可してください。"
   ],
-  "f6f1667a2759a018": ["Open or restart N3 Code on ", ["host"], "."],
+  "f6f1667a2759a018": [["host"], " で N3 Code を開くか再起動してください。"],
   "9bf7e48e6694d2cf": [["host"], " がスリープしておらず、オンラインであることを確認してください。"],
-  "bbf926e55243884f": "Restart N3 Code on this device.",
+  "bbf926e55243884f": "このデバイスで N3 Code を再起動してください。",
   "a06bdd94d9a766d7": [
     "失敗が続く場合は、このデバイスから ",
     ["host"],
@@ -2582,9 +2593,8 @@
     " のペアリングリンクでもう一度ペアリングしてください。"
   ],
   "67c1d57996a6a371": [
-    "N3 Code on ",
     ["host"],
-    " did not accept this device's sign-in. Retry, or sign out of T3 Connect and sign in again."
+    " の N3 Code がこのデバイスのサインインを受け付けませんでした。再試行するか、T3 Connect からサインアウトして再度サインインしてください。"
   ],
   "a13e24621d73dee1": [
     "このデバイスの ",
@@ -2593,11 +2603,11 @@
     ["host"],
     " の新しいペアリングリンクでもう一度ペアリングしてください。"
   ],
-  "ffb91b3ce25fc321": ["Make sure N3 Code is running on ", ["host"], "."],
+  "ffb91b3ce25fc321": [["host"], " で N3 Code が実行中であることを確認してください。"],
   "908211dc25baaa25": "再試行してください。失敗が続く場合は、診断情報をコピーしてください。",
   "d794ec1b0592d85a": "このデバイス",
   "febd60fc49e52e52": [["host"], " のトンネル"],
-  "fa246f2ecca30a00": ["N3 Code on ", ["host"]],
+  "fa246f2ecca30a00": [["host"], " の N3 Code"],
   "19525502f7f9d83d": "原因",
   "142615b813f083e3": "HTTP ステータス",
   "5097e97ca9105f0b": "試行回数",
@@ -2612,11 +2622,11 @@
   "f5ab5f07f6647836": ["接続プロファイル ", ["connectionId"], " は利用できません。"],
   "1b71a62f4551088c": ["接続の資格情報 ", ["connectionId"], " は利用できません。"],
   "5c68dea9494d7912": [
-    "This address now runs a different N3 Code install (",
-    ["actual"],
-    ", not ",
+    "このアドレスでは別の N3 Code が動作しています（",
     ["expected"],
-    "). Remove this connection and add it again."
+    " ではなく ",
+    ["actual"],
+    "）。この接続を削除して、もう一度追加してください。"
   ],
   "57b997ea239b01eb": "環境はこのリクエストの資格情報を受け取りませんでした。",
   "4e35f20768655e8d": "環境のセッションが期限切れになりました。",
@@ -2629,7 +2639,7 @@
   "c168c9fffdde7ad8": "環境が接続を認可できませんでした。",
   "306dc7a7b3d1ea18": [["host"], " が ", ["seconds"], " 秒間フリーズしました"],
   "3fefb8cc98706b0e": ["CPU が過負荷です (", ["cpuCount"], " コアで負荷 ", ["load"], ")。"],
-  "71996060e20f436f": ["N3 Code on ", ["host"], " was too busy to answer."],
+  "71996060e20f436f": [["host"], " の N3 Code はビジー状態で応答できませんでした。"],
   "8abbb805af80b2a5": "ペアリングの詳細が無効です。",
   "f0d1a3ad1f6a872f": [
     "そのアドレスは別のマシンである ",
@@ -2639,7 +2649,7 @@
   "a00650204a67f954": "直接ペアリングできるのは T3 Connect が見つけたアドレスだけです。",
   "3706b4712aa54731": "直接ペアリングする前に、この環境に接続してください。",
   "4d46008614db6682": "直接ペアリングする前に、T3 Connect 経由でこの環境に接続してください。",
-  "dc1e7c1139009a7a": "Update N3 Code on this environment to pair directly.",
+  "dc1e7c1139009a7a": "直接ペアリングするには、この環境の N3 Code を更新してください。",
   "2f27f3ecb9bf8c15": ["環境がペアリングコードを発行できませんでした: ", ["cause"]],
   "fdf05ae83a79abfe": "この環境はもう保存されていません。",
   "515cd49a93147b17": "このデバイスはペアリング要求に署名できませんでした。",
@@ -2647,8 +2657,8 @@
   "9e0bfb0117e752dd": "環境の URL が無効です。",
   "78b74c9039fcde9a": "編集できるのは保存済みのベアラー環境のみです。",
   "3aebd53b885b54da": "保存済みのベアラー資格情報は利用できません。",
-  "622a02be82702562": ["Update N3 Code on ", ["host"], " manually; it cannot update itself."],
-  "d0963fbf3e1c8a3f": [["host"], " did not come back on a compatible N3 Code version."],
+  "622a02be82702562": [["host"], " の N3 Code は自動で更新できないため、手動で更新してください。"],
+  "d0963fbf3e1c8a3f": [["host"], " は互換性のある N3 Code のバージョンで復帰しませんでした。"],
   "967e098b5f1cd486": "利用可能",
   "7ca97056e5a14fad": "オフライン",
   "e5178e2feb17b236": "接続しています...",
@@ -2805,7 +2815,7 @@
   "95690dfe04bff138": ["リレーで内部エラーが発生しました (", ["reason"], ")。"],
   "451052f59781a678": "リレーがリクエストを完了する前にタイムアウトしました (HTTP 504)。数分後にもう一度お試しください。失敗が続く場合は、報告時にトレース ID をコピーしてください。",
   "cd1b7f7fe4209f60": ["リレーが予期しない HTTP ", ["status"], " を返しました。"],
-  "f6cf662419a4940d": "Offline for a while, so its T3 Connect tunnel was removed. Start N3 Code on that computer and update it to the latest version to reconnect.",
+  "f6cf662419a4940d": "しばらくオフラインだったため、T3 Connect トンネルが削除されました。再接続するには、そのコンピューターで N3 Code を起動し、最新バージョンに更新してください。",
   "2047a3b7ca77f365": "リレーの DPoP 証明キーを読み込めませんでした。",
   "9516251633488486": "リレーの DPoP アクセストークンの交換がタイムアウトしました。",
   "1860144bdea16f13": "リレーの環境一覧の取得がタイムアウトしました。",
@@ -3216,14 +3226,14 @@
   "94e485621988ab44": ["パス: ", ["path"]],
   "ff56417bdb195448": ["環境: ", ["environment"]],
   "d4c2ae84e841347e": ["グループ化された ", ["count"], " 件のプロジェクトエントリを削除します。"],
-  "5fa5f6b09b908f57": "Those threads and any archived threads are deleted from N3 Code. Provider sessions are kept.",
-  "aa147c287872944d": "Any archived threads are deleted from N3 Code. Provider sessions are kept.",
+  "5fa5f6b09b908f57": "それらのスレッドとアーカイブ済みのスレッドは N3 Code から削除されます。プロバイダーのセッションは保持されます。",
+  "aa147c287872944d": "アーカイブ済みのスレッドは N3 Code から削除されます。プロバイダーのセッションは保持されます。",
   "bebcd316dae945d9": "削除されるのはプロジェクトのエントリだけで、ディスク上のファイルは削除されません。",
   "35dbd4fa0d95b57e": "このグループ化されたプロジェクト内の他のエントリには影響しません。",
   "0e54bead1984a4c7": "この操作は元に戻せません。",
   "dfed99393c514126": "この環境のセッションは期限切れになりました。ページを再読み込みするか、このデバイスをもう一度ペアリングしてください。",
   "e86e515f1ecc08b7": "この環境のセッションは取り消されました。アクセスを復元するには、このデバイスをもう一度ペアリングしてください。",
-  "0bad0cd11f32f5db": "This environment session is no longer valid (invalid_credential). Refresh the page or quit and reopen N3 Code.",
+  "0bad0cd11f32f5db": "この環境のセッションは無効になりました (invalid_credential)。ページを再読み込みするか、N3 Code を終了して開き直してください。",
   "f35ed412353e4761": "環境が PR のリクエストに応答しませんでした。",
   "fbd8f6c6e68baa18": "環境が削除されました。",
   "d08ccb18ce9f350f": "環境の HTTP 接続の準備ができていません。",
@@ -3472,7 +3482,7 @@
   "86fd5e56fce46f08": "設定されたフック",
   "983f531acc51c3c2": "なぜこれを尋ねられているのですか？",
   "2f74dfe54d8347e3": "フルアクセスでは承認がスキップされますが、エージェント自身の設定にある確認ルールがこの操作に一致するため、確認が求められます。このプロンプトを止めるには、そのルールを削除するか対象を絞ってください。",
-  "6be8e3c00813f54e": "Full access skips approvals, but the agent still stops for a few safety checks of its own that no setting can skip, such as a delete whose path it can't verify. N3 Code can't turn these off, so check the request and approve it if it's what you expect.",
+  "6be8e3c00813f54e": "フルアクセスでは承認がスキップされますが、エージェントには設定でスキップできない独自の安全確認がいくつかあります (パスを検証できない削除など)。N3 Code ではオフにできないため、リクエスト内容を確認し、想定どおりであれば承認してください。",
   "1c7d050a23500052": [
     [
       "count",
@@ -5430,6 +5440,7 @@
   "dcfb78b72269e855": [["duration"], " 続行しました"],
   "01d648b9b0fedad7": "続行しました",
   "5ede12d8455e7071": "以前の作業",
+  "ee4d104c54e60bd3": "エージェント",
   "01a5a4203bb508e0": [["program"], " を実行中"],
   "d0afd5296ea5b685": [["program"], " が失敗しました"],
   "fa8fc2599c4baea4": [["program"], " が拒否されました"],
@@ -5508,14 +5519,14 @@
   "28876a1af0f91aaf": [["name"], " (セットアップ)"],
   "88cabe9d3d76aa3c": [["name"], " (対応済み時)"],
   "c4fd3c424378d92f": [
-    "This prompt is longer than ",
+    "このプロンプトは ",
     ["maxLength"],
-    " characters, so N3 Code did not open it."
+    " 文字を超えているため、N3 Code は開きませんでした。"
   ],
-  "3fc787ca527c458c": "This prompt had only hidden characters, so it may be malicious. N3 Code did not open it.",
-  "f6c1f39158ea1c44": "This link names a pull request N3 Code cannot read.",
+  "3fc787ca527c458c": "このプロンプトには非表示の文字しか含まれていないため、悪意のあるものである可能性があります。N3 Code は開きませんでした。",
+  "f6c1f39158ea1c44": "このリンクは N3 Code が読み取れないプルリクエストを指しています。",
   "7e2a2a42f64ae9aa": "このリンクにはプロンプトがありません。",
-  "87ad437912a7ad34": "This link names a repository N3 Code cannot read.",
+  "87ad437912a7ad34": "このリンクは N3 Code が読み取れないリポジトリを指しています。",
   "f6dd82054d2c8b75": [
     "停止すると、",
     ["environment"],
@@ -5979,7 +5990,7 @@
   "6d29eb163aa86dc7": [["duration"], " 後に期限切れ"],
   "33097b99f6ffff3b": "このファイルはこのコンピューターでは利用できません。",
   "5e082ee6394012c0": "ファイルをドラッグできません",
-  "8ab762f03c26fa28": "Version mismatch. Try syncing the client and server to the same N3 Code version.",
+  "8ab762f03c26fa28": "バージョンが一致しません。クライアントとサーバーを同じ N3 Code バージョンに揃えてください。",
   "5a9071da109c45cb": "そのテーマファイルは有効な JSON ではありません。",
   "891e0ec4c7b45484": "VS Code テーマ",
   "a7bcc4ed3e4e3383": "その VS Code テーマには \"editor.background\" の色がないため、パレットを作成できません。",
@@ -6057,11 +6068,11 @@
   "3f9563182b529c14": "DPoP 証明に署名できませんでした。",
   "ff1dd4ea3170126c": "リレークライアントが利用可能か確認できませんでした。",
   "eef90f2e9fbb9b31": [
-    "N3 Code cannot install the relay client automatically on ",
+    "N3 Code は ",
     ["platform"],
     "-",
     ["arch"],
-    "."
+    " にリレークライアントを自動インストールできません。"
   ],
   "d65253205c9f4a93": "リレークライアントのインストールを確認できませんでした。",
   "4a5bb477d80642f2": "リレークライアントのインストールがキャンセルされました。",
@@ -6192,9 +6203,9 @@
   "f438670e424867a6": "パスをコピーできませんでした",
   "715bb3406a22f84d": "各リポジトリはそれぞれのデフォルトブランチから開始します",
   "5b971ee9c0fee782": ["リポジトリは ", ["branch"], " がある場合、そこから開始します"],
-  "094778b30d68d027": "各モデルはそれぞれ専用のワークツリーで開始します。",
   "a1ebe663f55465b5": "実行場所",
   "3ee53199085cd423": ["実行コンテキスト: ", ["context"]],
+  "094778b30d68d027": "各モデルはそれぞれ専用のワークツリーで開始します。",
   "e7fa4b36cd271dda": "自動で分散",
   "0835c108d19201de": "実行場所",
   "b969a1b480d68ad4": "ワークスペース",
@@ -6350,7 +6361,7 @@
   "a3bf0c85c10be78d": "サイドチャットからサイドチャットは開始できません。",
   "809d0e3585ae77f9": "サブエージェントのスレッドではサイドチャットを開始できません。",
   "2bf8fbd744403f7e": "サイドチャットの準備がまだできていません。しばらくしてからもう一度お試しください。",
-  "795fd69587ba3546": "Update this environment's N3 Code server to use side chats.",
+  "795fd69587ba3546": "サイドチャットを使うには、この環境の N3 Code サーバーを更新してください。",
   "7ce4baaec52762dd": "サイドチャットを開始するには、メインウィンドウに戻ってください。",
   "04c97ae61f290b83": "サイドチャットは最初のメッセージの後に開始できます。",
   "48b6684ebd5e0190": "スレッドのワークツリーの準備ができると利用できます。",
@@ -6416,7 +6427,7 @@
   "7ad1ff3a368cfe88": "新しいスレッドの作成先...",
   "571ffaa4bc0b1432": "プロジェクトなしで新しいスレッド",
   "9a9813c9ac981d18": "問題をトリアージ",
-  "e33fef6cd1c83365": "An agent investigates a N3 Code problem and helps file an issue",
+  "e33fef6cd1c83365": "エージェントが N3 Code の問題を調査し、Issue の作成を手伝います",
   "cfbdf75fdb0c8102": "カスタムフロントエンド",
   "3fe91fa543770231": "設定…",
   "a348c948219c6dbf": "同梱のフロントエンドに戻す",
@@ -6436,7 +6447,7 @@
   "5e80a98bcdfca4b7": "WSL のフォルダーを開く",
   "62b66356b58cb841": "プルリクエストを開く",
   "6e63446be265174c": "Issue を開く",
-  "9dedfcec86b4010b": "Use N3 Code in another app (MCP)",
+  "9dedfcec86b4010b": "他のアプリで N3 Code を使用 (MCP)",
   "c4a57796810f295b": "ワークフローを開く",
   "cb786d50180baabf": "使用量を開く",
   "43bf8f748f083289": "次のワークスペース領域にフォーカス",
@@ -6446,6 +6457,7 @@
   "518bcedca1107e81": "プロジェクトをピン留め",
   "48ac658eee08010e": "プロジェクトの設定",
   "7bb1f03cc97c271a": "プロジェクトを追加できませんでした",
+  "49bebc42afdc9546": "このフォルダー名の末尾に空白文字があります。プロジェクトパスでは末尾の空白を保持できません。フォルダー名を変更してから、もう一度選択してください。",
   "26e917e1e9996511": "Windows 形式のパスは Windows でのみサポートされます。",
   "2f2d2f8df1924538": "相対パスを使うにはアクティブなプロジェクトが必要です。",
   "d147f1131d17866e": "プロジェクトのアーカイブを解除できませんでした",
@@ -6748,7 +6760,7 @@
   "2c7dd1701c1e4878": "プロバイダーは差分なしでファイルの内容を記録しました。",
   "7af7238975f15a8f": "コードを読み込んでいます...",
   "0b9f7b7a24d4faf3": ["マシン、", ["label"]],
-  "4534a3778c71c17f": "N3 Code environment",
+  "4534a3778c71c17f": "N3 Code 環境",
   "6f06b922ea9c03e7": "このアプリにないマシン",
   "ad68fc61081a248e": "クラウド VM",
   "4d1054ac404cc03d": "Linux/WSL",
@@ -7080,9 +7092,9 @@
   "809d74fd98dd8b0f": "機能ブランチをチェックアウトして続行",
   "cfb1a85746fe42a4": "スターを付けています…",
   "567b7f461cf778d0": "スターをありがとうございます!",
-  "c19f6cbaf58251cf": "It really helps N3 Code grow.",
+  "c19f6cbaf58251cf": "N3 Code の成長の大きな助けになります。",
   "3c5be802ccc64b05": "GitHub を開く",
-  "b9ced8eca51ed670": "Enjoying N3 Code?",
+  "b9ced8eca51ed670": "N3 Code を気に入っていただけましたか？",
   "99020a2649fd8ba8": "GitHub でスターを付けてお知らせください!",
   "0bd1b8f50cb4b363": "GitHub でスターを付ける",
   "a9c009ddc444e832": "閉じる",
@@ -7090,7 +7102,7 @@
   "ae659281075cedc6": "コンピューターが接続されていません",
   "3ad17519c118edf8": "電源を入れ直すか、別のコンピューターを接続してください。",
   "1fa714c0c7855545": "エージェントはあなたのコンピューターで実行されます。",
-  "6c2067aed976bde7": "Your agents run on your computer. Start N3 Code there first.",
+  "6c2067aed976bde7": "エージェントはあなたのコンピューターで実行されます。まずそのコンピューターで N3 Code を起動してください。",
   "0e2f68b7c6915c72": "環境を開く",
   "6b4bbecf3df324fa": "サインインを再試行",
   "83be7aade7ff6360": "サインイン済み",
@@ -7420,7 +7432,7 @@
   "d71dae2d1974f886": ["終了するにはもう一度 ", ["shortcut"], " を押します"],
   "95edd468c7119d8f": "ビューを再度開けませんでした",
   "158a785cabe10dda": "ワークスペースパネル",
-  "b261c3cc163d1f72": "Browser previews are only available in the N3 Code desktop app.",
+  "b261c3cc163d1f72": "ブラウザーのプレビューは N3 Code デスクトップアプリでのみ利用できます。",
   "0391227db64b87f9": "ターミナルはプロジェクトのスレッドからのみ利用できます。",
   "102c7f0fb471514a": "ファイルはプロジェクトが開いているときのみ利用できます。",
   "f50dec606ae09c8d": "差分は Git リポジトリ内のサーバースレッドでのみ利用できます。",
@@ -7542,9 +7554,8 @@
   "d301890d58e8e79d": "再起動コマンドをコピーする際にクリップボード API を利用できませんでした。",
   "2bf4d5fc40e2f0fa": "再起動コマンドをクリップボードにコピーできませんでした。",
   "c2ccf5154b3befe3": [
-    "Update the N3 Code desktop apps on ",
     ["servers"],
-    "? They will close and relaunch on those machines."
+    " の N3 Code デスクトップアプリを更新しますか？それらのマシンでアプリが終了し、再起動します。"
   ],
   "4b615738deb70c94": "すべて更新",
   "fcd997c4fbc229c5": "更新コマンドをコピーしました",
@@ -7563,9 +7574,8 @@
   ],
   "bb3c0629dd10fa7b": "更新コマンドをコピーできませんでした",
   "cac0286c65bd4416": [
-    "Update the N3 Code desktop app that runs the ",
     ["serverLabel"],
-    "? It will close and relaunch on that machine."
+    " を実行している N3 Code デスクトップアプリを更新しますか？そのマシンでアプリが終了し、再起動します。"
   ],
   "791034d8f578b489": "更新コマンドをコピー",
   "e57d9acafee56822": "再起動コマンドをコピー",
@@ -7663,28 +7673,6 @@
   "6392f9e0f61ae70c": "プロジェクトはまだありません",
   "19df05d390e2c3ae": "すべてのプロジェクトを表示",
   "84fa7d3765db7e84": "スレッドはまだありません",
-  "57f6a7a84e965183": [
-    [
-      "count",
-      "plural",
-      {
-        "other": [["count"], " 件のリクエスト"]
-      }
-    ],
-    "が ",
-    ["thresholdSeconds"],
-    " 秒以上待機しています。"
-  ],
-  "f9bc0acb1ca61d7a": "リクエストを非表示",
-  "6e31427d97fded16": "リクエストを表示",
-  "c53fad41bd81565b": "一部のリクエストが遅延しています",
-  "66a2c5194e53910c": [
-    "開始: ",
-    {
-      "i": 1,
-      "v": "v"
-    }
-  ],
   "5a1318ba39deca58": [
     {
       "i": 1,
@@ -7993,6 +7981,25 @@
       }
     ]
   ],
+  "0c48e9d021669ff5": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          [
+            "term",
+            "select",
+            {
+              "cr": [["count"], " 件の変更リクエスト"],
+              "mr": [["count"], " 件のマージリクエスト"],
+              "other": [["count"], " 件のプルリクエスト"]
+            }
+          ]
+        ]
+      }
+    ]
+  ],
   "156e2b42b0b5133e": [
     [
       "count",
@@ -8020,8 +8027,7 @@
     },
     " 件をリンクされた項目で表示"
   ],
-  "56f37ff8ca568059": "スタック",
-  "6831e9a46cbd8939": "チェーン",
+  "4d6f7abb7c73b034": "スタック",
   "3326a14ee3ac5341": "チャットに追加",
   "54346cbaeca965aa": "コピー",
   "e210444d674a40d1": "貼り付け",
@@ -8149,9 +8155,10 @@
   "d8b012879dd4aea8": ["画像の添付ファイル、", ["name"], "、", ["size"]],
   "c8cd74c7315ff2e9": ["利用できないコンテキスト、", ["label"]],
   "37f1cbba3275d771": "このインストールは正しいアーキテクチャを使用しています。",
-  "4a49bb22fa897ef7": "This Mac has Apple Silicon, but N3 Code is still running the Intel build under Rosetta. Download the available update to switch to the native Apple Silicon build.",
-  "6a7ab14e515a5a6f": "This Mac has Apple Silicon, but N3 Code is still running the Intel build under Rosetta. Restart to install the downloaded Apple Silicon build.",
-  "3a63148ee171798c": "This Mac has Apple Silicon, but N3 Code is still running the Intel build under Rosetta. The next app update will replace it with the native Apple Silicon build.",
+  "4a49bb22fa897ef7": "この Mac は Apple Silicon ですが、N3 Code はまだ Rosetta で Intel ビルドを実行しています。ネイティブの Apple Silicon ビルドに切り替えるには、利用可能な更新をダウンロードしてください。",
+  "6a7ab14e515a5a6f": "この Mac は Apple Silicon ですが、N3 Code はまだ Rosetta で Intel ビルドを実行しています。ダウンロードした Apple Silicon ビルドをインストールするには再起動してください。",
+  "3a63148ee171798c": "この Mac は Apple Silicon ですが、N3 Code はまだ Rosetta で Intel ビルドを実行しています。次回のアプリ更新でネイティブの Apple Silicon ビルドに置き換えられます。",
+  "50423d47fe8e463f": "このコピーでは更新をインストールできません。AppImage を直接実行するか、Ubuntu または Debian で .deb パッケージをインストールしてください。",
   "58403ab5a809153d": [
     "更新 ",
     ["version"],
@@ -8176,6 +8183,7 @@
     " をダウンロードしました。クリックすると再起動してインストールします。"
   ],
   "048f1619c9b7a71d": "更新に失敗しました",
+  "c38ec1ad5100c82e": "手動更新が必要です",
   "b80079f025b79057": [
     "この ",
     ["build"],
@@ -8187,11 +8195,11 @@
   "1d45e88138b4a837": "更新をダウンロードできます",
   "f44a122983fb1952": "更新をインストールできます",
   "8151946a0ed00dac": [
-    "Install update ",
+    "更新 ",
     ["version"],
-    " and restart N3 Code?\n\nAny running tasks will be interrupted. Make sure you're ready before continuing."
+    " をインストールして N3 Code を再起動しますか？\n\n実行中のタスクはすべて中断されます。準備ができていることを確認してから続行してください。"
   ],
-  "d61877b8b2a73528": "Install update and restart N3 Code?\n\nAny running tasks will be interrupted. Make sure you're ready before continuing.",
+  "d61877b8b2a73528": "更新をインストールして N3 Code を再起動しますか？\n\n実行中のタスクはすべて中断されます。準備ができていることを確認してから続行してください。",
   "592fa6b64e637926": "このビルドでは自動更新を利用できません。",
   "21f3082feec7a4a3": "更新を利用できません",
   "785d723afe13e35d": "更新を確認",
@@ -8267,7 +8275,6 @@
   "f5abe37d221769d7": "新しいグループ…",
   "78b96e6088c4cb45": "グループから削除",
   "53f81ff92ff07943": "スレッド ID",
-  "5d17cc8341b19ee1": "スレッドのリンク",
   "f9849d33b5718e2e": "ピン留めを解除",
   "1d0c0c1419decff5": "ピン留め",
   "7e902de2e09b5afc": "スヌーズを解除",
@@ -8286,6 +8293,8 @@
   "4e4aef4304d3d46b": "メインウィンドウに戻る",
   "fdce7a834dd0dc4e": "別ウィンドウで開く",
   "4412f47232ce48f8": "引き継ぐ",
+  "3e8600bbd366d3b6": "リンクをコピー",
+  "dbffeb94bb6f66bb": "その他をコピー",
   "232e5d23fb153493": "アーカイブ",
   "3929694003d683ca": "削除…",
   "22cdd22bba830acc": "削除",
@@ -8335,15 +8344,15 @@
   ],
   "36d32aa585e17cec": [
     ["label"],
-    " runs N3 Code ",
+    " では N3 Code ",
     ["serverVersion"],
-    ", but this desktop is ",
+    " が実行されていますが、このデスクトップは ",
     ["appVersion"],
-    ", and that server could not accept its pairing. Restart the T3 server on ",
+    " のため、サーバーがペアリングを受け付けられませんでした。",
     ["label"],
-    " so it runs ",
+    " の T3 サーバーを再起動して ",
     ["appVersion"],
-    ", then retry."
+    " を実行してから、再試行してください。"
   ],
   "c491de1edb2de01a": "この環境を接続するには T3 Connect にサインインしてください。",
   "1ffd2114f5398807": "T3 Connect のセッションを利用できません。",
@@ -8515,7 +8524,7 @@
   "d13cfe60eca8e859": ["最初のコミットなしで ", ["name"], " を作成しました"],
   "9415847bb6dca558": [["error"], " プロジェクトは ", ["path"], " にあります。"],
   "6d9a543832f6486a": [["error"], " このクライアントが同期されると、サイドバーに表示されます。"],
-  "77dd87926435dfb8": "N3 Code could not add the project.",
+  "77dd87926435dfb8": "N3 Code はプロジェクトを追加できませんでした。",
   "fb68ae7ea4686b5e": "選択した環境に接続して、もう一度お試しください。",
   "12c17fc60b42a941": [["environment"], " を接続して、もう一度お試しください。"],
   "03a98c96b3759e56": ["現在の環境の ", ["title"]],
@@ -8550,7 +8559,7 @@
     ["command"],
     " を実行してください。"
   ],
-  "6e3200a9fd6b3406": "N3 Code could not open a new thread.",
+  "6e3200a9fd6b3406": "N3 Code は新しいスレッドを開けませんでした。",
   "6e01e12de3f3f856": "このマシンはプロジェクトなしでスレッドを開始できません。",
   "2154e532c4f5d9e7": "トリアージを開始しています…",
   "d8110806b37e275e": "スレッドを作成できませんでした",
@@ -8859,7 +8868,7 @@
     " に再接続してください。"
   ],
   "886648d451e3a22e": "プレビューはデスクトップ専用です",
-  "abd745057d81a919": "Open N3 Code in the desktop app to use the in-app preview.",
+  "abd745057d81a919": "アプリ内プレビューを使うには、デスクトップアプリで N3 Code を開いてください。",
   "ea57f4b5a0a6b25f": [
     [
       "mode",
@@ -9032,14 +9041,14 @@
   "c54cc9c75db9dc58": "自分で開始したばかりのサインインだけを承認してください。",
   "e9f4b93c4ec30453": "サインインコード",
   "86850677ac3895d7": [
-    "Get one from Use N3 Code in another app (MCP), Settings → Sharing & access, or",
+    "[他のアプリで N3 Code を使用 (MCP)]、[設定] → [共有とアクセス]、またはこのマシンで",
     " ",
     {
       "t": "code",
       "i": 1,
       "c": "t3 auth pairing create"
     },
-    " on this machine."
+    " を実行して取得します。"
   ],
   "49e3cf16b3ac3e5f": "アクセス",
   "9699d255b374e215": "許可する操作",
@@ -9373,6 +9382,9 @@
   "a8175464e9a87042": "その他の承認オプション",
   "6c11f1262e9345cf": "質問とオプションを表示",
   "8d81f55316b149aa": "質問とオプションを非表示",
+  "4664bc74668eba7f": "質問",
+  "495fcf43280549d1": [["provider"], " が回答を待っています"],
+  "f2491d1cd8ba6272": "エージェントが回答を待っています",
   "2b5e43938bc6c7cf": "回答せずに質問を閉じる",
   "22fd06b218d9da8a": "送信しています...",
   "90fb00d7799dd2a1": "送信",
@@ -9536,12 +9548,12 @@
   "51e0f242bd644054": "拡大した動画のプレビュー",
   "3ec8b826fe5d5456": "拡大した画像のプレビュー",
   "d9a3a57899d29e65": "描画をキャンセル",
+  "5e042a9c692125e7": "前のメディア",
+  "99a118d99dd0626c": "画像に描画",
   "10f12314e3757c24": "動画のプレビューを閉じる",
   "1b151e9e571d226f": "画像のプレビューを閉じる",
-  "5e042a9c692125e7": "前のメディア",
   "ee904ce2d9eb12e8": "この画像を読み込めませんでした。",
   "66641d0669ac2b37": "画像を利用できません。ファイルが移動または削除された可能性があります。",
-  "99a118d99dd0626c": "画像に描画",
   "2b36dc7c5be8ad4e": "次のメディア",
   "49e543f73bb88d18": "この環境に再接続してから、もう一度メディアを開いてください。",
   "d6b607cda6d4b09c": "環境から無効なメディア URL が返されました。",
@@ -9549,8 +9561,8 @@
   "87d0ae0723ba75d1": "この内容だけがこのマシンから送信されます。「送信」を押すまで何も送信されません。",
   "bf19826f81484328": "会話を含める",
   "ddb7e6f8ce99e657": "このマシンでエージェントを実行できる人だけが、送信または拒否できます。",
-  "03c1eb603c112f47": "送信しない",
   "653405e4ed498d9f": "送信",
+  "03c1eb603c112f47": "送信しない",
   "f983c86e40757526": [["lineStart"], " 行目"],
   "a2d36524ccd2b5fb": [["lineStart"], "–", ["lineEnd"], " 行目"],
   "f63fb71a692af97e": "ファイルの内容",
@@ -9606,9 +9618,9 @@
   "f857fb59247dda45": "このスレッドを別のマシンに移動しますか？",
   "1ad453f8658db1fe": "会話とコードが、未コミットの変更も含めて移動します。このコピーは読み取り専用になります。",
   "6b2743e5e1d65c18": "このマシンでエージェントを実行できる人だけが、移動または拒否できます。",
-  "21d0ab2cb7685f9c": "今はしない",
   "599ad83173ef7607": "移動",
   "8d565e4ae2a09706": "リンクして移動",
+  "21d0ab2cb7685f9c": "今はしない",
   "7a8be2a02eeeb420": ["拡大した ", ["title"], " のプレビュー"],
   "d14a69aabac45068": "縮小",
   "f4dee37d2c7da429": "ズームをリセット",
@@ -9794,14 +9806,14 @@
     },
     " アプリを読み込めません"
   ],
-  "247271111f0b1553": [["server"], " にサインイン"],
   "6a8ce5846e51d3bd": ["T3 Code のエージェントで ", ["server"], " をオフにする"],
   "44217ed844aab32e": [["server"], " へのサインインを今後求めない"],
+  "247271111f0b1553": [["server"], " にサインイン"],
   "f43fa890850a3e27": "オフ",
   "34866ffe6c166212": "オフにする",
   "7833bb766b06f6d4": "今後表示しない",
   "03266c0790a8be16": [["server"], " にサインインしました"],
-  "8046fe0597236645": [["server"], " needs a sign-in in N3 Code"],
+  "8046fe0597236645": [["server"], " は N3 Code でのサインインが必要です"],
   "40444c5493b45927": "エージェントがこのサーバーを使うにはサインインが必要です。ブラウザでサインインを完了してください。",
   "8aecbd38f1facf71": "ブラウザーでアクセスを許可してください。その後、読み込まれない場合があるページが開きます。そのページのアドレスをコピーして、ここに貼り付けてください。",
   "2281dc87b05d4a4c": "サインインを開始しています…",
@@ -10089,7 +10101,7 @@
   "0a390286be34ef82": "保存中",
   "aa48b4d278b7fae5": "入力欄で編集中",
   "49414ffb9aed57ab": "キューから削除",
-  "d7cab885ff8fe516": "Sent by N3 Code",
+  "d7cab885ff8fe516": "N3 Code から送信",
   "ded43a280aed9f20": "スレッドを開く",
   "7635dd64bbbe10ec": "自動化を開く",
   "a5f0bcfda41e0b8c": "読み上げを再開",
@@ -10103,9 +10115,9 @@
   "88e63f144acff25e": "読み上げを停止",
   "912fdb97fe4427d7": "音声の生成をキャンセル",
   "6f0e108a57a89d78": "プルリクエストを利用できません",
-  "da0e75fdcbf9758b": "Update this environment's N3 Code server to browse pull requests.",
+  "da0e75fdcbf9758b": "プルリクエストを参照するには、この環境の N3 Code サーバーを更新してください。",
   "9d4dd7d1d3c2c1bf": "Issue を利用できません",
-  "a31165ca05f6c980": "Update this environment's N3 Code server to browse issues.",
+  "a31165ca05f6c980": "Issue を参照するには、この環境の N3 Code サーバーを更新してください。",
   "d11234c744676a1e": [["label"], "を表示"],
   "993dcd04611f9571": "安全に保存",
   "37369a29116b293b": "サブエージェント一覧に戻る",
@@ -10469,6 +10481,8 @@
   "552e139c0166cffe": "ペースどおり",
   "e9a32d3bc6c4b17d": "ペースより遅い",
   "0424f7ef1bbd30f8": "上限",
+  "1d28859f957f9a4b": "使用済み",
+  "b542cf2e60ab1a0a": "残り",
   "4dd4656ecbf1e048": "設定する",
   "f70dcd91536eb023": "コンテキストウィンドウ",
   "000eb0d8ff801e9b": "コンテキスト",
@@ -10480,16 +10494,16 @@
   "f706aecb14cff5d5": ["入力: ", ["tokens"], ", ", ["cached"], " キャッシュ済み"],
   "4dfea773d58f15a8": ["入力: ", ["tokens"]],
   "a9de1f058a7e1f55": ["出力: ", ["tokens"]],
-  "95937b8d260b6a03": ["期間の残り ", ["timeLeft"], "%"],
-  "faee49a94a7f52f7": [["duration"], " 後にリセット · ", ["time"]],
-  "97e259062514b692": ["残り ", ["left"], "%"],
-  "ce5c14971ba74aae": [["label"], ": ", ["used"], "% 使用済み"],
-  "b2623d5adf5b4887": [["label"], ": 残り ", ["left"], "%"],
   "8e3bdf76bd97ef90": "サインイン済みのアカウント",
+  "95937b8d260b6a03": ["期間の残り ", ["timeLeft"], "%"],
   "f6729ad1815600e9": [["duration"], "後に +", ["percent"], "% · ", ["time"]],
+  "faee49a94a7f52f7": [["duration"], " 後にリセット · ", ["time"]],
   "cc79e9adf707d227": ["取得元: ", ["sources"]],
   "ca834f7ebabb9f37": [["label"], ": ", ["accounts"], " 個のアカウントで ", ["used"], "% 使用済み"],
+  "ce5c14971ba74aae": [["label"], ": ", ["used"], "% 使用済み"],
   "bdcef6cf8a531442": [["label"], ": ", ["accounts"], " 個のアカウントで残り ", ["left"], "%"],
+  "b2623d5adf5b4887": [["label"], ": 残り ", ["left"], "%"],
+  "97e259062514b692": ["残り ", ["left"], "%"],
   "fb9a968239b0bfc2": [["label"], ": ", ["value"]],
   "3484ce88f43275a5": "管理者へのリクエストをコピーする際にクリップボード API を利用できませんでした。",
   "2009fe299751c846": "管理者へのリクエストをクリップボードにコピーできませんでした。",
@@ -10586,9 +10600,10 @@
   "3e43ba38dc317506": ["この会話を ", ["parentTitle"], " に統合"],
   "74a75caba8d196d3": "この会話を元の会話に統合",
   "70072b424c800470": ["サブエージェント ", ["threadTitle"], " を停止"],
+  "dff03ea9a1e7f90c": "右パネルを閉じる",
+  "06dea1c0b1c820eb": "サブエージェントをパネルで開く",
   "010274c4de338057": ["系譜 · ", ["runningCount"], " 件実行中"],
   "205aebd39280171b": "系譜",
-  "06dea1c0b1c820eb": "サブエージェントをパネルで開く",
   "e9cc11706d0f04d4": "その他のスレッド操作",
   "e570baebc968676c": ["サイドチャット · ", ["runningSideChats"], " 件実行中"],
   "f3867dc4375508d8": "サイドチャット",
@@ -10813,6 +10828,15 @@
   "3a02a2fef4bc8115": "アクティビティ",
   "2e3883e61e916493": "画像",
   "ba2e438fdf4bed98": "ツール呼び出し",
+  "63765670d612e2c0": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["アクティブなエージェント ", ["count"], " 個"]
+      }
+    ]
+  ],
   "f4863adc6ba72b82": "セットアップスクリプト",
   "573cc24c455d486e": [
     "バックグラウンドのセットアップがまだ実行中です: ",
@@ -10850,7 +10874,7 @@
   "75cdbffdefbbae3a": "超高速モード オン",
   "79c3a186139f8c86": "高速モード オン",
   "a772b49a38a3db40": "何が問題でしたか？",
-  "55974353e42e90f3": "The agent reads N3 Code's logs and source here, and asks before it applies a fix or posts anything.",
+  "55974353e42e90f3": "エージェントはここで N3 Code のログとソースを読み取り、修正の適用や投稿の前に確認します。",
   "b29e1856c4aab31f": "このマシン",
   "275a97b4af3c6482": "ターミナル用のコマンドをコピー",
   "e7588632064e0364": "コピーしました",
@@ -10990,6 +11014,7 @@
   "c9be494877701d18": "ワークツリーのセットアップがキャンセルされました",
   "0064c9cb5e658322": "スキップ",
   "b45e82f739d3d83f": "ワークツリーのセットアップ",
+  "80d58a3fd4e4212a": "プロジェクト",
   "8747248ce40d33be": "ブランチ",
   "6769d95831ddd2d2": "ベース",
   "8a26eab2f53bfc4e": "パス",
@@ -11427,7 +11452,7 @@
   "5f22769ea6e0ca23": "モバイルクライアント",
   "e3fdf96d0915cc82": "環境から通知を受け取るモバイルデバイスです。",
   "fe4e834cd36123fe": "モバイルクライアントはありません",
-  "186ab73dc2907769": "Install N3 Code on your phone and sign in to T3 Connect to get push notifications and Live Activities.",
+  "186ab73dc2907769": "プッシュ通知とライブアクティビティを受け取るには、スマートフォンに N3 Code をインストールして T3 Connect にサインインしてください。",
   "de111af2fe5653a6": "モバイルクライアントを読み込めませんでした",
   "789f6d23627d33da": "T3 Connect の設定",
   "095fd3460c161958": "T3 Connect アカウントにはもう登録されていません。",
@@ -11604,7 +11629,7 @@
   "d87189f4efe88d9a": "しばらくしてからもう一度お試しください。",
   "cd54512f1e4f9f95": "参加を待っているマシン",
   "f640237cc3848e8d": [
-    "Reported: ",
+    "申告: ",
     {
       "i": 1,
       "v": "v"
@@ -11614,8 +11639,7 @@
       "i": 2,
       "v": "v"
     },
-    ", N3 Code",
-    " ",
+    "、N3 Code ",
     {
       "i": 3,
       "v": "v"
@@ -11648,20 +11672,20 @@
   "cc1b93a186ef9ecd": "実行ファイルを検証しています",
   "3d8d39f959fa89d0": "インストールを有効化しています",
   "3b60fb128c3c1e17": "リレークライアントをインストールしますか？",
-  "cb9d7d4d61c966b3": "N3 Code is preparing this environment for secure access through T3 Connect.",
-  "c871662337be8ecf": "N3 Code needs the relay client to make this environment available through T3 Connect.",
+  "cb9d7d4d61c966b3": "N3 Code は、T3 Connect 経由で安全にアクセスできるよう、この環境を準備しています。",
+  "c871662337be8ecf": "この環境を T3 Connect 経由で利用できるようにするには、リレークライアントが必要です。",
   "6ea64dac7a097177": [["step"], " / ", ["total"]],
   "8ad71d41ce8a808e": "リレークライアントのインストールの進行状況",
-  "828a581a0b8fb661": "Keep N3 Code open while the relay client is installed.",
+  "828a581a0b8fb661": "リレークライアントのインストール中は N3 Code を開いたままにしてください。",
   "0932e0330e2f409d": "マネージドリレークライアント",
   "9064a8922bed1d91": [
-    "N3 Code will download and install version",
+    "N3 Code はバージョン",
     " ",
     {
       "i": 1,
       "v": "v"
     },
-    " locally."
+    " をローカルにダウンロードしてインストールします。"
   ],
   "f042fc0f38af7e57": "ダウンロードしてインストール",
   "07aba5247a9f1d38": [
@@ -11712,8 +11736,6 @@
   "525b4957642458df": "この SSH の確認プロンプトは期限切れです。もう一度接続してください。",
   "f76ea65218a25f9f": "SSH の確認が必要です",
   "f1e45144bf84b1f0": [
-    "Enter the password or verification code required by",
-    " ",
     {
       "t": "code",
       "i": 1,
@@ -11722,7 +11744,7 @@
         "v": "v"
       }
     },
-    ". N3 Code passes your response to the local SSH process and keeps it in memory to reuse for this host. N3 Code does not write it to disk."
+    " が要求するパスワードまたは確認コードを入力してください。N3 Code は応答をローカルの SSH プロセスに渡し、このホストで再利用するためにメモリに保持します。ディスクには書き込みません。"
   ],
   "1c26f62937f27d39": "SSH キーでパスワードを代用できる場合もありますが、サーバーによっては確認コードが必要です。",
   "542ef10ed251b050": "折りたたみコマンドがタイムアウトしました。",
@@ -12640,7 +12662,7 @@
     " にそのアドレスを提供します。各アプリには引き続きあなたの承認が必要です。"
   ],
   "0433d09e488ada99": ["まず ", ["environment"], " に接続してください。"],
-  "19143c2f63064689": ["Update N3 Code on ", ["environment"]],
+  "19143c2f63064689": [["environment"], " の N3 Code を更新"],
   "77270e69fabec88c": ["このデバイスには ", ["environment"], " のリレー表示の権限が必要です。"],
   "a9698336bd4db2c3": ["対処法: ", ["fix"]],
   "36416b5a3acb3ea3": [["environment"], " で T3 Connect をオンにする"],
@@ -12678,12 +12700,11 @@
   "88f60e3d23ebcdd8": "T3 Connect を確認しています…",
   "5492129175e04f8d": "T3 Connect アカウントのトンネルを使い切りました。",
   "55f6eabff49076ec": [
-    "Restart N3 Code on ",
     {
       "i": 1,
       "v": "v"
     },
-    "."
+    " で N3 Code を再起動してください。"
   ],
   "82b53d699f86a160": "どのアプリですか？",
   "9df5ffc1581d2291": "その他…",
@@ -12780,7 +12801,7 @@
   "4c55f95d7bf70897": "設定を読み取れませんでした",
   "a88b5d1676f9a308": "接続中です",
   "a57764994115b134": "保存された設定を読み込めませんでした。",
-  "26865edafa3724cf": "N3 Code could not confirm this workspace.",
+  "26865edafa3724cf": "N3 Code はこのワークスペースを確認できませんでした。",
   "cc423ba542c74378": "再読み込み",
   "148cf2b3cf1dc68a": "サインインコードのコピー中にクリップボード API を利用できません。",
   "462408c0af7ee994": "サインインコードをクリップボードにコピーできませんでした。",
@@ -12898,7 +12919,6 @@
   "c3d8d2c3bec5635f": "セットアップ",
   "5efc72c86adec3f5": "この接続ではターミナルを操作できません。",
   "441292fac46ad155": "この接続ではエージェントを管理できません。",
-  "ee4d104c54e60bd3": "エージェント",
   "179565d65b7426ab": "エージェントを追加",
   "df94c015517e1027": "エージェントをセットアップ",
   "1f8486f9b5a75976": "使用状況へのアクセスを保存できませんでした",
@@ -12934,7 +12954,7 @@
   ],
   "7f07dbeb56cf7789": ["プロジェクトを再確認できませんでした。", ["error"]],
   "37594e7aadec2c39": "スマートフォン",
-  "c3e38f2cfc9834fa": "N3 Code app for iPhone and Android",
+  "c3e38f2cfc9834fa": "iPhone と Android 向けの N3 Code アプリ",
   "d555ef79e7e50037": "T3 Connect を確認",
   "13cf23e550bff7c3": "T3 Connect はオンですが、アプリからこのコンピューターに接続できません。",
   "2a87380f9cfca8b4": "サインインしました。アプリから接続できるよう、このコンピューターを共有してください。",
@@ -12984,14 +13004,14 @@
   "e91952ce5869d80c": "たった今",
   "216ab7514aea1d61": "エージェントなしで開始",
   "ecc4ca611cefb226": [
-    "N3 Code collects pseudonymous product usage data to improve the app. To opt out, see the",
+    "N3 Code はアプリの改善のために仮名化された製品の使用状況データを収集します。オプトアウトの方法は",
     " ",
     {
       "t": "a",
       "i": 1,
-      "c": "privacy policy"
+      "c": "プライバシーポリシー"
     },
-    "."
+    " をご覧ください。"
   ],
   "b33f35083757b42c": [
     {
@@ -13014,12 +13034,12 @@
   "2e2db5059c528f47": "参照",
   "53d6f3510e1d2505": "プロジェクトを取り込む",
   "4d3cd5a38881c51d": [
-    "N3 Code can read your ",
+    "N3 Code は、",
     {
       "i": 1,
       "v": "v"
     },
-    " session history to find the folders you worked in, and their git remotes."
+    " のセッション履歴を読み取り、作業したフォルダとその git リモートを見つけることができます。"
   ],
   "f38cfff76578bff1": "プロジェクトを探す",
   "1c90379ba4454864": "これらのエージェントの使用状況も表示する（上限の確認のためにサインイン情報を読み取る場合があります）",
@@ -13037,7 +13057,7 @@
     },
     " の履歴から"
   ],
-  "ca1c97754feb2dd8": "Use N3 Code on your phone",
+  "ca1c97754feb2dd8": "スマートフォンで N3 Code を使う",
   "37c66042ce1906da": "スマートフォンでスキャンしてアプリを入手してください。",
   "1b4364ef89b07f35": "T3 Connect を確認できませんでした。",
   "7b10d40dd15938e5": "スマートフォンからこのコンピューターに接続できます。同じアカウントでアプリにサインインしてください。",
@@ -13139,7 +13159,7 @@
   ],
   "ea8745cfdf25286d": "Cookie を消去",
   "2f7b5572591cd41e": "キャッシュを消去",
-  "a51b5335cd0624c0": "Preview is only available in the N3 Code desktop app.",
+  "a51b5335cd0624c0": "プレビューは N3 Code デスクトップアプリでのみ利用できます。",
   "4c3c081c81a78125": "ブラウザーのプレビューを操作するには、プレビューへのアクセス権を付けてこのクライアントをもう一度ペアリングしてください。",
   "62b5ae473fdf126c": [["url"], " を履歴から削除"],
   "88520f583bd9918c": "詳細を非表示",
@@ -13208,7 +13228,7 @@
   "b0a1af4e89b4e8f3": "選択した要素をキャプチャできませんでした",
   "41ac21fdaa637d6d": "注釈はスクリーンショットなしで保持されました。",
   "9549a160004549ab": "ページが読み込まれませんでした。ページが表示されるまで要素の選択は利用できません",
-  "73ac562fd94ab7da": "This tab is open in the N3 Code desktop app.",
+  "73ac562fd94ab7da": "このタブは N3 Code デスクトップアプリで開いています。",
   "f106196e1bc1a00a": "プレビューをポップアウトできません",
   "0e3e43dd1a4b9723": "フローティングのブラウザープレビュー",
   "8e68e7854bab1b9f": "ポップアウトしたプレビューを閉じる",
@@ -13239,7 +13259,7 @@
   "38227f5b6b4c543f": "このプロンプトを開く",
   "167cf684e9d85641": "下書きとして開きます。[送信] を押すまで何も実行されません。",
   "7c0f0bd5e505a698": "このスレッドを開く",
-  "d3e166044851e586": "It opens in N3 Code if you're connected to the machine it runs on.",
+  "d3e166044851e586": "実行中のマシンに接続していれば、N3 Code で開きます。",
   "cbc73ea0c2e9b6cb": "あなたのスレッドの 1 つを開きます。",
   "368639f5fb5b6e49": ["プルリクエスト ", ["pullRequest"]],
   "b70691c3397cbb6f": ["リポジトリ ", ["repository"]],
@@ -13249,15 +13269,10 @@
       "count",
       "plural",
       {
-        "one": [
-          "N3 Code removed ",
-          ["count"],
-          " hidden character. Read the prompt before you send it."
-        ],
         "other": [
-          "N3 Code removed ",
+          "N3 Code は ",
           ["count"],
-          " hidden characters. Read the prompt before you send it."
+          " 個の隠し文字を削除しました。送信する前にプロンプトを読んでください。"
         ]
       }
     ]
@@ -13266,7 +13281,7 @@
   "60abb7032bfcfda5": "デスクトップアプリで開く",
   "74da45ffb53c3ab1": "このプロンプトには隠し文字が含まれていました。悪意がある可能性があります",
   "2053d7c11214c657": "ここで続行",
-  "4bd28cd685718a07": "Get N3 Code",
+  "4bd28cd685718a07": "N3 Code を入手",
   "d2e48075c05360e5": "選択を記憶する",
   "f3498c9e655a4498": [
     "リンクで指定された ",
@@ -13281,7 +13296,7 @@
     " で提供されていないため、そのプロバイダーのデフォルトのモデルを使用します。"
   ],
   "4b20f4873b1cf837": "現在、プロジェクトなしでスレッドを開始できるマシンがありません。",
-  "074ae7ad205649d8": "This machine cannot clone from a link. Update N3 Code on it, or clone the repository from the command palette.",
+  "074ae7ad205649d8": "このマシンはリンクからクローンできません。N3 Code を更新するか、コマンドパレットからリポジトリをクローンしてください。",
   "d15324f768b3e25e": "クローンは開始されましたが、プロジェクトが表示されませんでした。",
   "59be9c259fa76f57": [["repository"], " をクローンしています"],
   "1fe57bd1a1dcff23": "クローンが完了したら、もう一度このリンクを開いてください。",
@@ -13316,8 +13331,19 @@
   "f0e72f780902f355": "プルリクエストの URL または #42",
   "ec4bf0bce12d6b9c": "リンクしています...",
   "3e42814d5a07cf27": "リンク",
+  "d623762e04508b76": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " が ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " へのマージを希望しています"
+  ],
   "2fa87a620c5db1e0": "プルリクエストをリンク",
-  "49c4ec00e1d9271b": "URL、またはこのスレッドのリポジトリでの番号を指定して、プルリクエストをこのスレッドに関連付けます。",
   "0c29d9cc83d6b7a4": "メンテナーのアクセス設定を保存できませんでした",
   "df7748381aa2e73b": [
     [
@@ -13680,24 +13706,14 @@
   "9864e63ca4ff358a": "入力欄を閉じる",
   "29fb3b6df867952f": "コメント",
   "3b15f9504d621ef8": "レビューを送信できませんでした",
-  "30f9faf608c0b074": [
-    [
-      "term",
-      "select",
-      {
-        "cr": "変更リクエストが承認されました",
-        "mr": "マージリクエストが承認されました",
-        "other": "プルリクエストが承認されました"
-      }
-    ]
-  ],
+  "c92c71007261fb79": "レビューを送信しました",
   "ea920c951eb5d3d8": "競合を解決",
   "d5c847f276c0b2f0": [["label"], ": 要件を満たすとホストが自動的にマージします"],
   "4e4c2216dece760d": "有効にしています...",
   "5bfd2fec5d870931": "承認しています...",
   "b581e95321046024": "承認しますか？",
   "4126e9ffcc03ecca": "ワークフローの実行を承認",
-  "444097f14feb63c5": "承認済み",
+  "f398801cdffd7c63": "承認済み（あなた）",
   "1549a5d96bbb3b25": "承認",
   "249c643b02ef3ea5": [
     "この",
@@ -14276,7 +14292,6 @@
   "2bc15e77eb0c700f": "古い",
   "9dde74668b73ad29": "返信",
   "0bfeccb3889fefd7": "コメント",
-  "c92c71007261fb79": "レビューを送信しました",
   "0521b5748d7f17ca": "変更をリクエスト",
   "796008d45d7ae861": "ホストがレビューを拒否しました。下書きは残っているので、もう一度お試しください。",
   "58b486c702e22919": "レビューの概要 (省略可)",
@@ -14302,6 +14317,12 @@
   "4b06ecc433d44388": "一致するアクセス権を持つユーザーはいません。",
   "5b111d965d62ac52": "アクセス権を持つユーザーを読み取れませんでした。",
   "6f3a7b3922cc79e5": "依頼済み",
+  "f123603fdca4349c": "チェック失敗",
+  "f73f0112ae73e143": "自分のレビュー",
+  "a96d64f451f486ff": "チェック実行中",
+  "c4da46c1c7f9360f": "レビューが必要",
+  "8bab2d861adc005b": "マージ可能",
+  "6b283ade3bc91978": "チェック成功",
   "3625557b4fc8ba68": "説明内で一致",
   "ad822604a0059e71": "説明内で一致",
   "e11c623ba869d152": "このリポジトリで利用できるマージ方法はありません。",
@@ -14762,7 +14783,7 @@
   "a29603c0eaad2794": "プルリクエストを検索、または label:bug",
   "15ee8bc75c1646fe": "先にプルリクエストを選択してください",
   "73b5306b70c02abc": "プルリクエストを読み込んでいます…",
-  "4e423966c4799e31": "Update your N3 Code servers to browse pull requests.",
+  "4e423966c4799e31": "プルリクエストを参照するには N3 Code サーバーを更新してください。",
   "afacf4f25b6a2a2a": [["error"], " 最後に読み込んだプルリクエストを表示しています。"],
   "0dbb6316a2cd3f42": "プルリクエストを更新しています",
   "46980a32845968e2": "さらに読み込んでいます",
@@ -14808,22 +14829,31 @@
   "4b45e056cfaefaf6": "スレッドから除外",
   "5f029a6440de2840": "リンクされた項目を利用できません",
   "f4c3f09d10b451b3": "スレッドの環境を利用できません。",
-  "7079fde621bea037": [
+  "d2645d42c8609ac7": [
     [
-      "openCount",
+      "count",
       "plural",
       {
-        "other": [["openCount"], " 件オープン"]
-      }
-    ],
-    " · ",
-    [
-      "linkCount",
-      "plural",
-      {
-        "other": [["linkCount"], " 件リンク済み"]
+        "other": [["count"], " 件リンク済み"]
       }
     ]
+  ],
+  "5b244ccb8a5d771e": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 件オープン"]
+      }
+    ]
+  ],
+  "a3d03da7c8b9912e": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " ",
+    "にリンク"
   ],
   "106c1bf3308a8c33": "監視中: チェックの完了、コメントの追加、ブランチの競合が発生するとエージェントが起動します",
   "15a560968264b0ed": "開く",
@@ -14914,7 +14944,6 @@
   "a47b852425d1385a": "マージ済み",
   "1b604ba15b1939c0": "ホストで開く",
   "90affb45e8855742": [["host"], " で開く"],
-  "3e8600bbd366d3b6": "リンクをコピー",
   "6a3ad942ccef649c": "リンクをコピーできませんでした",
   "aa33f1bf18961089": "レビューを依頼されたもの",
   "01ae2533bad86ff9": "作成したもの",
@@ -14941,6 +14970,7 @@
   "573791b020560b33": "すべてのチェックに成功しました",
   "0e5132973ebc16b0": "一部のチェックが成功しませんでした",
   "9aac6b5a4c32e535": "一部のチェックがまだ完了していません",
+  "444097f14feb63c5": "承認済み",
   "1c995f89461b6918": "以前の変更を承認",
   "359dba03e38fe003": "以前の変更に対して変更をリクエスト",
   "bc9204b56ac17f2f": "以前の変更に対するレビューは却下されました",
@@ -15009,6 +15039,7 @@
   ],
   "3067f0998a85baff": [["login"], " のプロフィールを開く"],
   "e8f34134e0717d84": "プロフィールを開く",
+  "7a05b13179a956f4": "書き込み権限がないため、あなたの承認は表示されますが、必須レビューには数えられません。",
   "536afa69113b3cdc": "自分にレビューがリクエストされた PR",
   "3c0e3770fb13d6a9": "スタックのデータが古い可能性があります。更新できませんでした。",
   "3b020e1cfbe7b7de": "スタックを更新しています… 保存されたデータを表示しています。",
@@ -15344,6 +15375,10 @@
   "b248f0d328e78d43": "アーカイブ済みのスレッドを読み込んでいます",
   "27c561953cf60eb0": "アーカイブ済みのスレッドを読み込めませんでした",
   "d0091af66f464127": "接続済みの環境を確認しています。",
+  "a1cf50ddc345b7f3": "アーカイブ済みのスレッドを検索",
+  "7396d44bd1e6a2d7": "検索をクリア",
+  "17465962a6b31078": "一致するアーカイブ済みのスレッドはありません",
+  "bf48d23c0e9359d6": "別のタイトル、プロジェクト、または環境を試してください。",
   "5792186af998d39a": [
     "アーカイブ: ",
     {
@@ -15507,8 +15542,8 @@
   "cd5e05a529847cb4": "システム設定を開けませんでした。もう一度 [許可] を試してください。",
   "47fc369e9a4a7dd4": "フルディスクアクセス",
   "a7d90441942c4c42": ["このインポートのために ", ["browser"], " の Cookie を読み取ります。"],
-  "63818daa7ae98ed9": "Access is still required. Quit and reopen N3 Code if you just allowed it, then retry the import.",
-  "b1f24bc2ef809f45": "If access doesn't update after you allow it, quit and reopen N3 Code, then retry the import.",
+  "63818daa7ae98ed9": "まだアクセス権が必要です。許可したばかりの場合は、N3 Code を終了して開き直してから、インポートを再試行してください。",
+  "b1f24bc2ef809f45": "許可した後もアクセスが反映されない場合は、N3 Code を終了して開き直してから、インポートを再試行してください。",
   "e4955b221bd7c8ed": "プロファイルの上限に達しました。インポート先の既存のプロファイルを選択してください。",
   "85ad4f28189b521f": "インポート元",
   "d61bde17529b8cf1": "インポート先",
@@ -15574,20 +15609,19 @@
   ],
   "33e46d95a6e43975": "終了しました",
   "ea8f030e77792575": [
-    "Let N3 Code read ",
+    "N3 Code に ",
     {
       "i": 1,
       "v": "v"
     },
-    "’s cookies"
+    " の Cookie の読み取りを許可"
   ],
   "18abca5da0e35c93": [
-    "To import cookies from ",
     {
       "i": 1,
       "v": "v"
     },
-    ", N3 Code needs Full Disk Access. Turn it on in System Settings, then come back to finish the import. You can revoke it again once the import is done."
+    " から Cookie をインポートするには、N3 Code にフルディスクアクセスが必要です。システム設定でオンにしてから戻り、インポートを完了してください。インポートが終わったら再び取り消せます。"
   ],
   "defcbc970d66a405": [
     {
@@ -15641,7 +15675,7 @@
   "23c1cb8450787fa4": "変更を準備しています…",
   "e5303c69b96c06dc": "変更を確認",
   "c2ab637b0bf64772": "デスクトップに接続しています…",
-  "e2e0babde5b542fb": "Restart N3 Code to finish connecting your shortcut.",
+  "e2e0babde5b542fb": "ショートカットの接続を完了するには N3 Code を再起動してください。",
   "85474a0da7454f91": "デスクトップのショートカット設定ファイルを使用します。カスタムの --config や NIRI_CONFIG で場所が変わる場合があります。",
   "b62fb1454a000d47": "デスクトップのショートカット設定ファイルを使用します。Omarchy では、デフォルトのファイルではなく独自のバインディングファイルを使用してください。",
   "1fea9b88e86bfcea": ["バックアップ: ", ["path"]],
@@ -15655,10 +15689,10 @@
   "256a718904049152": "ショートカット",
   "8e69f303e7e62311": "ショートカットを押してください。Esc でキャンセルします。",
   "8ab8ef3dc5c9ccbe": "保存されるのはこれらの変更だけです。バックアップを残します。",
-  "704bdd371f5b6aec": "Allow N3 Code to read your desktop settings. You'll review any changes here before saving.",
+  "704bdd371f5b6aec": "N3 Code にデスクトップの設定の読み取りを許可してください。変更は保存前にここで確認できます。",
   "0f3ce8b38a3b806f": "トラブルシューティング",
   "b472a7b2482b54bf": "設定ファイル",
-  "f90f180c13be67f7": "N3 Code also reads any files included by this file.",
+  "f90f180c13be67f7": "N3 Code は、このファイルがインクルードしているファイルも読み取ります。",
   "527020f2ae8b43af": [
     {
       "i": 1,
@@ -15671,13 +15705,13 @@
   "efa55bbb1d3aa45e": "変更を確認",
   "3e02b74615e20d82": "手動セットアップ",
   "70157fc12438c9e3": [
-    "Turn capture off in N3 Code to stop it. Remove the shortcut from ",
+    "停止するには N3 Code でキャプチャをオフにしてください。キーを解放するには ",
     {
       "i": 1,
       "v": "v"
     },
     " ",
-    "to free up the keys."
+    "からショートカットを削除してください。"
   ],
   "4bf700ad94c0c486": "ショートカットを追加しました",
   "cfbbe439fd61d6dd": "接続する ChatGPT アカウント",
@@ -15687,7 +15721,7 @@
   "647aa17e2ff223b1": "接続を削除",
   "182883a609f139c2": "ChatGPT で続行",
   "6b9b6ebc5d641bc1": "ChatGPT プランが接続されています",
-  "a3ccaf8adb6a08f4": "Eligible usage in N3 Code uses your ChatGPT plan. Manage your shared usage and any credit settings in ChatGPT.",
+  "a3ccaf8adb6a08f4": "N3 Code での対象となる使用には ChatGPT プランが使われます。共有の使用量とクレジットの設定は ChatGPT で管理してください。",
   "9fab133b45263f32": [
     {
       "i": 1,
@@ -15704,11 +15738,11 @@
   "53d25c6a8148e181": "t3 を削除できませんでした",
   "c5e4d388ae5d901d": "t3 を PATH に追加できませんでした",
   "bc5cf8d4259aecbf": [
-    "Another t3 at ",
+    "新しいターミナルでは ",
     ["path"],
-    " runs first in a new terminal. Remove it to use N3 Code's."
+    " にある別の t3 が先に実行されます。N3 Code の t3 を使うには、それを削除してください。"
   ],
-  "4cefcc7a7d5e7f26": "Run N3 Code's CLI as `t3` from any terminal.",
+  "4cefcc7a7d5e7f26": "N3 Code の CLI を、どのターミナルからでも `t3` として実行できるようにします。",
   "497204e7b2dfae2d": [
     ["path"],
     " にインストールしました。使うには新しいターミナルを開いてください。"
@@ -15813,10 +15847,10 @@
   "73e395d4cb08ad28": "Codex をインストールしています。",
   "2d911c334e9f2a0d": "Codex を確認しています。",
   "cbbe7293960a5d6f": ["インストール済みの Codex を使用中 · v", ["version"], "。"],
-  "c65ddbd39e411002": ["Managed by N3 Code · v", ["version"], "."],
+  "c65ddbd39e411002": ["N3 Code が管理 · v", ["version"], "。"],
   "ce84e0c74d921247": "インストール済みの Codex を使用中。",
-  "bbb67446b99acd87": "Managed by N3 Code.",
-  "f3488705089367c8": "N3 Code downloads and manages Codex for you.",
+  "bbb67446b99acd87": "N3 Code が管理しています。",
+  "f3488705089367c8": "N3 Code が Codex をダウンロードして管理します。",
   "66f98835467ce801": "サインインを完了しています...",
   "222f13f4adfb81ed": ["OpenAI で ", ["email"], " として続行してください。"],
   "ba40572040ee5f0f": "ブラウザーでサインインを完了してください。",
@@ -15837,7 +15871,7 @@
   "06356117a40f80ea": "アカウントを再接続",
   "564d9e9e3de4ea8d": "Codex のセットアップの状態を読み取れませんでした。再接続して、もう一度お試しください。",
   "9a12ec418f919ea5": "バイナリのパス",
-  "614aec69a0e3b81e": "Selected by N3 Code.",
+  "614aec69a0e3b81e": "N3 Code が選択しました。",
   "5154ad8f04662671": "Codex のバイナリのパス",
   "3dade534f028d632": "ランタイムのパスを読み取れませんでした",
   "9fe8ab688d5a67b8": "CODEX_HOME のパス",
@@ -15857,7 +15891,7 @@
     },
     " としてサインインしています。"
   ],
-  "d8fb8cd0d2e4cf42": "If sign-in doesn't return to N3 Code, paste the URL from the final localhost page.",
+  "d8fb8cd0d2e4cf42": "サインイン後に N3 Code に戻らない場合は、最後の localhost ページの URL を貼り付けてください。",
   "90f46dbf8782cfde": "接続",
   "2c2103f711ffceb5": "ブラウザーでサインインを試す",
   "f2400365e53495c3": "その他の接続方法",
@@ -15998,7 +16032,7 @@
   "4b3ae2362abf9fda": "WSL バックエンド",
   "40054beb65cb31c5": "(デフォルト)",
   "d239ed7c6e542da6": "WSL のみ",
-  "1bdf4d14f63c5151": "Run only the WSL backend. N3 Code restarts when this changes.",
+  "1bdf4d14f63c5151": "WSL バックエンドのみを実行します。変更すると N3 Code が再起動します。",
   "ba3bf51fa2a6ae22": "WSL のみを実行",
   "6a8d63ab52d247dd": "Tailscale Serve を使用して、このバックエンドを MagicDNS の HTTPS URL で公開します。",
   "98d6a6eacdf5ff2b": "Tailscale HTTPS を有効にする",
@@ -16027,8 +16061,8 @@
   "a353886ba6693ab7": "承認済みクライアント",
   "320abbac2c297ca3": "ネットワークアクセスを有効にしますか？",
   "e3f8e8aa11137a18": "ネットワークアクセスを無効にしますか？",
-  "d1a66f24b65b0eeb": "Let your other devices connect to N3 Code over the network. Pair devices to give them access. N3 Code will restart.",
-  "fbf7533fc8b6aa60": "Devices connected over your local network will disconnect. Existing tunnels, such as T3 Connect or Tailscale HTTPS, keep working. N3 Code will restart.",
+  "d1a66f24b65b0eeb": "他のデバイスからネットワーク経由で N3 Code に接続できるようにします。アクセスを許可するにはデバイスをペアリングしてください。N3 Code が再起動します。",
+  "fbf7533fc8b6aa60": "ローカルネットワーク経由で接続しているデバイスは切断されます。T3 Connect や Tailscale HTTPS などの既存のトンネルは引き続き動作します。N3 Code が再起動します。",
   "cbe80eca0e698d0a": "再起動して有効にする",
   "2628614d596fcd69": "再起動して無効にする",
   "a2d5eb6f5a1d67ea": "WSL をオフにして Windows に戻しますか？",
@@ -16037,12 +16071,12 @@
   "25514bc3306419ab": "WSL バックエンドを起動",
   "05274816cd0b8669": "WSL バックエンドのみを実行しますか？",
   "c3e67c8230a47a12": "Windows バックエンドを再度有効にしますか？",
-  "5ff3bfba82c4f69a": "N3 Code will restart on the Windows backend. Threads and projects opened against WSL stay safe inside the distro and become available again when you re-enable WSL.",
-  "231be0595bee4821": "The WSL backend will stop. Threads and projects opened against WSL stay safe inside the distro, but they'll be unavailable in N3 Code until you re-enable WSL.",
-  "a42fd855e98c4070": "N3 Code will restart the WSL backend on the new distro. Sessions still running on the current distro will be interrupted.",
+  "5ff3bfba82c4f69a": "N3 Code は Windows バックエンドで再起動します。WSL で開いたスレッドとプロジェクトはディストリビューション内に安全に残り、WSL を再度有効にすると再び利用できるようになります。",
+  "231be0595bee4821": "WSL バックエンドが停止します。WSL で開いたスレッドとプロジェクトはディストリビューション内に安全に残りますが、WSL を再度有効にするまで N3 Code では利用できません。",
+  "a42fd855e98c4070": "N3 Code は新しいディストリビューションで WSL バックエンドを再起動します。現在のディストリビューションで実行中のセッションは中断されます。",
   "bf5ef5a44a36a059": "WSL バックエンドを Windows バックエンドと並行して実行しますか？それとも Windows バックエンドを停止して WSL のみを使用しますか？後で設定から変更できます。",
-  "b07f9f0791c1acca": "N3 Code will restart and start only the WSL backend. Your Windows-side projects won't be accessible until you turn this off again.",
-  "38bcbd3f2be6803f": "N3 Code will restart and bring the Windows backend back up alongside WSL.",
+  "b07f9f0791c1acca": "N3 Code が再起動し、WSL バックエンドのみを起動します。この設定をオフに戻すまで、Windows 側のプロジェクトにはアクセスできません。",
+  "38bcbd3f2be6803f": "N3 Code が再起動し、WSL と並行して Windows バックエンドを再び起動します。",
   "033c5775e5fb5b00": "WSL のみを使用",
   "c920939b5c6dd8af": "両方のバックエンドを実行",
   "81c78109f4ae0e38": "Windows に切り替え",
@@ -16072,10 +16106,10 @@
   "5efa21c55ba2ac54": "この接続ではアクセスリンクを作成できますが、承認済みクライアントは表示できません。",
   "40335d08877bc746": "適用しています…",
   "84fc63fcbcce915e": "Tailscale HTTPS を無効にしますか？",
-  "63995546df846ba2": "N3 Code will restart the local backend without Tailscale Serve.",
+  "63995546df846ba2": "N3 Code は Tailscale Serve なしでローカルバックエンドを再起動します。",
   "336b538d6e55ed78": "再起動しています…",
   "cd7ad8d91a063d09": "Tailscale HTTPS をセットアップしますか？",
-  "a496a3c82713335d": "N3 Code will restart the local backend with Tailscale Serve enabled and ask Tailscale to proxy HTTPS traffic to this backend.",
+  "a496a3c82713335d": "N3 Code は Tailscale Serve を有効にしてローカルバックエンドを再起動し、HTTPS トラフィックをこのバックエンドにプロキシするよう Tailscale に依頼します。",
   "2a0148ea9068a814": "HTTPS ポート",
   "7f4f2ba57d3d1c76": "1〜65535 のポートを入力してください。",
   "82af9c66caf2f40c": "HTTPS エンドポイント",
@@ -16109,12 +16143,12 @@
   "60edca873aeab5aa": "これらのデータベースには、履歴のクリーンアップで解放された領域がまだ残っています。各マシンでコマンドを実行して回収してください。バックグラウンドサービスが再起動します。デスクトップアプリが環境をホストしている場合は、先にアプリを終了してください。",
   "63e94f9165c2d8be": [["environment"], " の ", ["amount"]],
   "5e566004b35a229c": [["environment"], " の ", ["amount"], " を回収中"],
-  "74462246917d2775": ["N3 Code there restarts and is back in about ", ["minutes"], " min."],
+  "74462246917d2775": ["そちらの N3 Code は再起動し、約 ", ["minutes"], " 分で復帰します。"],
   "891e6a0042a5823d": [["environment"], " の領域を回収できませんでした"],
   "77daba40af314462": [
-    "Restarts N3 Code there. It will be offline for about ",
+    "そちらの N3 Code を再起動します。約 ",
     ["minutes"],
-    " min."
+    " 分間オフラインになります。"
   ],
   "127d03b4d22e1c7e": ["前回の試行は失敗しました: ", ["reason"]],
   "2b083cdcf213ce2f": "回収",
@@ -16132,17 +16166,16 @@
     " を回収しますか？"
   ],
   "b0e031a8046caec8": [
-    "N3 Code on ",
     {
       "i": 1,
       "v": "v"
     },
-    " stops, rebuilds its database, and starts again. It will be offline for about ",
+    " の N3 Code は停止してデータベースを再構築し、再び起動します。約 ",
     {
       "i": 2,
       "v": "v"
     },
-    " min. Running agents stop when it restarts."
+    " 分間オフラインになります。再起動すると実行中のエージェントは停止します。"
   ],
   "c56b618d212bf018": "再起動して回収",
   "2f712bd044f73b7d": "環境を確認しています…",
@@ -16682,9 +16715,9 @@
     ]
   ],
   "fef2638aa5e797f4": "エラー全体を表示",
+  "6a328224de0502b9": "デフォルト",
   "66900542779613c5": ["「", ["font"], "」は等幅フォントではありません"],
   "dda62607690bac8e": "コードとターミナルには固定幅フォントが必要なため、現在のフォントを維持しました。",
-  "6a328224de0502b9": "デフォルト",
   "3a6db4ed8fb7bb53": "フォントを検索…",
   "ea08337bcadd35b4": "フォントが見つかりません。",
   "552e844450a93349": "消去できるブラウザープロファイルのデータはありません。",
@@ -16725,9 +16758,9 @@
   "82af8a0e0d14fc69": "カスタム検索 URL",
   "31d7676b713825e4": "検索語句が入る位置に %s を使用します。",
   "a34a786b38317a5a": "%s を含む http または https の URL を入力してください。それまでは DuckDuckGo で検索します。",
-  "bf3f7c87258337bd": "Clicking a pull request link opens it in N3 Code. Turn off to open pull request links like any other link, on your git host.",
-  "71e70a5db6613c77": "Reset open pull requests in N3 Code to default",
-  "ff1d49fd6f5107b0": "Open pull requests in N3 Code",
+  "bf3f7c87258337bd": "プルリクエストのリンクをクリックすると N3 Code で開きます。オフにすると、他のリンクと同様に Git ホストで開きます。",
+  "71e70a5db6613c77": "「プルリクエストを N3 Code で開く」をデフォルトにリセット",
+  "ff1d49fd6f5107b0": "プルリクエストを N3 Code で開く",
   "62017ef7b25bf4cd": "一部の環境でデバイス設定を保存できませんでした",
   "1fa14cc049b3d8bc": [["environments"], " を更新できませんでした。"],
   "b54d5742ca89d371": "更新",
@@ -16955,7 +16988,7 @@
   "0d1271defa812dae": "keybindings.json を開く",
   "ba861fd9cbf4595e": "キーボードショートカットを変更するには環境に接続してください。",
   "d2579ef5c9a5da83": "この接続ではキーボードショートカットを表示できますが、変更はできません。",
-  "a996ec118e930b9d": "N3 Code does not recognize this condition yet. It can still be saved, but it may not match unless the runtime provides it.",
+  "a996ec118e930b9d": "N3 Code はこの条件をまだ認識していません。保存はできますが、ランタイムが提供しない限り一致しない可能性があります。",
   "be1f3ea0fa490562": "両方の条件が当てはまる場合は、最後に一致した割り当てが優先されます。",
   "bc73d7a0c9ccc021": "ビジュアル編集を続けるには、上の式を修正してください。",
   "7189314b73d9fe61": "未割り当て",
@@ -16967,12 +17000,13 @@
   "67b629d0f2dcabdb": "依頼したとき",
   "7649181bd2173f19": "自動",
   "a0027242afc82925": "エージェントは T3 チームにフィードバックを送信しません。",
-  "e958587060690034": "When you ask, agents show you a short report about N3 Code and send it to the T3 team if you approve.",
-  "bad8b489a685c73e": "Agents also report N3 Code problems they hit on their own, such as a T3 tool that failed.",
+  "e958587060690034": "依頼すると、エージェントが N3 Code についての短いレポートを表示し、承認した場合に T3 チームへ送信します。",
+  "bad8b489a685c73e": "エージェントが自ら遭遇した N3 Code の問題も報告します。たとえば、T3 ツールの失敗などです。",
+  "7fb7ec3e37bcad13": "保存できませんでした。もう一度お試しください。",
   "9d32746c0e493ffb": "ベータ",
   "305873990baf4738": "サイドバーのスレッドをプロジェクトフォルダーにまとめます。ピン留めしたスレッドは上部に残り、スヌーズ中と対応済みはフォルダーの下に表示されます。",
   "ccc1e5c173b087a2": "シンプルなサイドバー(プロジェクトでグループ化)",
-  "450a2adc716f74ab": "このマシンの関連するスレッドを、ほかのプロジェクトやマシンのスレッドと一緒にサイドバーでまとめます。このマシンのエージェントはグループを読み取り、変更できます。マシンごとにオンにしてください。オフの間もスレッドはグループを保持しますが、どこにも表示されません。",
+  "163de303cac06994": "サイドバーで「グループに追加…」か「グループに移動…」を選びます。「整理」があればその中にあります。フォークとエージェントが開始したスレッドは自動で加わります。サブエージェントは別扱いです。",
   "2f50aa20dc2b1bf0": "スレッドグループ",
   "d15c3375b72fa1de": "フォルダー内のスレッドを 2 行で表示します。1 行目にタイトル、2 行目に「外観」でサイドバーのスレッドカードに配置した項目を表示します。",
   "6601877529f4e924": "2 行のフォルダー行",
@@ -16987,13 +17021,18 @@
   "b02798098387a77e": "保持するスキップされた実行",
   "bb45f1f3e73b1a88": "混在",
   "bfe8496c33b2169d": "バックグラウンド圧縮",
-  "9068a72148ad38a7": "Agents reach HTTP MCP servers through N3 Code, which signs them in and keeps the sign-in out of the agent's config. Servers signed in elsewhere sign in again here. Open threads switch over when their agent restarts.",
+  "9068a72148ad38a7": "エージェントは N3 Code を経由して HTTP MCP サーバーに接続します。N3 Code がサインインを行い、その情報をエージェントの設定に含めません。他の場所でサインインしたサーバーは、ここで改めてサインインします。開いているスレッドは、エージェントの再起動時に切り替わります。",
   "889c35cc22f62748": "MCP ゲートウェイ",
   "a9a30551ce8c448f": "Simlock デバイスホスト",
   "852caba091be79ab": "Mac では、すべてのファイルを書き込む代わりに、T3 ホームフォルダーにキャッシュしたチェックアウトから新しいワークツリーを複製します。できない場合は Git の通常のチェックアウトを使います。オフにするとキャッシュは削除されます。",
   "eaa192350a5a77de": "高速ワークツリーチェックアウト",
   "c883c4e2a030429c": "選択したマシンでは、エージェントのフィードバックモードが異なります。",
   "81db114dcfa23e26": "エージェントのフィードバック",
+  "6a1d62b29c4562f0": "Labs の機能は安定していません",
+  "d35a2f7b216acf35": "Labs の機能はすべて開発中です。アップデートのたびに変更されたり、動かなくなったり、削除されたりすることがあり、スレッドやマシンに影響するものもあります。",
+  "66825eec862c9c1c": "試したい機能だけをオンにしてください。後からここでいつでもオフにできます。",
+  "454bb336dd9f898e": "戻る",
+  "0cba1f5dd57f69fe": "理解しました",
   "ec7623deed751c05": [
     "スレッドをゲストと共有します。ゲストはブラウザーでライブで閲覧し、あなたが承認したメッセージを送信できます。T3 Connect が必要です。サインインして、",
     " ",
@@ -17005,7 +17044,14 @@
     " でこのマシンをリンクしてください。オフにするとすべてのゲストリンクが停止します。"
   ],
   "093573de4e076f4a": [
-    "Let the Device panel lease simulators and emulators from your own",
+    "デバイスパネルが、",
+    " ",
+    {
+      "t": "Link",
+      "i": 2,
+      "c": "デバイス"
+    },
+    " で追加した自分の",
     " ",
     {
       "t": "a",
@@ -17013,14 +17059,7 @@
       "c": "Simlock"
     },
     " ",
-    "pool, added in",
-    " ",
-    {
-      "t": "Link",
-      "i": 2,
-      "c": "Devices"
-    },
-    ". An alpha that may change or break. N3 Code never installs Simlock."
+    "プールからシミュレーターとエミュレーターを借りられるようにします。アルファ版のため、変更されたり動作しなくなったりする可能性があります。N3 Code が Simlock をインストールすることはありません。"
   ],
   "3836976622328d61": "ここのエージェントがリンク先でできること",
   "b20c269e7ad96f42": "エージェントがリンク先で得られるアクセス権は、ここでのモードを超えることはありません。フルアクセス未満の場合、このリンクが開始したスレッドだけを変更でき、そのマシン自体のスレッド、プロジェクト、設定は変更できません。",
@@ -17103,7 +17142,7 @@
   "03860d65c4052ab5": "リンク済みのマシンを確認しています…",
   "6ae265d3fb660da8": "リンクされた環境を読み込めませんでした",
   "0b6c86f601844b68": "リンクされた環境はありません",
-  "78ad7c9251501aa8": "Link another machine running N3 Code, such as a VPS, so agents here can launch and drive threads there.",
+  "78ad7c9251501aa8": "VPS など N3 Code を実行している別のマシンをリンクすると、ここのエージェントがそこでスレッドを起動して操作できます。",
   "193ef0f7d070bed2": [["via"], " は ", ["target"], " からペアリングコードを取得できませんでした"],
   "bd3cdefd7c725f7f": "代わりに、そのアドレスとそこで発行したペアリングコードを入力してください。",
   "0e731b3862330fb5": "環境をリンクできませんでした",
@@ -17133,9 +17172,9 @@
   ],
   "0c2beb684fd0c722": [["label"], " が応答しませんでした"],
   "e014a84bce535a32": [
-    "Revoke \"N3 Code · …\" in ",
+    "そこでのセッションも終了するには、",
     ["label"],
-    "'s Sharing & access to end the session there too."
+    " の「共有とアクセス」で \"N3 Code · …\" を取り消してください。"
   ],
   "135dc50eb50cd920": "リンクを削除できませんでした",
   "130e51beb6cf5aad": "環境をリンク",
@@ -17153,25 +17192,25 @@
   "0437f14dc850d81d": [["environment"], " の負荷の優先度"],
   "a49a651079f9664d": "共有プロジェクトの新しいスレッドは、各マシンの優先度で重み付けしたうえで、CPU とメモリの空きが最も多いマシンで開始されます。",
   "eee9cceb562f819c": "この設定を変更できませんでした。",
-  "e94c0891639a7c02": "Run agents on this computer. Turn off to use N3 Code only with remote environments.",
+  "e94c0891639a7c02": "このコンピューターでエージェントを実行します。オフにすると、N3 Code はリモート環境でのみ使用します。",
   "6dae9abc78e31699": "オフになっています。エージェントはリモート環境でのみ実行されます。",
   "c876a52d35e9bda6": "ローカル環境",
   "98f22d2462790e6b": "ローカル環境をオフにしますか？",
   "b0923967c1b81c03": "ローカル環境をオンにしますか？",
-  "40434989ad894614": "N3 Code will restart without running a server on this computer. Any agents and terminals running here will stop, and other devices will no longer be able to connect to this computer. Your projects, history, and remote environments are unaffected.",
-  "cff760be14246311": "N3 Code will restart and start running a server on this computer again.",
+  "40434989ad894614": "N3 Code はこのコンピューターでサーバーを実行せずに再起動します。ここで実行中のエージェントとターミナルは停止し、他のデバイスはこのコンピューターに接続できなくなります。プロジェクト、履歴、リモート環境には影響しません。",
+  "cff760be14246311": "N3 Code が再起動し、このコンピューターで再びサーバーを実行します。",
   "ad4c0dc7cb149010": "再起動してオフにする",
   "6cf55bab5d92fa90": "再起動してオンにする",
   "46d479d1b152442f": [["server"], " を保存しました"],
   "d4a54e392cc7b9aa": [["server"], " を追加しました"],
   "f59c4eab59b5c8dd": "MCP サーバーを追加",
   "d3262164682ff1f5": [["server"], " を編集"],
-  "9f00e32a7a719e9d": ["Add ", ["server"], " to N3 Code"],
-  "8ac8a1aa62fd38fe": "How N3 Code reaches it",
+  "9f00e32a7a719e9d": [["server"], " を N3 Code に追加"],
+  "8ac8a1aa62fd38fe": "N3 Code の接続方法",
   "b9c4c7d3dfe7987e": "クライアント登録",
   "e97d4e7821636f8b": "保存済み。入力すると置き換わります。",
   "29dd981bf838aad1": "クライアントにある場合のみ",
-  "620eb5799fc74942": ["N3 Code doesn't keep these settings: ", ["settings"], "."],
+  "620eb5799fc74942": ["N3 Code はこれらの設定を引き継ぎません: ", ["settings"], "。"],
   "be21b2f58d2e4c60": "ヘッダー名",
   "1894118c5ac15892": "変数名",
   "3bcdb4aa83c99ebf": "値",
@@ -17179,7 +17218,7 @@
   "9d81377ebcc1ad8c": [["name"], " の値"],
   "305dbd9eab931373": "ヘッダーを削除",
   "a8f1086a51ee475d": "変数を削除",
-  "5c9ef69534a1339b": "Every agent gets it from N3 Code. The agent's own config stays as it is.",
+  "5c9ef69534a1339b": "すべてのエージェントが N3 Code から利用します。エージェント自身の設定は変わりません。",
   "c6441dec648218e1": "この環境のすべてのエージェントが利用します。",
   "dc634d8a4725cea7": "URL",
   "4b38d6d240fa28ea": "引数（1 行に 1 つ）",
@@ -17198,15 +17237,15 @@
   "8bc4b2121710b2ea": "クライアント登録",
   "5f35cdb6701a255d": "自動",
   "503855211a14e0ae": "手動",
-  "46b76883e2bee01d": "Use a client you registered with the server, for servers such as Google's that don't let N3 Code register one.",
-  "fadcbcfd4a5cd050": "N3 Code registers a client itself when the server signs in with OAuth and allows it.",
+  "46b76883e2bee01d": "Google など、N3 Code によるクライアント登録を許可しないサーバー向けに、サーバーで登録したクライアントを使います。",
+  "fadcbcfd4a5cd050": "サーバーが OAuth でサインインし、許可している場合、N3 Code が自動でクライアントを登録します。",
   "43c1f0f9ff920a00": "クライアント ID",
   "c684ff9c409fc8c0": "クライアントシークレット",
   "2645be659a9140fb": "発行者（サーバー自身と異なる場合）",
   "7cdd2d273988c65d": "トークンエンドポイント（発行者のアドレスと異なる場合）",
   "ef9d2fa913e924e7": "この MCP サーバーは存在しません。",
   "27b44316eab62b46": "サーバーを追加",
-  "f8bfcf94b91c348e": "N3 Code already has a server with this name.",
+  "f8bfcf94b91c348e": "N3 Code にはこの名前のサーバーがすでにあります。",
   "d5ae1220fef464ca": "小文字、数字、- と _ を使い、先頭は文字にしてください。",
   "b8f689eb90bde889": "サーバーを起動するコマンドを入力してください。",
   "5997d8db800cf069": "サーバーの URL を入力してください。",
@@ -17254,20 +17293,20 @@
   "003aa9115365f752": "並べ替え",
   "736406a96ddadcd8": "ダウンロード済みのみ",
   "f124d31daa306eb8": [
-    "We do not recommend managing multiple ",
+    "N3 Code で複数の ",
     {
       "i": 1,
       "v": "v"
     },
-    " accounts in N3 Code.",
+    " アカウントを管理することはお勧めしません。",
     " ",
     {
       "t": "a",
       "i": 2,
-      "c": "More info"
+      "c": "詳細"
     }
   ],
-  "a97ff12b8b73629d": "System alerts when a thread finishes, fails, or needs input or approval. Applies to this device while N3 Code is open.",
+  "a97ff12b8b73629d": "スレッドが完了、失敗したとき、または入力や承認が必要なときにシステム通知を表示します。N3 Code を開いている間、このデバイスに適用されます。",
   "8f3543ce0f2efc8f": "通知には、HTTPS で接続した対応ブラウザーかデスクトップアプリが必要です。「サウンドのみ」は引き続き使用できます。",
   "ef17f1556922239b": "このブラウザーでは通知を利用できません。「サウンドのみ」は引き続き使用できます。",
   "9ee6f063bf6f5ed6": "ブラウザーまたはシステムの設定で通知を許可してから、このオプションをもう一度選択してください。「サウンドのみ」は引き続き使用できます。",
@@ -17737,7 +17776,7 @@
   "49c842ce00271970": "Kiro CLI バイナリのパスです。",
   "8c50f508a32ef536": "この環境上の Muse Code バイナリのパスです。そのホストで muse login を実行してサインインしてください。",
   "55c5e772a15a272b": "OpenCode バイナリのパスです。",
-  "1bbd9efb802fab4b": "Leave blank to let N3 Code spawn the server when needed.",
+  "1bbd9efb802fab4b": "空欄にすると、必要に応じて N3 Code がサーバーを起動します。",
   "85ed7d87f9d82e97": "ホストに別途保存されます。",
   "05100e67460b0231": "Pi コーディングエージェントのバイナリのパスです。",
   "0cd1d572e8d4d0de": "セッション開始時に pi --mode rpc に渡す追加の CLI 引数です。",
@@ -17785,7 +17824,7 @@
   "e466d65f3252de93": [["provider"], " を更新できませんでした"],
   "f3d22b20bb1626fd": "プロバイダーの更新コマンドを開始できませんでした。",
   "bf8dc75bfb03ff52": "プロバイダーのインスタンスを更新できませんでした",
-  "ad934e079ca6198e": "This environment does not support this setting. Update N3 Code on it.",
+  "ad934e079ca6198e": "この環境はこの設定に対応していません。環境の N3 Code を更新してください。",
   "169deb753849aaea": [["provider"], " プロバイダーのインスタンスを削除しますか？"],
   "c7cbf68c5346e288": "プロバイダーのインスタンスを削除できませんでした",
   "e2b388715f77b641": "プロバイダーは削除されましたが、管理対象のファイルが残っています",
@@ -17969,7 +18008,7 @@
   "a7ed9f047a895afc": "読み上げ時にコードブロックをスキップ",
   "c4bc14284dfb850e": "プレビュー",
   "327315889483ee44": "選択した音声プロバイダーで短いサンプルを再生します。",
-  "babf7f86d29bd29d": "This is N3 Code. Your agent’s response is ready to read aloud.",
+  "babf7f86d29bd29d": "N3 Code です。エージェントの応答を読み上げる準備ができました。",
   "95be9183d2878d55": "プレビューを停止",
   "92d17671e6a4dff8": "プレビューを再生",
   "41713934f94f2521": [
@@ -18016,7 +18055,7 @@
   "172bd168010e1783": "一致する音声モデルはありません。",
   "15cf1e5f6faf65ee": "一致する音声はありません。",
   "add9fe899cdbb545": "名前を変更するには、この環境に接続してください。",
-  "644534f8a5892f9c": "Update N3 Code on this environment to rename it.",
+  "644534f8a5892f9c": "名前を変更するには、この環境の N3 Code を更新してください。",
   "d9b307729a2ddeaf": "マシン名",
   "7a5b4572ef7aeae7": "環境の名前を変更",
   "5316e9d9a5da0eb9": [["value"], "秒"],
@@ -18248,7 +18287,7 @@
   "62af7bbbac72b205": "T3 Connect はオンです。到達可能性はまだ確認されていません。",
   "fecead165d17a845": "T3 Connect が同期していません。この環境はエージェントのアクティビティを公開するためだけにリンクされているため、他のデバイスは接続できません。修復するには T3 Connect をオンにしてください。",
   "96c9afd98d0a44c0": "この環境は T3 Connect から削除されました。再度リンクするには、ホストで `t3 connect link` を実行してください。",
-  "521c7315145660a4": "Run `t3 connect link` on the host, then restart N3 Code there.",
+  "521c7315145660a4": "ホストで `t3 connect link` を実行してから、そこで N3 Code を再起動してください。",
   "6e2e0ba1e1976ebf": "モバイルの通知とライブアクティビティにアクティビティを送信するには、サインインしてください。",
   "ca17332d83eb1bd3": "T3 Connect を使わずに、モバイルの通知とライブアクティビティにアクティビティを送信します。",
   "d7034d415686736e": "エージェントのアクティビティをモバイルクライアントに公開",
@@ -18370,7 +18409,7 @@
   "4f24fa4f183c947d": "無効な間隔",
   "20ff7cde5d7004c3": "1 分以上の間隔を入力してください。",
   "5e234c337a1af33b": "ここでは「1 回」を利用できません",
-  "e777818cccebb35a": "This environment runs an older N3 Code. Update it to schedule a one-time task, or pick another schedule.",
+  "e777818cccebb35a": "この環境では古い N3 Code が動作しています。1 回限りのタスクをスケジュールするには更新するか、別のスケジュールを選んでください。",
   "99799e968e7056d2": "チェックアウトのパスが必要です",
   "cab08d42617e77cc": "実行するチェックアウトのパスを入力してください。",
   "e9cb2528597b7ea5": "スケジュールタスクを保存できませんでした",
@@ -18517,12 +18556,12 @@
   "89f807b5e63060fe": "アカウントの表示を切り替え",
   "c65abbd37077ac5b": ["未対応のプロバイダー (", ["kind"], ")"],
   "cede17d65bd9dd7b": [
-    "Update N3 Code on ",
+    "シークレットプロバイダーを管理するには、",
     {
       "i": 1,
       "v": "v"
     },
-    " to manage its secret providers."
+    " の N3 Code を更新してください。"
   ],
   "13d4f258e93f1dc1": "プロバイダー変数の読み取り元となるシークレットプロバイダーを管理するには、環境に接続してください。",
   "88466f5a03be2419": "環境全体の設定です。変更するには環境を選択してください。",
@@ -18855,9 +18894,10 @@
   "bc3bebe2f976680a": "Updated to scriptc by Vercel by Jason Kneen. Unofficial fork of T3 Code.",
   "f21837892a7c1322": "エージェントの確認、プロジェクトのインポート、スマートフォンのセットアップができます。",
   "4caaafb5bd6e5556": "法的情報",
-  "5afa8e32a8cb8f0d": "How we handle your data, including the pseudonymous product usage data N3 Code collects.",
+  "5afa8e32a8cb8f0d": "N3 Code が収集する仮名化された製品の使用状況データを含め、データの取り扱いについて。",
   "839480a750be0623": ["データの取り扱いについて。", ["telemetryOff"]],
-  "3a8689bb3be332c4": "Notices for dependencies, assets, and optional tools used by N3 Code.",
+  "3a8689bb3be332c4": "N3 Code が使用する依存関係、アセット、オプションのツールに関する通知。",
+  "bfd4ecb7c3b3287e": "ダウンロードページを開く",
   "e39a57514be028e9": "レビュー",
   "7c0512387c3a42ea": "安定版",
   "3476687eaa175b32": "Nightly",
@@ -19063,6 +19103,16 @@
   "776b57ff6b80a04d": "設定を検索",
   "9576ed9e37ba8a78": "設定の検索をクリア",
   "df39fd80b3b9e7e7": "設定の検索結果",
+  "88159ef0732ea254": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " 件の MCP サーバーに対応が必要です"],
+        "other": [["count"], " 件の MCP サーバーに対応が必要です"]
+      }
+    ]
+  ],
   "be82bbfef472ab44": "一致する設定はありません",
   "6dc60d2bf74253b3": "すべてのナビゲーション項目を表示",
   "4ffc7bec32e0b867": ["ナビゲーション項目: ", ["total"], " 個中 ", ["enabled"], " 個がオン"],
@@ -19225,7 +19275,7 @@
   "7c4ba57761477cff": "アプリのテキストのキャプチャを許可できませんでした",
   "f39eb68f8fe1edc6": "このショートカットを確認できませんでした。",
   "33de3826e1268c6a": "ショートカットを押してください。Esc でキャンセルします。",
-  "e3358256b16f0d8f": ["N3 Code already uses this for \"", ["command"], "\"."],
+  "e3358256b16f0d8f": ["N3 Code はすでにこれを「", ["command"], "」に使用しています。"],
   "eb34ce091b425e55": "ショートカットを確認しています…",
   "8babdbdd84de9c84": "保存できます。",
   "3f6cbae9912730a2": "Ctrl+Shift+2 などのショートカットを試してください。",
@@ -19264,7 +19314,7 @@
   "2d192f49e02b8859": "アクセス",
   "17c269657b2c23a1": "ショートカット",
   "1815b62081d354ef": "拡張機能をインストール",
-  "cf1bc32c664f89c1": "The N3 Code GNOME extension lets you capture other windows and bring them into your draft. Sign out once after installing.",
+  "cf1bc32c664f89c1": "N3 Code の GNOME 拡張機能を使うと、他のウィンドウをキャプチャして下書きに取り込めます。インストール後に一度サインアウトしてください。",
   "08a52827eb121ee5": "拡張機能をインストールしました",
   "82803d4b15897dd5": "作業内容を保存してから、サインアウトしてもう一度サインインしてください。セットアップはこの画面から続けられます。",
   "7fa9827113b721e0": "拡張機能を更新",
@@ -19272,13 +19322,13 @@
   "c0b46f14d6e28750": "GNOME 拡張機能を許可",
   "18d968335ebca0e2": "GNOME 拡張機能を開いて拡張機能をオンにしてから、もう一度確認してください。",
   "9f3f07294dea7d56": "拡張機能を有効にする",
-  "697d410be806153e": "Enable N3 Code SnapShots to start capturing windows.",
+  "697d410be806153e": "ウィンドウのキャプチャを開始するには、N3 Code SnapShots を有効にしてください。",
   "a89203266254bb69": "キャプチャの準備ができました",
   "f9e09253d998c3a3": "次に、ショートカットを選択してください。",
   "76a265aaea458a65": "自動キャプチャは利用できません",
   "a34017c7bb90d72b": "コマンドパレットの「スナップショットを撮る」でウィンドウを選択してください。",
   "9368ba432b822921": "拡張機能をセットアップできませんでした",
-  "ece0f1693c87513f": "Check N3 Code SnapShots in GNOME Extensions, then try again.",
+  "ece0f1693c87513f": "GNOME 拡張機能で N3 Code SnapShots を確認してから、もう一度お試しください。",
   "b330a212b79494e3": "もう一度試しましょう",
   "b2ade4e31e35e148": "スナップショットを確認できませんでした。続行するにはもう一度お試しください。",
   "40ad1b4baf743921": "キャプチャのアクセス権を確認",
@@ -19287,7 +19337,7 @@
   "0cc7fef8947a1735": "キャプチャヘルパーを再インストールしてから、もう一度確認してください。",
   "09b4a36d585552d2": "キャプチャヘルパーを更新",
   "b360e6afc4560223": "スナップショットを許可",
-  "51bc63c0b44f2e49": "N3 Code's capture helper lets you capture other apps and return to your draft. It's included with N3 Code.",
+  "51bc63c0b44f2e49": "N3 Code のキャプチャヘルパーを使うと、他のアプリをキャプチャして下書きに戻れます。N3 Code に含まれています。",
   "1c17416799e52ded": "毎回ウィンドウを選択",
   "83c414f0c86928ae": "お使いのデスクトップは自動キャプチャに対応していません。代わりにキャプチャするウィンドウを選択します。",
   "f23678ed61f02362": "初めてキャプチャするときに、デスクトップから権限を求められる場合があります。",
@@ -19318,7 +19368,7 @@
   "065d4e8c98bf7fd1": "ヘルパーを再インストール",
   "96f626130ea0ccc5": "キャプチャに対応が必要です。戻ってアクセス権を確認してください。",
   "435b1ca4e061c17d": "このステップを完了できませんでした。もう一度試すか、「詳細」でヘルプを確認してください。",
-  "adbfc9db0b8b6009": "Included with N3 Code. No download needed.",
+  "adbfc9db0b8b6009": "N3 Code に含まれています。ダウンロードは不要です。",
   "e67452f247cc5272": "拡張機能を無効にする",
   "199401965e68b97b": "キャプチャヘルパーを削除",
   "1da20f6040c60f86": [
@@ -19815,7 +19865,6 @@
   "bd4222786f070821": "保存されたブラウザーのキャプチャを、この日数が経過したら削除します。古いキャプチャのリンクは開けなくなります。",
   "2c7c50c2fa083703": "古いローテーション済みログを削除",
   "9b4cb2120752a649": "使われていないローテーション済みのログファイルを、この日数が経過したら削除します。現在のログは保持されます。",
-  "80d58a3fd4e4212a": "プロジェクト",
   "de770505be25f1ff": "フォルダー",
   "ada7b9a4d96959d2": "スレッド",
   "3c0300c97b7abfeb": [
@@ -20107,7 +20156,7 @@
   "2d5c2ae988aab0e2": "そのテーマファイルは無効です。",
   "e0dba26c06830eb7": "ファイルを選択",
   "7a0519cb192a9918": "読み込んでいます…",
-  "c5cc3ec35033c392": "Drop N3 Code or VS Code .json files",
+  "c5cc3ec35033c392": "N3 Code または VS Code の .json ファイルをドロップ",
   "d9b33fc9ec6e71e5": "テーマを追加",
   "bd980445dcea2bc1": "またはファイルをインポート",
   "00980f2deaad3a4c": "テーマの JSON",
@@ -20250,25 +20299,28 @@
   "4a1a459e284d0d3e": "タイトルは数語にしてください。主な話題を先頭にしてください。",
   "66029954dc3532cb": "MCP サーバー",
   "c5f83d20a9dc96d6": "MCP サーバーは環境全体に適用されます。変更するには「すべてのプロジェクト」を選択してください。",
-  "f0636125267e255b": ["サインアウトできませんでした: ", ["server"]],
-  "7f29049c25857579": ["サインアウトしました: ", ["server"]],
+  "969c6dfdfacd5f51": "対応が必要",
+  "7acaee18e3a7470e": [["provider"], " でサインインが必要です"],
+  "30a9a76e5bc07697": [["provider"], " で起動できませんでした"],
   "50c4ca8304c74866": [["server"], " を削除できませんでした"],
   "e63d54d19bfab6c5": [["server"], " を削除しました"],
+  "903283fb59559453": ["N3 Code から ", ["server"], " を削除"],
+  "68175de4e6df4d1d": [["server"], " を削除しますか？"],
+  "f0636125267e255b": ["サインアウトできませんでした: ", ["server"]],
+  "7f29049c25857579": ["サインアウトしました: ", ["server"]],
   "3945df5ce3096fc9": ["サインアウト: ", ["server"]],
   "ca1bdac0c5379462": [["server"], " を再確認"],
-  "4f9386d0bebc066a": [["server"], " のその他の操作"],
-  "68175de4e6df4d1d": [["server"], " を削除しますか？"],
-  "2354a8fa6832f30f": ["T3 Code のエージェントで ", ["server"], " を再びオンにする"],
+  "2872d9a8f29a598d": ["N3 Code のエージェントで ", ["server"], " を再びオンにする"],
   "ed16b7112186fcee": "エージェントで見つかったサーバー",
   "ac0e43322ffe0fa7": "表示するサーバーの取得元",
-  "f310ffb23c352d78": "Already in N3 Code.",
-  "56729fea170f921e": "Uses SSE, which N3 Code doesn't support.",
+  "f310ffb23c352d78": "N3 Code に追加済みです。",
+  "56729fea170f921e": "N3 Code で非対応の SSE を使っています。",
   "62f675cebd956a18": "オフ",
-  "502a14b8b0c669e6": "Turned off in settings. N3 Code still holds its sign-in.",
+  "502a14b8b0c669e6": "設定でオフになっています。N3 Code はサインインを保持しています。",
   "0462bb0803bc46c8": "ローカル",
-  "1615f961ef3e28d9": "Runs on this machine. N3 Code still holds its sign-in.",
+  "1615f961ef3e28d9": "このマシンで動作します。N3 Code はサインインを保持しています。",
   "4fb23f60717d69d3": "暗号化なし HTTP",
-  "ef507b3a7c6e09b0": "Plain HTTP to another machine; N3 Code won't send it a sign-in. N3 Code still holds its sign-in.",
+  "ef507b3a7c6e09b0": "別のマシンへの暗号化されていない HTTP のため、N3 Code はサインイン情報を送りません。N3 Code はサインインを保持しています。",
   "eb18941d08cbd941": "接続不可",
   "56f2dbd498ad43c7": "サインインの有無を確認するために接続できませんでした。",
   "6e26e63dc5feafca": "ヘッダー使用",
@@ -20276,7 +20328,7 @@
   "599789f783e8fee1": "サインイン不要",
   "9eac33b5dfe37339": "サインインは不要です。すべてのエージェントが利用できます。",
   "df44fd2648fe2216": "このマシンで動作し、エージェントが自分で起動します。",
-  "c990f0cd1a511f47": "Plain HTTP to another machine; N3 Code won't send it a sign-in.",
+  "c990f0cd1a511f47": "別のマシンへの暗号化されていない HTTP のため、N3 Code はサインイン情報を送りません。",
   "87f474254f5564fe": "設定でオフになっています。",
   "d7bf7c4fdd617190": "MCP サーバーを確認しています…",
   "0b5843cf39b250c2": "MCP サーバーを確認できませんでした",
@@ -20292,11 +20344,12 @@
   "1513719fec2eab1c": "サインイン済み",
   "09699211838572a5": "サインインが必要",
   "4cfc9c05b5b568d7": "その他のサーバー",
+  "e9166f1347950b07": "N3 Code のエージェントはこのサーバーを読み込まなくなります。元の設定は残ります。「エージェントで見つかったサーバー」で再度有効にできます。",
+  "84fc07a620edca47": "他の設定でこのサインインを使用していない場合、N3 Code はサインアウトします。",
+  "c68a32f191d2278e": "エージェントは N3 Code から利用できなくなります。",
   "ce3e67b64d87bb9c": "サインアウトしています…",
-  "224596b5f7738aae": "Agents stop getting it from N3 Code, and N3 Code signs out of it.",
-  "c68a32f191d2278e": "Agents stop getting it from N3 Code.",
   "6e033e6754f40bdd": "オンにする",
-  "aef37baf4a22624f": "Servers from your agents' own configs. Adding one copies it to N3 Code without changing their files.",
+  "aef37baf4a22624f": "各エージェントの設定ファイルにあるサーバーです。追加すると元のファイルを変えずに N3 Code へコピーします。",
   "7d15dc75ec276b91": "エージェントの設定を読み込んでいます…",
   "14f96c8b70800339": "エージェントの設定を読み込めませんでした",
   "afa0931235ed3081": "MCP サーバーが見つかりません",
@@ -20353,7 +20406,7 @@
   ],
   "203b0c7de6b8a59b": [["label"], " に切り替えますか？"],
   "b12bea69716ccd10": "ここではこのアプリの更新がオフになっているため、切り替えるには自分で再インストールしてください。",
-  "0314eea0fc4d1bee": "If N3 Code does not reopen after it restarts, open it again.",
+  "0314eea0fc4d1bee": "再起動後に N3 Code が再び開かない場合は、もう一度開いてください。",
   "af1ffbe630449b72": [["label"], " に切り替え"],
   "3f2a49a89d19f97d": [
     {
@@ -20571,12 +20624,11 @@
   "d0e96f3fe761fab8": "カスタム API エンドポイント",
   "8666717172688da8": "プロバイダーのステータスを確認しています",
   "e855a298a345f695": "サーバーからインストールと認証の詳細が報告されるのを待っています。",
-  "64d4062234157f19": "This provider is installed but disabled for new sessions in N3 Code.",
+  "64d4062234157f19": "このプロバイダーはインストールされていますが、N3 Code の新しいセッションでは無効になっています。",
   "0e32cc7d63961210": "見つかりません",
   "f07b905ec4f8c3cb": "PATH に CLI が見つかりません。",
   "08edaeb8f59af541": ["未認証 · ", ["method"]],
   "95ed222ecd6d69b3": "インストール済み · サインインは未確認",
-  "969c6dfdfacd5f51": "対応が必要",
   "847d799e8022d258": "プロバイダーはインストールされていますが、サーバーで完全に検証できませんでした。",
   "93195db6f63012c0": "利用不可",
   "0beaafddbbdc15ea": "プロバイダーは起動時のチェックに失敗しました。",
@@ -20712,7 +20764,7 @@
   "97159b8f9c3349a4": "使用量 クォータ レート制限 リセット 復旧 続行 usage limit",
   "cac7d70a0cd22347": "非表示 折りたたみ 実行中 監視中 スレッド 受信トレイ サイドバー 棚 作業中 working",
   "743dda5e37bdd614": "ベータ フォルダー プロジェクト ツリー クラシック サイドバー beta folders",
-  "cb6e8342b756a092": "ベータ グループ 関連 スレッド サイドバー マシン beta group",
+  "5e44213d3518a6cd": "ベータ グループ 関連 スレッド サイドバー マシン beta group グループに追加 グループに移動 整理 話題 トピック プロジェクト フォーク サブエージェント",
   "43eeee8c6cc810b8": "ベータ シンプルなサイドバー フォルダー 行 複数行 ブランチ プルリクエスト 詳細 beta boring sidebar",
   "0419a86dcbff1088": "beta ポップアウト 分離 フローティング 独立 スレッド ウィンドウ",
   "87826b0c9c56666e": "非表示 ツール呼び出し コマンド 編集 検索 作業ログ アクティビティ 静か チャット zen 最終回答のみ tool calls",
@@ -20943,7 +20995,7 @@
   "5d79960ab601b701": "ショートカットを選択",
   "2fbd421139ce3c29": "戻る",
   "c4828c33d09ed09c": "進む",
-  "e94be7d408abd780": "N3 Code home",
+  "e94be7d408abd780": "N3 Code ホーム",
   "aba2fe3ecdb4e1ed": [
     [
       "count",
@@ -20960,11 +21012,10 @@
   "559c03ba240f117f": "このコンピューターのサーバーはまだ接続されていません",
   "4f9941ad8ed5c541": "接続されたらもう一度お試しください。",
   "9a31dcf7a4717ebd": ["「", ["name"], "」を追加できませんでした"],
-  "0d16dd05f3d9e30e": "N3 Code could not read the folder's path.",
+  "0d16dd05f3d9e30e": "N3 Code はフォルダーのパスを読み取れませんでした。",
   "975137f883225ea8": "プロジェクトとして追加できるのはフォルダーのみです",
   "b1334089f58d4000": "スレッドにファイルをドロップすると添付できます。",
   "ba96aa0a018ba351": "フォルダーをドロップしてプロジェクトを追加",
-  "48fd5559566d388a": "通知を閉じる",
   "8331636ba4228be0": [["agent"], "（共有）"],
   "c153f5c952ec25fd": [["count"], " 台のマシンに対応が必要です"],
   "dbf65348c52b51c2": [["count"], " 台のマシンでメモリが不足しています"],
@@ -20978,8 +21029,9 @@
   "cc68f10e6c5a1150": "システムがメモリを解放する間、エージェントが待たされ続けるため、応答しなくなる可能性があります。最も大きいエージェントを停止すると、他のエージェントが楽になります。",
   "86bfd4007360f1b2": "ディスクがいっぱいになるとエージェントは失敗します。不要になったワークツリーを削除してください。",
   "8e72799d8813d30d": [
+    "N3 Code がデータとワークツリーを保存している場所の残りは ",
     ["free"],
-    " left where N3 Code keeps its data and worktrees. Agents fail once it is full. Remove worktrees you no longer need."
+    " です。いっぱいになるとエージェントは失敗します。不要になったワークツリーを削除してください。"
   ],
   "79c1175191d93fb9": "ほとんどの時間、処理が空き CPU を待っているため、エージェントとビルドの動作が遅くなっています。",
   "a6932d527b6e3772": "ほとんどの時間、処理がディスクの読み書きを待っているため、エージェントの動作が遅くなっています。",
@@ -21006,6 +21058,17 @@
     ]
   ],
   "0d3c18666db35887": [["name"], " のグループ操作"],
+  "9440a93941cd8f94": "セットアップ中",
+  "9d97a7f9e1151ede": "ゴール",
+  "a64bf8a49e0b84ca": "作業中",
+  "9842880493c5d4b3": "待機中",
+  "4e36ecfa529e06a6": "承認待ち",
+  "853f8ef3cf7eddc8": "入力待ち",
+  "6a2627f2d443b9d1": "リクエスト",
+  "4e2cda7e59c8b279": "上限",
+  "f2c2d92538d121a6": "失敗",
+  "615d2fdc0a93bb24": "再開",
+  "3289313a9cc92802": "完了",
   "fff4e0dabbb7668d": "グループに新しいスレッド",
   "e63f39d2dec63ede": "グループのピン留めを解除",
   "9f574222c0dc9b59": "グループをピン留め",
@@ -21042,17 +21105,6 @@
   ],
   "5b43574dce682f85": "エラーが発生しました",
   "f923e3ed6cf7fd31": "スレッドをスヌーズ",
-  "9440a93941cd8f94": "セットアップ中",
-  "9d97a7f9e1151ede": "ゴール",
-  "a64bf8a49e0b84ca": "作業中",
-  "9842880493c5d4b3": "待機中",
-  "4e36ecfa529e06a6": "承認待ち",
-  "853f8ef3cf7eddc8": "入力待ち",
-  "6a2627f2d443b9d1": "リクエスト",
-  "4e2cda7e59c8b279": "上限",
-  "f2c2d92538d121a6": "失敗",
-  "615d2fdc0a93bb24": "再開",
-  "3289313a9cc92802": "完了",
   "915c92ecde05b381": "保留中",
   "5d951bbad16901a1": "ピン留め済み",
   "c44f94c59e5d5430": [
@@ -21151,6 +21203,7 @@
   "f2b9f0ec0a0cdd88": "更新のダウンロードを開始できませんでした",
   "090e7070ddac5217": "更新を確認しています…",
   "8c7ca771b5379228": "一部を更新できませんでした",
+  "f463760dbdf1e4fa": ["このマシンで T3 Code を手動で ", ["version"], " に更新してください。"],
   "59872434619c8cae": [["tooltip"], ": ", ["detail"]],
   "27800417c1db21cd": "更新のリリースノート",
   "9dd53d8800e2c835": "Apple Silicon 上の Intel ビルド",
@@ -21258,7 +21311,7 @@
   "3d9a2f6b9c114039": "プロバイダー",
   "f4baf8deafbb227d": "スキップ",
   "f938bb483eb3d189": "最後に再起動",
-  "2e36e343f2da96ee": "update N3 Code on that machine",
+  "2e36e343f2da96ee": "そのマシンで N3 Code を更新してください",
   "4a537961b4c9ed6d": "未接続",
   "b65827a0bb2842d9": "手動での更新が必要",
   "034c3b83bc55849a": [["channel"], " チャネル"],
@@ -21517,11 +21570,11 @@
   "a7be9c004ebea0fa": [["minutes"], " 分経っても復帰しません"],
   "2d7f09fb99b5c4a9": "更新は適用されませんでした",
   "d66908068df84c36": [
-    "N3 Code is still on ",
+    "N3 Code はまだ ",
     ["current"],
-    ". Install ",
+    " です。更新ボタンからもう一度 ",
     ["version"],
-    " again from the update button."
+    " をインストールしてください。"
   ],
   "9e415f0ae5ad30e1": "プロバイダーの更新が中断されました",
   "aed147971ae54e39": "コピーできませんでした",
@@ -21549,13 +21602,13 @@
   "e7bc1ae8c3cc7ad1": [["step"], "、ステップ ", ["number"], "、", ["summary"]],
   "714f828e9d55616b": [["step"], "、ステップ ", ["number"]],
   "8d802467f2a7f93b": "エージェントの使用状況を表示しますか？",
-  "a42890422f2a32fc": "N3 Code reads these from each agent, system-wide. Pick which agents to allow.",
+  "a42890422f2a32fc": "N3 Code はシステム全体から各エージェントのこれらの情報を読み取ります。許可するエージェントを選んでください。",
   "d0eb90f0a42166b7": "許可しない",
   "c23c1f8ee3808edb": "許可",
   "bdce0ad68690fdc1": "セッション履歴と、上限をアカウントに紐づけて Anthropic にリセットクレジットを問い合わせるためのサインイン情報を読み取ります。",
   "693a46777fff9c2c": "使用状況データベースと、OpenCode に Go の上限を問い合わせるための Go キーを読み取ります。",
   "642b2fc0473884a4": "会話履歴と、Google に上限を問い合わせるためのサインイン情報を読み取ります。",
-  "d40c45a333231908": "Asks Grok Build for your account's usage, using the API key you gave N3 Code.",
+  "d40c45a333231908": "N3 Code に設定した API キーを使って、Grok Build にアカウントの使用状況を問い合わせます。",
   "dd05e52097323d6a": "セッション履歴を読み取ります。",
   "7c9ec5cf59c9dbda": "ペース超過: 期間の経過より速く消費しています",
   "5c8b7faca2aff2b3": "期間に対して適正なペース",
@@ -21599,8 +21652,6 @@
   "41f3328940bf1211": ["アカウント ", ["initials"]],
   "21fbd82ecb2862c7": "プラン",
   "542b6cc324265cb6": "経由",
-  "1d28859f957f9a4b": "使用済み",
-  "b542cf2e60ab1a0a": "残り",
   "d842db45f35ec58e": "リセット",
   "e686e0ac1986b577": "均等なペース",
   "4817dcff4ca87b3a": ["現時点で ", ["elapsed"], "% 使用済み"],
@@ -21635,7 +21686,7 @@
     },
     "後"
   ],
-  "467c47e43b0a45fc": "N3 Code cannot show limits for ChatGPT connections. View your usage in ChatGPT, or use a Codex CLI subscription login to see limits here.",
+  "467c47e43b0a45fc": "N3 Code では ChatGPT 接続の上限を表示できません。使用量は ChatGPT で確認するか、Codex CLI のサブスクリプションログインを使用するとここに上限が表示されます。",
   "8bd6f07136317c8f": "選択した環境には、サブスクリプションの上限を報告するプロバイダーがありません。",
   "d57eef71f53204b9": "コスト",
   "794c799ae95f95cd": "価格不明",
@@ -21802,6 +21853,7 @@
   "28b61d66af6934a2": "キャッシュの読み取り",
   "8a51da6d48b38844": "キャッシュの書き込み",
   "0d0ebe731397aaf5": "出力",
+  "df402692553d8fd4": "その他の出力",
   "d1d1a52cef61e4ec": "標準",
   "713e62905a105d79": "高速",
   "b451c62a2d45932a": "超高速",

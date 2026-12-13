@@ -46,7 +46,9 @@ node apps/server/dist/bin.mjs
 
 ## Desktop app
 
-Download from [GitHub Releases](https://github.com/jasonkneen/n3code/releases) or install via a package manager:
+For Apple Silicon, download the N3 Code DMG from [GitHub Releases](https://github.com/jasonkneen/n3code/releases) and drag `N3Code.app` into Applications. Nightlies are ad-hoc signed and not notarized.
+
+These package managers install upstream T3 Code:
 
 | Platform                | Command                                                          |
 | ----------------------- | ---------------------------------------------------------------- |
@@ -58,7 +60,9 @@ Download from [GitHub Releases](https://github.com/jasonkneen/n3code/releases) o
 
 If you haven't added the Extras bucket, run `scoop bucket add extras` before installing with Scoop.
 
-- **Linux AppImage**: `chmod +x ./T3-Code-*.AppImage && ./T3-Code-*.AppImage` (x86_64 and ARM64). `.deb` self-updates with a password prompt; update AUR packages via your AUR helper (`yay -Syu`).
+- **Ubuntu and Debian**: Install the `.deb` package. T3 Code asks for your password when it installs an update.
+- **Linux AppImage**: Make the file executable and run it directly (`chmod +x ./T3-Code-*.AppImage && ./T3-Code-*.AppImage`). Extracted copies cannot update themselves. If you already extracted the app, point your shortcut to the original AppImage. On Ubuntu or Debian, you can also install the `.deb` and use its launcher.
+- **Arch Linux**: Update AUR packages with your AUR helper (`yay -Syu`).
 - **NixOS / Home Manager**: Add `pkgs.t3code` to `environment.systemPackages` or `home.packages` (`t3code-desktop` launches the app; `t3` is included). Update via Nix rather than the in-app updater.
 
 ### The `t3` command

@@ -3,6 +3,7 @@
   "ee478f4526b4ca8f": "会话",
   "e059497cb4d3306a": [["machine"], " 上的会话"],
   "921d084f1108785b": "机器",
+  "d168aa43f84324d6": "检查项目和基准分支",
   "246f4ced8ab2303e": "获取基准分支",
   "3086508951da85a5": "检出文件",
   "fcf990eb937638a9": "初始化子模块",
@@ -16,11 +17,8 @@
   "ece7c59acc26a52f": "正在解析增量",
   "72ff7998c0bc5796": "正在检出文件",
   "f999afca00c8768e": "已停滞",
-  "74a9afd7ec277fc8": [["organization"], " manages N3 Code updates."],
-  "08e24a306bf53b7f": [
-    ["organization"],
-    " manages N3 Code updates. Only stable releases can be installed."
-  ],
+  "74a9afd7ec277fc8": [["organization"], " 管理 N3 Code 更新。"],
+  "08e24a306bf53b7f": [["organization"], " 管理 N3 Code 更新。只能安装稳定版。"],
   "78f24f0bffc911e5": [["organization"], " 将会话权限限制为需审批。"],
   "3d01047596ba4f86": [["organization"], " 将会话权限限制为自动接受编辑。"],
   "82c17aed007413e9": [["organization"], " 将会话权限限制为自动。"],
@@ -47,7 +45,7 @@
   "173fdc5b4643db9d": "此机器尚未安装。",
   "844111bf06abda7b": "需要钥匙串访问权限才能读取 Cookie。",
   "5200d1e06ba2b6af": "钥匙串中没有加密密钥。请先在该浏览器中登录一次，再重试。",
-  "20ad31ab51aad4d6": "Give N3 Code Full Disk Access in System Settings → Privacy & Security, then retry.",
+  "20ad31ab51aad4d6": "请在“系统设置”→“隐私与安全性”中授予 N3 Code 完全磁盘访问权限，然后重试。",
   "0014fd338f658c7e": "请先退出浏览器，才能读取其 Cookie 数据库。",
   "a9c9b92f663fa340": "此平台不支持从这个浏览器导入。",
   "d8429a8868b599d8": "无法访问系统密钥环。请确认桌面密钥环正在运行且已解锁，然后重试。",
@@ -400,6 +398,8 @@
     ["number"],
     " 需要 body、headers 或 query 下的路径，以及一个值。"
   ],
+  "ae5217891f33d8de": "智能体可访问 24 小时",
+  "e2e8254c030c566c": "对智能体隐藏",
   "56bee13ecd65205d": "安全存储，绝不会展示给智能体",
   "8e204ff0a93b163a": "不会出现在聊天中，而是存放在一个私密文件里，此智能体的命令可在 24 小时内读取",
   "a378af4be3c2c500": "不会出现在聊天中，而是存放在私密文件里，此智能体的命令可在 24 小时内读取",
@@ -2363,28 +2363,24 @@
     ["host"],
     "。"
   ],
-  "68aee3020d8832bb": [
-    "This client requires a newer server. Update N3 Code on ",
-    ["host"],
-    " to connect."
-  ],
+  "68aee3020d8832bb": ["此客户端需要更新的服务器。请更新 ", ["host"], " 上的 N3 Code 后再连接。"],
   "061db4286660c980": "此设备离线",
   "7ada273df5553bca": "此设备仍在加载 T3 Connect 登录状态",
   "bc1e9f13486ec3a5": [["host"], " 正在等待有人批准此设备"],
-  "47b53af33b185029": [["host"], " runs an older N3 Code"],
+  "47b53af33b185029": [["host"], " 运行的 N3 Code 版本较旧"],
   "1264a8595d7f54c0": "此设备的时钟不准确",
   "4b3c32488aeb6888": ["此设备在 ", ["host"], " 上的登录状态已过期"],
   "4f999b756625e3c9": ["此设备对 ", ["host"], " 的访问权限已被撤销"],
-  "b122d743c4d35988": ["N3 Code on ", ["host"], " did not receive this device's sign-in"],
+  "b122d743c4d35988": [["host"], " 上的 N3 Code 未收到此设备的登录信息"],
   "96b19540d3b0d48b": "T3 Connect 拒绝了此设备的登录证明",
-  "aa6a1fee8ddacfbb": ["N3 Code on ", ["host"], " rejected this device's sign-in proof"],
+  "aa6a1fee8ddacfbb": [["host"], " 上的 N3 Code 拒绝了此设备的登录证明"],
   "7f1fbbeca06af652": [["host"], " 未关联到你的 T3 Connect 账户"],
   "a74cb03733de05dd": "T3 Connect 返回了错误",
   "9cb566bb725d2984": [["host"], " 的隧道仍在设置中"],
   "57dea97fc7fb406f": [["host"], " 尚未开启 T3 Connect"],
   "ec84381209552a7a": [["host"], " 的隧道离线"],
-  "2410d153059591de": ["Tunnel works, but N3 Code on ", ["host"], " did not answer"],
-  "2c71f50941abce60": ["N3 Code on ", ["host"], " sent an unexpected answer"],
+  "2410d153059591de": ["隧道正常，但 ", ["host"], " 上的 N3 Code 没有响应"],
+  "2c71f50941abce60": [["host"], " 上的 N3 Code 返回了异常响应"],
   "1eaee247ae41504e": ["无法解析 ", ["host"], " 的隧道地址"],
   "e10f24b8aaffb6cc": ["无法与 ", ["host"], " 的隧道建立安全连接"],
   "89afd6fd3f7e1da0": [["host"], " 的隧道拒绝了连接"],
@@ -2395,16 +2391,16 @@
   "8f820ec6dbabefd2": ["此设备无法访问 ", ["host"], " 的隧道"],
   "5ec39810fe974f5c": ["T3 Connect 无法访问 ", ["host"], " 的隧道"],
   "99764ff16fb386f2": ["此设备没有访问 ", ["host"], " 的权限"],
-  "f23872f8fd5a68b7": ["N3 Code on ", ["host"], " did not accept this device"],
-  "02252a80aaf30227": ["N3 Code on ", ["host"], " did not answer"],
+  "f23872f8fd5a68b7": [["host"], " 上的 N3 Code 未接受此设备"],
+  "02252a80aaf30227": [["host"], " 上的 N3 Code 没有响应"],
   "bb54c41bcdcd711b": [
     "请在 ",
     ["host"],
     " 上查看“设置 > 共享与访问”，或运行 `t3 connect status`。"
   ],
-  "1658ad301e798125": "Connect this device to the internet. N3 Code reconnects on its own.",
-  "ba01c02ea1981f0d": "Wait a moment. N3 Code retries on its own.",
-  "23fbd7d565661dc7": "If it keeps waiting, reload or restart N3 Code on this device.",
+  "1658ad301e798125": "请将此设备连接到互联网。N3 Code 会自动重新连接。",
+  "ba01c02ea1981f0d": "请稍等。N3 Code 会自动重试。",
+  "23fbd7d565661dc7": "如果一直没有进展，请在此设备上重新加载或重启 N3 Code。",
   "d8acbd125d2486c5": [
     "在已连接到 ",
     ["host"],
@@ -2420,7 +2416,7 @@
     ["code"],
     "`。"
   ],
-  "68d1045e65fa4d91": ["Update N3 Code on ", ["host"], "."],
+  "68d1045e65fa4d91": ["请更新 ", ["host"], " 上的 N3 Code。"],
   "1bac9f2b328d0f1a": ["请在此设备和 ", ["host"], " 上开启自动日期与时间，然后重试。"],
   "f121312ffb55e385": [
     "此设备在 ",
@@ -2463,17 +2459,17 @@
   ],
   "959db46811a67482": "请确认此设备与主机登录了同一个 T3 Connect 账户。",
   "08623649139481e8": ["请在 ", ["host"], " 上打开“设置 > 共享与访问”，并开启 T3 Connect。"],
-  "2254eedd2167b7cc": "Wait a minute. N3 Code retries on its own.",
-  "7ffa0560fa0360c3": "Wait a few minutes. N3 Code retries on its own.",
+  "2254eedd2167b7cc": "请稍等片刻。N3 Code 会自动重试。",
+  "7ffa0560fa0360c3": "请等几分钟。N3 Code 会自动重试。",
   "e3f82d69d5f4af68": "如果仍然失败，请复制诊断信息并反馈。",
-  "dbfb97923408cce1": ["Make sure ", ["host"], " is awake and N3 Code is running on it."],
+  "dbfb97923408cce1": ["请确认 ", ["host"], " 未休眠，且 N3 Code 正在运行。"],
   "39eb7a38b5f05efa": [
     ["host"],
     " 上的 VPN 或 Tailscale 出口节点可能会阻止隧道连接（端口 7844）。请关闭它们或允许隧道连接。"
   ],
-  "f6f1667a2759a018": ["Open or restart N3 Code on ", ["host"], "."],
+  "f6f1667a2759a018": ["请在 ", ["host"], " 上打开或重启 N3 Code。"],
   "9bf7e48e6694d2cf": ["请确认 ", ["host"], " 未休眠且已联网。"],
-  "bbf926e55243884f": "Restart N3 Code on this device.",
+  "bbf926e55243884f": "请在此设备上重启 N3 Code。",
   "a06bdd94d9a766d7": ["如果仍然失败，请从此设备移除 ", ["host"], "，然后重新添加。"],
   "a300aff809415eee": "请退出 T3 Connect 后重新登录。",
   "e074b845dd506894": "请检查此设备的互联网连接。",
@@ -2493,9 +2489,8 @@
     " 提供且包含所需权限的配对链接重新配对。"
   ],
   "67c1d57996a6a371": [
-    "N3 Code on ",
     ["host"],
-    " did not accept this device's sign-in. Retry, or sign out of T3 Connect and sign in again."
+    " 上的 N3 Code 未接受此设备的登录。请重试，或退出 T3 Connect 后重新登录。"
   ],
   "a13e24621d73dee1": [
     "此设备在 ",
@@ -2504,11 +2499,11 @@
     ["host"],
     " 提供的新配对链接重新配对。"
   ],
-  "ffb91b3ce25fc321": ["Make sure N3 Code is running on ", ["host"], "."],
+  "ffb91b3ce25fc321": ["请确认 ", ["host"], " 上的 N3 Code 正在运行。"],
   "908211dc25baaa25": "请重试。如果仍然失败，请复制诊断信息。",
   "d794ec1b0592d85a": "此设备",
   "febd60fc49e52e52": [["host"], " 的隧道"],
-  "fa246f2ecca30a00": ["N3 Code on ", ["host"]],
+  "fa246f2ecca30a00": [["host"], " 上的 N3 Code"],
   "19525502f7f9d83d": "原因",
   "142615b813f083e3": "HTTP 状态",
   "5097e97ca9105f0b": "尝试次数",
@@ -2523,11 +2518,11 @@
   "f5ab5f07f6647836": ["连接配置 ", ["connectionId"], " 不可用。"],
   "1b71a62f4551088c": ["连接凭据 ", ["connectionId"], " 不可用。"],
   "5c68dea9494d7912": [
-    "This address now runs a different N3 Code install (",
+    "此地址现在运行的是另一个 N3 Code 安装（",
     ["actual"],
-    ", not ",
+    "，而非 ",
     ["expected"],
-    "). Remove this connection and add it again."
+    "）。请移除此连接后重新添加。"
   ],
   "57b997ea239b01eb": "环境未收到此请求的凭据。",
   "4e35f20768655e8d": "环境的登录状态已过期。",
@@ -2540,13 +2535,13 @@
   "c168c9fffdde7ad8": "环境无法授权此连接。",
   "306dc7a7b3d1ea18": [["host"], " 卡顿了 ", ["seconds"], " 秒"],
   "3fefb8cc98706b0e": ["其 CPU 过载（", ["cpuCount"], " 核负载 ", ["load"], "）。"],
-  "71996060e20f436f": ["N3 Code on ", ["host"], " was too busy to answer."],
+  "71996060e20f436f": [["host"], " 上的 N3 Code 太忙，未能响应。"],
   "8abbb805af80b2a5": "配对信息无效。",
   "f0d1a3ad1f6a872f": ["该地址指向另一台机器 ", ["host"], "。请将其添加为独立环境。"],
   "a00650204a67f954": "只有 T3 Connect 找到的地址才能直接配对。",
   "3706b4712aa54731": "请先连接到此环境，再进行直接配对。",
   "4d46008614db6682": "请先通过 T3 Connect 连接到此环境，再进行直接配对。",
-  "dc1e7c1139009a7a": "Update N3 Code on this environment to pair directly.",
+  "dc1e7c1139009a7a": "请在此环境中更新 N3 Code 以直接配对。",
   "2f27f3ecb9bf8c15": ["环境无法签发配对码：", ["cause"]],
   "fdf05ae83a79abfe": "此环境已不再保存。",
   "515cd49a93147b17": "此设备无法签署配对请求。",
@@ -2554,8 +2549,8 @@
   "9e0bfb0117e752dd": "环境 URL 无效。",
   "78b74c9039fcde9a": "只能编辑已保存的 bearer 环境。",
   "3aebd53b885b54da": "已保存的 bearer 凭据不可用。",
-  "622a02be82702562": ["Update N3 Code on ", ["host"], " manually; it cannot update itself."],
-  "d0963fbf3e1c8a3f": [["host"], " did not come back on a compatible N3 Code version."],
+  "622a02be82702562": ["请手动更新 ", ["host"], " 上的 N3 Code；它无法自行更新。"],
+  "d0963fbf3e1c8a3f": [["host"], " 重启后未运行兼容的 N3 Code 版本。"],
   "967e098b5f1cd486": "可用",
   "7ca97056e5a14fad": "离线",
   "e5178e2feb17b236": "正在连接…",
@@ -2675,7 +2670,7 @@
   "95690dfe04bff138": ["中继发生了内部错误（", ["reason"], "）。"],
   "451052f59781a678": "中继未能及时完成请求（HTTP 504）。请稍后重试。如果持续失败，请在报告问题时附上复制的追踪 ID。",
   "cd1b7f7fe4209f60": ["中继返回了意外的 HTTP ", ["status"], "。"],
-  "f6cf662419a4940d": "Offline for a while, so its T3 Connect tunnel was removed. Start N3 Code on that computer and update it to the latest version to reconnect.",
+  "f6cf662419a4940d": "离线时间较长，其 T3 Connect 隧道已被移除。请在那台电脑上启动 N3 Code 并更新到最新版本，即可重新连接。",
   "2047a3b7ca77f365": "无法加载中继 DPoP 证明密钥。",
   "9516251633488486": "中继交换 DPoP 访问 token 超时。",
   "1860144bdea16f13": "中继列出环境超时。",
@@ -3024,14 +3019,14 @@
   "94e485621988ab44": ["路径：", ["path"]],
   "ff56417bdb195448": ["环境：", ["environment"]],
   "d4c2ae84e841347e": ["将移除 ", ["count"], " 个已分组的项目条目。"],
-  "5fa5f6b09b908f57": "Those threads and any archived threads are deleted from N3 Code. Provider sessions are kept.",
-  "aa147c287872944d": "Any archived threads are deleted from N3 Code. Provider sessions are kept.",
+  "5fa5f6b09b908f57": "这些会话及所有已归档会话将从 N3 Code 中删除。提供方自身保存的对话记录会保留。",
+  "aa147c287872944d": "所有已归档会话将从 N3 Code 中删除。提供方自身保存的对话记录会保留。",
   "bebcd316dae945d9": "仅移除项目条目，磁盘上的文件会保留。",
   "35dbd4fa0d95b57e": "此项目组中的其他条目不受影响。",
   "0e54bead1984a4c7": "此操作无法撤销。",
   "dfed99393c514126": "此环境的登录状态已过期。请刷新页面或重新配对此设备。",
   "e86e515f1ecc08b7": "此环境的登录状态已被撤销。请重新配对此设备以恢复访问权限。",
-  "0bad0cd11f32f5db": "This environment session is no longer valid (invalid_credential). Refresh the page or quit and reopen N3 Code.",
+  "0bad0cd11f32f5db": "此环境的登录状态已失效（invalid_credential）。请刷新页面，或退出并重新打开 N3 Code。",
   "f35ed412353e4761": "环境未响应 PR 请求。",
   "fbd8f6c6e68baa18": "环境已被移除。",
   "d08ccb18ce9f350f": "环境 HTTP 连接尚未就绪。",
@@ -3272,7 +3267,7 @@
   "86fd5e56fce46f08": "已配置的钩子",
   "983f531acc51c3c2": "为什么要问我这个？",
   "2f74dfe54d8347e3": "完全访问会跳过审批，但智能体自身设置里有一条“询问”规则匹配了这个操作，所以它仍会询问。删除或缩小这条规则即可不再提示。",
-  "6be8e3c00813f54e": "Full access skips approvals, but the agent still stops for a few safety checks of its own that no setting can skip, such as a delete whose path it can't verify. N3 Code can't turn these off, so check the request and approve it if it's what you expect.",
+  "6be8e3c00813f54e": "完全访问会跳过审批，但智能体仍会因少数自带的安全检查而暂停，任何设置都无法跳过，例如无法确认路径的删除操作。N3 Code 无法关闭这些检查，请核对请求，符合预期再批准。",
   "1c7d050a23500052": [
     [
       "count",
@@ -5220,6 +5215,7 @@
   "dcfb78b72269e855": ["继续工作了 ", ["duration"]],
   "01d648b9b0fedad7": "继续工作",
   "5ede12d8455e7071": "更早的工作",
+  "ee4d104c54e60bd3": "智能体",
   "01a5a4203bb508e0": ["正在运行 ", ["program"]],
   "d0afd5296ea5b685": [["program"], " 失败"],
   "fa8fc2599c4baea4": ["已拒绝 ", ["program"]],
@@ -5297,15 +5293,11 @@
   "b6696b946a92478c": [["name"], "（设置，标为已搞定时）"],
   "28876a1af0f91aaf": [["name"], "（设置）"],
   "88cabe9d3d76aa3c": [["name"], "（标为已搞定时）"],
-  "c4fd3c424378d92f": [
-    "This prompt is longer than ",
-    ["maxLength"],
-    " characters, so N3 Code did not open it."
-  ],
-  "3fc787ca527c458c": "This prompt had only hidden characters, so it may be malicious. N3 Code did not open it.",
-  "f6c1f39158ea1c44": "This link names a pull request N3 Code cannot read.",
+  "c4fd3c424378d92f": ["此提示词超过 ", ["maxLength"], " 个字符，因此 N3 Code 未打开它。"],
+  "3fc787ca527c458c": "此提示词只包含隐藏字符，可能是恶意内容。N3 Code 未打开它。",
+  "f6c1f39158ea1c44": "此链接指向 N3 Code 无法读取的 pull request。",
   "7e2a2a42f64ae9aa": "此链接不包含提示词。",
-  "87ad437912a7ad34": "This link names a repository N3 Code cannot read.",
+  "87ad437912a7ad34": "此链接指向 N3 Code 无法读取的仓库。",
   "f6dd82054d2c8b75": [
     "停止录音后，",
     ["environment"],
@@ -5733,7 +5725,7 @@
   "6d29eb163aa86dc7": [["duration"], " 后过期"],
   "33097b99f6ffff3b": "这台计算机上无法使用该文件。",
   "5e082ee6394012c0": "无法拖动文件",
-  "8ab762f03c26fa28": "Version mismatch. Try syncing the client and server to the same N3 Code version.",
+  "8ab762f03c26fa28": "版本不一致。请让客户端和服务器使用相同的 N3 Code 版本。",
   "5a9071da109c45cb": "主题文件不是有效的 JSON。",
   "891e0ec4c7b45484": "VS Code 主题",
   "a7bcc4ed3e4e3383": "该 VS Code 主题没有“editor.background”颜色，无法据此生成配色。",
@@ -5806,13 +5798,7 @@
   "71ef516a6e88d519": "无法加载 DPoP 证明密钥。",
   "3f9563182b529c14": "无法签署 DPoP 证明。",
   "ff1dd4ea3170126c": "无法检查中继客户端是否可用。",
-  "eef90f2e9fbb9b31": [
-    "N3 Code cannot install the relay client automatically on ",
-    ["platform"],
-    "-",
-    ["arch"],
-    "."
-  ],
+  "eef90f2e9fbb9b31": ["N3 Code 无法在 ", ["platform"], "-", ["arch"], " 上自动安装中继客户端。"],
   "d65253205c9f4a93": "无法确认中继客户端的安装。",
   "4a5bb477d80642f2": "中继客户端安装已取消。",
   "a5f4d16e788288fe": "无法安装中继客户端。",
@@ -5943,9 +5929,9 @@
   "f438670e424867a6": "复制路径失败",
   "715bb3406a22f84d": "每个仓库从各自的默认分支开始",
   "5b971ee9c0fee782": ["仓库中有 ", ["branch"], " 时从该分支开始"],
-  "094778b30d68d027": "每个模型都会在各自的工作树中启动。",
   "a1ebe663f55465b5": "运行于",
   "3ee53199085cd423": ["运行上下文：", ["context"]],
+  "094778b30d68d027": "每个模型都会在各自的工作树中启动。",
   "e7fa4b36cd271dda": "自动分配",
   "0835c108d19201de": "运行于",
   "b969a1b480d68ad4": "工作区",
@@ -6102,7 +6088,7 @@
   "a3bf0c85c10be78d": "侧聊中不能再开始侧聊。",
   "809d0e3585ae77f9": "子智能体会话不能开始侧聊。",
   "2bf8fbd744403f7e": "侧聊尚未就绪，请稍后重试。",
-  "795fd69587ba3546": "Update this environment's N3 Code server to use side chats.",
+  "795fd69587ba3546": "请更新此环境的 N3 Code 服务器后再使用侧聊。",
   "7ce4baaec52762dd": "返回主窗口以开始侧聊。",
   "04c97ae61f290b83": "发送第一条消息后才能开始侧聊。",
   "48b6684ebd5e0190": "会话的工作树设置完成后可用。",
@@ -6168,7 +6154,7 @@
   "7ad1ff3a368cfe88": "在以下位置新建会话…",
   "571ffaa4bc0b1432": "不关联项目新建会话",
   "9a9813c9ac981d18": "排查 issue",
-  "e33fef6cd1c83365": "An agent investigates a N3 Code problem and helps file an issue",
+  "e33fef6cd1c83365": "由智能体排查 N3 Code 的问题并协助提交 issue",
   "cfbdf75fdb0c8102": "自定义前端",
   "3fe91fa543770231": "配置…",
   "a348c948219c6dbf": "恢复内置前端",
@@ -6188,7 +6174,7 @@
   "5e80a98bcdfca4b7": "打开 WSL 文件夹",
   "62b66356b58cb841": "打开 PR",
   "6e63446be265174c": "打开 issue",
-  "9dedfcec86b4010b": "Use N3 Code in another app (MCP)",
+  "9dedfcec86b4010b": "在其他应用中使用 N3 Code（MCP）",
   "c4a57796810f295b": "打开工作流",
   "cb786d50180baabf": "打开用量",
   "43bf8f748f083289": "聚焦下一个工作区区域",
@@ -6198,6 +6184,7 @@
   "518bcedca1107e81": "置顶项目",
   "48ac658eee08010e": "项目设置",
   "7bb1f03cc97c271a": "添加项目失败",
+  "49bebc42afdc9546": "文件夹名称末尾有空白字符，项目路径无法保留这些字符。请重命名文件夹后重新选择。",
   "26e917e1e9996511": "仅 Windows 支持 Windows 风格路径。",
   "2f2d2f8df1924538": "相对路径需要先有活动项目。",
   "d147f1131d17866e": "无法取消归档项目",
@@ -6494,7 +6481,7 @@
   "2c7dd1701c1e4878": "提供方记录了文件内容，但没有差异。",
   "7af7238975f15a8f": "正在加载代码…",
   "0b9f7b7a24d4faf3": ["机器，", ["label"]],
-  "4534a3778c71c17f": "N3 Code environment",
+  "4534a3778c71c17f": "N3 Code 环境",
   "6f06b922ea9c03e7": "此应用中没有的机器",
   "ad68fc61081a248e": "云虚拟机",
   "4d1054ac404cc03d": "Linux/WSL",
@@ -6830,9 +6817,9 @@
   "809d74fd98dd8b0f": "检出功能分支并继续",
   "cfb1a85746fe42a4": "正在加星…",
   "567b7f461cf778d0": "感谢你的加星！",
-  "c19f6cbaf58251cf": "It really helps N3 Code grow.",
+  "c19f6cbaf58251cf": "这对 N3 Code 的发展很有帮助。",
   "3c5be802ccc64b05": "打开 GitHub",
-  "b9ced8eca51ed670": "Enjoying N3 Code?",
+  "b9ced8eca51ed670": "喜欢 N3 Code 吗？",
   "99020a2649fd8ba8": "在 GitHub 上给我们一颗星，让我们知道！",
   "0bd1b8f50cb4b363": "在 GitHub 上加星",
   "a9c009ddc444e832": "忽略",
@@ -6840,7 +6827,7 @@
   "ae659281075cedc6": "尚未连接电脑",
   "3ad17519c118edf8": "重新启用此电脑，或连接另一台电脑。",
   "1fa714c0c7855545": "智能体在你的电脑上运行。",
-  "6c2067aed976bde7": "Your agents run on your computer. Start N3 Code there first.",
+  "6c2067aed976bde7": "智能体在你的电脑上运行。请先在电脑上启动 N3 Code。",
   "0e2f68b7c6915c72": "打开环境设置",
   "6b4bbecf3df324fa": "重试登录",
   "83be7aade7ff6360": "已登录",
@@ -7162,7 +7149,7 @@
   "d71dae2d1974f886": ["再按一次 ", ["shortcut"], " 退出"],
   "95edd468c7119d8f": "无法重新打开视图",
   "158a785cabe10dda": "工作区面板",
-  "b261c3cc163d1f72": "Browser previews are only available in the N3 Code desktop app.",
+  "b261c3cc163d1f72": "浏览器预览仅在 N3 Code 桌面应用中可用。",
   "0391227db64b87f9": "终端面板仅在项目会话中可用。",
   "102c7f0fb471514a": "打开项目后才能使用文件面板。",
   "f50dec606ae09c8d": "差异仅在 Git 仓库的服务器会话中可用。",
@@ -7284,9 +7271,9 @@
   "d301890d58e8e79d": "复制重新启动命令时剪贴板 API 不可用。",
   "2bf4d5fc40e2f0fa": "无法将重新启动命令复制到剪贴板。",
   "c2ccf5154b3befe3": [
-    "Update the N3 Code desktop apps on ",
+    "要更新 ",
     ["servers"],
-    "? They will close and relaunch on those machines."
+    " 上的 N3 Code 桌面应用吗？它们会在那些机器上关闭并重新启动。"
   ],
   "4b615738deb70c94": "全部更新",
   "fcd997c4fbc229c5": "已复制更新命令",
@@ -7307,9 +7294,9 @@
   ],
   "bb3c0629dd10fa7b": "无法复制更新命令",
   "cac0286c65bd4416": [
-    "Update the N3 Code desktop app that runs the ",
+    "要更新运行 ",
     ["serverLabel"],
-    "? It will close and relaunch on that machine."
+    " 的 N3 Code 桌面应用吗？它将在那台机器上关闭并重新启动。"
   ],
   "791034d8f578b489": "复制更新命令",
   "e57d9acafee56822": "复制重启命令",
@@ -7407,28 +7394,6 @@
   "6392f9e0f61ae70c": "暂无项目",
   "19df05d390e2c3ae": "显示所有项目",
   "84fa7d3765db7e84": "暂无会话",
-  "57f6a7a84e965183": [
-    [
-      "count",
-      "plural",
-      {
-        "other": [["count"], " 个请求"]
-      }
-    ],
-    "等待超过 ",
-    ["thresholdSeconds"],
-    " 秒。"
-  ],
-  "f9bc0acb1ca61d7a": "隐藏请求",
-  "6e31427d97fded16": "显示请求",
-  "c53fad41bd81565b": "部分请求响应较慢",
-  "66a2c5194e53910c": [
-    "开始于 ",
-    {
-      "i": 1,
-      "v": "v"
-    }
-  ],
   "5a1318ba39deca58": [
     {
       "i": 1,
@@ -7756,6 +7721,27 @@
       }
     ]
   ],
+  "0c48e9d021669ff5": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [
+          ["count"],
+          " 个 ",
+          [
+            "term",
+            "select",
+            {
+              "cr": "change request",
+              "mr": "merge request",
+              "other": "pull request"
+            }
+          ]
+        ]
+      }
+    ]
+  ],
   "156e2b42b0b5133e": [
     [
       "count",
@@ -7783,8 +7769,7 @@
     },
     " 项"
   ],
-  "56f37ff8ca568059": "堆叠",
-  "6831e9a46cbd8939": "链",
+  "4d6f7abb7c73b034": "堆叠",
   "3326a14ee3ac5341": "添加到聊天",
   "54346cbaeca965aa": "复制",
   "e210444d674a40d1": "粘贴",
@@ -7909,9 +7894,10 @@
   "d8b012879dd4aea8": ["图片附件，", ["name"], "，", ["size"]],
   "c8cd74c7315ff2e9": ["不可用的上下文：", ["label"]],
   "37f1cbba3275d771": "当前安装使用了正确的架构。",
-  "4a49bb22fa897ef7": "This Mac has Apple Silicon, but N3 Code is still running the Intel build under Rosetta. Download the available update to switch to the native Apple Silicon build.",
-  "6a7ab14e515a5a6f": "This Mac has Apple Silicon, but N3 Code is still running the Intel build under Rosetta. Restart to install the downloaded Apple Silicon build.",
-  "3a63148ee171798c": "This Mac has Apple Silicon, but N3 Code is still running the Intel build under Rosetta. The next app update will replace it with the native Apple Silicon build.",
+  "4a49bb22fa897ef7": "这台 Mac 使用 Apple Silicon，但 N3 Code 仍以 Rosetta 运行 Intel 版本。下载可用更新即可切换到原生的 Apple Silicon 版本。",
+  "6a7ab14e515a5a6f": "这台 Mac 使用 Apple Silicon，但 N3 Code 仍以 Rosetta 运行 Intel 版本。重启即可安装已下载的 Apple Silicon 版本。",
+  "3a63148ee171798c": "这台 Mac 使用 Apple Silicon，但 N3 Code 仍以 Rosetta 运行 Intel 版本。下次应用更新会将其替换为原生的 Apple Silicon 版本。",
+  "50423d47fe8e463f": "此副本无法安装更新。请直接运行 AppImage，或在 Ubuntu 或 Debian 上安装 .deb 软件包。",
   "58403ab5a809153d": ["更新 ", ["version"], " 未生效。点击重试。"],
   "5bfbd8914c1139f8": ["下载 ", ["version"], " 失败。点击重试。"],
   "2e6c772c4d4be938": "有可下载的更新",
@@ -7922,6 +7908,7 @@
   "4028a06ca7011326": "更新已下载。点击重启并安装。",
   "37c66d57c4c2cc2d": ["更新 ", ["version"], " 已下载。点击重启并安装。"],
   "048f1619c9b7a71d": "更新失败",
+  "c38ec1ad5100c82e": "需要手动更新",
   "b80079f025b79057": [
     "此 ",
     ["build"],
@@ -7933,11 +7920,11 @@
   "1d45e88138b4a837": "更新已可下载",
   "f44a122983fb1952": "更新已可安装",
   "8151946a0ed00dac": [
-    "Install update ",
+    "安装更新 ",
     ["version"],
-    " and restart N3 Code?\n\nAny running tasks will be interrupted. Make sure you're ready before continuing."
+    " 并重启 N3 Code？\n\n正在运行的任务会被中断。请确认已准备好再继续。"
   ],
-  "d61877b8b2a73528": "Install update and restart N3 Code?\n\nAny running tasks will be interrupted. Make sure you're ready before continuing.",
+  "d61877b8b2a73528": "安装更新并重启 N3 Code？\n\n正在运行的任务会被中断。请确认已准备好再继续。",
   "592fa6b64e637926": "此版本不支持自动更新。",
   "21f3082feec7a4a3": "更新不可用",
   "785d723afe13e35d": "检查更新",
@@ -8013,7 +8000,6 @@
   "f5abe37d221769d7": "新建分组…",
   "78b96e6088c4cb45": "从分组中移除",
   "53f81ff92ff07943": "会话 ID",
-  "5d17cc8341b19ee1": "会话链接",
   "f9849d33b5718e2e": "取消置顶",
   "1d0c0c1419decff5": "置顶",
   "7e902de2e09b5afc": "唤醒",
@@ -8032,6 +8018,8 @@
   "4e4aef4304d3d46b": "返回主窗口",
   "fdce7a834dd0dc4e": "弹出到独立窗口",
   "4412f47232ce48f8": "移交",
+  "3e8600bbd366d3b6": "复制链接",
+  "dbffeb94bb6f66bb": "复制其他",
   "232e5d23fb153493": "归档",
   "3929694003d683ca": "删除…",
   "22cdd22bba830acc": "删除",
@@ -8077,15 +8065,15 @@
   "5f186df546f1f73c": ["该主机连接到的是另一台机器 ", ["label"], "。请将其作为单独的环境添加。"],
   "36d32aa585e17cec": [
     ["label"],
-    " runs N3 Code ",
+    " 运行的是 N3 Code ",
     ["serverVersion"],
-    ", but this desktop is ",
+    "，但此桌面应用为 ",
     ["appVersion"],
-    ", and that server could not accept its pairing. Restart the T3 server on ",
+    "，该服务器无法接受其配对。请重启 ",
     ["label"],
-    " so it runs ",
+    " 上的 T3 服务器使其运行 ",
     ["appVersion"],
-    ", then retry."
+    "，然后重试。"
   ],
   "c491de1edb2de01a": "请登录 T3 Connect 以连接此环境。",
   "1ffd2114f5398807": "T3 Connect 登录状态不可用。",
@@ -8250,7 +8238,7 @@
   "d13cfe60eca8e859": ["已创建 ", ["name"], "，但还没有首个提交"],
   "9415847bb6dca558": [["error"], " 项目位于 ", ["path"], "。"],
   "6d9a543832f6486a": [["error"], " 此客户端同步后，它会出现在侧边栏中。"],
-  "77dd87926435dfb8": "N3 Code could not add the project.",
+  "77dd87926435dfb8": "N3 Code 无法添加该项目。",
   "fb68ae7ea4686b5e": "请连接所选环境后重试。",
   "12c17fc60b42a941": ["请先连接 ", ["environment"], " 再重试。"],
   "03a98c96b3759e56": ["当前环境上的 ", ["title"]],
@@ -8280,7 +8268,7 @@
   "8d739f39efade9eb": ["无法复制。请改为输入 ", ["command"], "。"],
   "5d3ec9d6b326fe06": "无法开始问题排查",
   "39c2d2c7b54388eb": [["description"], " 请改为在那台机器的终端中运行 ", ["command"], "。"],
-  "6e3200a9fd6b3406": "N3 Code could not open a new thread.",
+  "6e3200a9fd6b3406": "N3 Code 无法打开新会话。",
   "6e01e12de3f3f856": "本机没有项目就无法启动会话。",
   "2154e532c4f5d9e7": "正在开始问题排查…",
   "d8110806b37e275e": "无法创建会话",
@@ -8589,7 +8577,7 @@
     " 以更改其设置。"
   ],
   "886648d451e3a22e": "预览仅在桌面应用中可用",
-  "abd745057d81a919": "Open N3 Code in the desktop app to use the in-app preview.",
+  "abd745057d81a919": "请在桌面应用中打开 N3 Code 以使用内置预览。",
   "ea57f4b5a0a6b25f": [
     [
       "mode",
@@ -8755,14 +8743,14 @@
   "c54cc9c75db9dc58": "请只批准你刚刚发起的登录。",
   "e9f4b93c4ec30453": "登录码",
   "86850677ac3895d7": [
-    "Get one from Use N3 Code in another app (MCP), Settings → Sharing & access, or",
+    "可从“在其他应用中使用 N3 Code（MCP）”、“设置 → 共享与访问”获取，或在本机运行",
     " ",
     {
       "t": "code",
       "i": 1,
       "c": "t3 auth pairing create"
     },
-    " on this machine."
+    "。"
   ],
   "49e3cf16b3ac3e5f": "访问权限",
   "9699d255b374e215": "允许它做什么",
@@ -9096,6 +9084,9 @@
   "a8175464e9a87042": "更多审批选项",
   "6c11f1262e9345cf": "显示问题及其选项",
   "8d81f55316b149aa": "隐藏问题及其选项",
+  "4664bc74668eba7f": "问题",
+  "495fcf43280549d1": [["provider"], " 需要你回答"],
+  "f2491d1cd8ba6272": "智能体需要你回答",
   "2b5e43938bc6c7cf": "不回答并关闭问题",
   "22fd06b218d9da8a": "正在提交…",
   "90fb00d7799dd2a1": "提交",
@@ -9247,12 +9238,12 @@
   "51e0f242bd644054": "展开的视频预览",
   "3ec8b826fe5d5456": "展开的图片预览",
   "d9a3a57899d29e65": "取消绘制",
+  "5e042a9c692125e7": "上一个媒体",
+  "99a118d99dd0626c": "在图片上绘制",
   "10f12314e3757c24": "关闭视频预览",
   "1b151e9e571d226f": "关闭图片预览",
-  "5e042a9c692125e7": "上一个媒体",
   "ee904ce2d9eb12e8": "这张图片无法加载。",
   "66641d0669ac2b37": "图片不可用，文件可能已被移动或删除。",
-  "99a118d99dd0626c": "在图片上绘制",
   "2b36dc7c5be8ad4e": "下一个媒体",
   "49e543f73bb88d18": "请重新连接这个环境，然后再打开媒体。",
   "d6b607cda6d4b09c": "环境返回了无效的媒体 URL。",
@@ -9260,8 +9251,8 @@
   "87d0ae0723ba75d1": "只有这些内容会从你的机器发送出去。点击“发送”前，不会发送任何内容。",
   "bf19826f81484328": "包含对话",
   "ddb7e6f8ce99e657": "只有能在这台机器上运行智能体的人，才能发送或拒绝这份报告。",
-  "03c1eb603c112f47": "不发送",
   "653405e4ed498d9f": "发送",
+  "03c1eb603c112f47": "不发送",
   "f983c86e40757526": ["第 ", ["lineStart"], " 行"],
   "a2d36524ccd2b5fb": ["第 ", ["lineStart"], "–", ["lineEnd"], " 行"],
   "f63fb71a692af97e": "文件内容",
@@ -9317,9 +9308,9 @@
   "f857fb59247dda45": "将此会话移动到另一台机器？",
   "1ad453f8658db1fe": "它会连同对话和代码一起移动，包括未提交的更改。此副本将变为只读。",
   "6b2743e5e1d65c18": "只有能在这台机器上运行智能体的人，才能移动此会话或拒绝。",
-  "21d0ab2cb7685f9c": "暂不",
   "599ad83173ef7607": "移动",
   "8d565e4ae2a09706": "关联并移动",
+  "21d0ab2cb7685f9c": "暂不",
   "7a8be2a02eeeb420": ["展开的 ", ["title"], " 预览"],
   "d14a69aabac45068": "缩小",
   "f4dee37d2c7da429": "重置缩放",
@@ -9504,14 +9495,14 @@
     },
     " 应用"
   ],
-  "247271111f0b1553": ["登录 ", ["server"]],
   "6a8ce5846e51d3bd": ["在 T3 Code 中为智能体停用 ", ["server"]],
   "44217ed844aab32e": ["不再询问是否登录 ", ["server"]],
+  "247271111f0b1553": ["登录 ", ["server"]],
   "f43fa890850a3e27": "已停用",
   "34866ffe6c166212": "停用",
   "7833bb766b06f6d4": "不再询问",
   "03266c0790a8be16": ["已登录 ", ["server"]],
-  "8046fe0597236645": [["server"], " needs a sign-in in N3 Code"],
+  "8046fe0597236645": [["server"], " 需要在 N3 Code 中登录"],
   "40444c5493b45927": "智能体需要此登录才能使用该服务器。你将在浏览器中完成登录。",
   "8aecbd38f1facf71": "请在浏览器中批准访问。之后浏览器会打开一个可能无法加载的页面：复制该页面的地址并粘贴到这里。",
   "2281dc87b05d4a4c": "正在开始登录…",
@@ -9795,7 +9786,7 @@
   "0a390286be34ef82": "正在保存",
   "aa48b4d278b7fae5": "正在输入框中编辑",
   "49414ffb9aed57ab": "从队列中移除",
-  "d7cab885ff8fe516": "Sent by N3 Code",
+  "d7cab885ff8fe516": "由 N3 Code 发送",
   "ded43a280aed9f20": "打开会话",
   "7635dd64bbbe10ec": "打开自动化",
   "a5f0bcfda41e0b8c": "继续朗读",
@@ -9809,9 +9800,9 @@
   "88e63f144acff25e": "停止朗读",
   "912fdb97fe4427d7": "取消语音生成",
   "6f0e108a57a89d78": "PR 不可用",
-  "da0e75fdcbf9758b": "Update this environment's N3 Code server to browse pull requests.",
+  "da0e75fdcbf9758b": "请更新此环境的 N3 Code 服务器后再浏览 pull request。",
   "9d4dd7d1d3c2c1bf": "issue 不可用",
-  "a31165ca05f6c980": "Update this environment's N3 Code server to browse issues.",
+  "a31165ca05f6c980": "请更新此环境的 N3 Code 服务器以浏览 issue。",
   "d11234c744676a1e": ["显示", ["label"]],
   "993dcd04611f9571": "安全保存",
   "37369a29116b293b": "返回子智能体列表",
@@ -10148,6 +10139,8 @@
   "552e139c0166cffe": "用量消耗适中",
   "e9a32d3bc6c4b17d": "用量消耗偏慢",
   "0424f7ef1bbd30f8": "限制",
+  "1d28859f957f9a4b": "已用",
+  "b542cf2e60ab1a0a": "剩余",
   "4dd4656ecbf1e048": "设置",
   "f70dcd91536eb023": "上下文窗口",
   "000eb0d8ff801e9b": "上下文",
@@ -10159,16 +10152,16 @@
   "f706aecb14cff5d5": ["输入：", ["tokens"], ", ", ["cached"], " 已缓存"],
   "4dfea773d58f15a8": ["输入：", ["tokens"]],
   "a9de1f058a7e1f55": ["输出：", ["tokens"]],
-  "95937b8d260b6a03": ["窗口剩余 ", ["timeLeft"], "%"],
-  "faee49a94a7f52f7": [["duration"], " 后重置 · ", ["time"]],
-  "97e259062514b692": ["剩余 ", ["left"], "%"],
-  "ce5c14971ba74aae": [["label"], "：已用 ", ["used"], "%"],
-  "b2623d5adf5b4887": [["label"], "：剩余 ", ["left"], "%"],
   "8e3bdf76bd97ef90": "已登录的账号",
+  "95937b8d260b6a03": ["窗口剩余 ", ["timeLeft"], "%"],
   "f6729ad1815600e9": [["duration"], "后 +", ["percent"], "% · ", ["time"]],
+  "faee49a94a7f52f7": [["duration"], " 后重置 · ", ["time"]],
   "cc79e9adf707d227": ["来自 ", ["sources"]],
   "ca834f7ebabb9f37": [["label"], "：", ["accounts"], " 个账号共已用 ", ["used"], "%"],
+  "ce5c14971ba74aae": [["label"], "：已用 ", ["used"], "%"],
   "bdcef6cf8a531442": [["label"], "：", ["accounts"], " 个账号共剩余 ", ["left"], "%"],
+  "b2623d5adf5b4887": [["label"], "：剩余 ", ["left"], "%"],
+  "97e259062514b692": ["剩余 ", ["left"], "%"],
   "fb9a968239b0bfc2": [["label"], "：", ["value"]],
   "3484ce88f43275a5": "复制管理员请求时剪贴板 API 不可用。",
   "2009fe299751c846": "无法将管理员请求复制到剪贴板。",
@@ -10265,9 +10258,10 @@
   "3e43ba38dc317506": ["将此对话合并回 ", ["parentTitle"]],
   "74a75caba8d196d3": "把这段对话合并回原对话",
   "70072b424c800470": ["停止子智能体 ", ["threadTitle"]],
+  "dff03ea9a1e7f90c": "关闭右侧面板",
+  "06dea1c0b1c820eb": "在面板中打开子智能体",
   "010274c4de338057": ["会话关系 · ", ["runningCount"], " 个运行中"],
   "205aebd39280171b": "会话关系",
-  "06dea1c0b1c820eb": "在面板中打开子智能体",
   "e9cc11706d0f04d4": "更多会话操作",
   "e570baebc968676c": ["侧聊 · ", ["runningSideChats"], " 个运行中"],
   "f3867dc4375508d8": "侧聊",
@@ -10492,6 +10486,15 @@
   "3a02a2fef4bc8115": "活动",
   "2e3883e61e916493": "图片",
   "ba2e438fdf4bed98": "工具调用",
+  "63765670d612e2c0": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 个活跃智能体"]
+      }
+    ]
+  ],
   "f4863adc6ba72b82": "设置脚本",
   "573cc24c455d486e": ["后台设置仍在运行：", ["scriptName"], "。显示设置进度。"],
   "ff6edf13509031be": "正在设置工作树…",
@@ -10525,7 +10528,7 @@
   "75cdbffdefbbae3a": "极速模式已开启",
   "79c3a186139f8c86": "快速模式已开启",
   "a772b49a38a3db40": "遇到了什么问题？",
-  "55974353e42e90f3": "The agent reads N3 Code's logs and source here, and asks before it applies a fix or posts anything.",
+  "55974353e42e90f3": "智能体会在这里读取 N3 Code 的日志和源码，并在应用修复或发布任何内容前先询问你。",
   "b29e1856c4aab31f": "本机",
   "275a97b4af3c6482": "复制命令，在终端中运行",
   "e7588632064e0364": "已复制",
@@ -10662,6 +10665,7 @@
   "c9be494877701d18": "工作树设置已取消",
   "0064c9cb5e658322": "已跳过",
   "b45e82f739d3d83f": "工作树设置",
+  "80d58a3fd4e4212a": "项目",
   "8747248ce40d33be": "分支",
   "6769d95831ddd2d2": "基准",
   "8a26eab2f53bfc4e": "路径",
@@ -11071,7 +11075,7 @@
   "5f22769ea6e0ca23": "移动客户端",
   "e3fdf96d0915cc82": "从你的环境接收通知的移动设备。",
   "fe4e834cd36123fe": "没有移动客户端",
-  "186ab73dc2907769": "Install N3 Code on your phone and sign in to T3 Connect to get push notifications and Live Activities.",
+  "186ab73dc2907769": "在手机上安装 N3 Code 并登录 T3 Connect，即可收到推送通知和实时活动。",
   "de111af2fe5653a6": "无法加载移动客户端",
   "789f6d23627d33da": "T3 Connect 设置",
   "095fd3460c161958": "它已不在你的 T3 Connect 账户中。",
@@ -11248,7 +11252,7 @@
   "d87189f4efe88d9a": "请稍后重试。",
   "cd54512f1e4f9f95": "等待加入的机器",
   "f640237cc3848e8d": [
-    "Reported: ",
+    "自报：",
     {
       "i": 1,
       "v": "v"
@@ -11258,8 +11262,7 @@
       "i": 2,
       "v": "v"
     },
-    ", N3 Code",
-    " ",
+    "，N3 Code ",
     {
       "i": 3,
       "v": "v"
@@ -11292,20 +11295,20 @@
   "cc1b93a186ef9ecd": "正在验证可执行文件",
   "3d8d39f959fa89d0": "正在启用中继客户端",
   "3b60fb128c3c1e17": "要安装中继客户端吗？",
-  "cb9d7d4d61c966b3": "N3 Code is preparing this environment for secure access through T3 Connect.",
-  "c871662337be8ecf": "N3 Code needs the relay client to make this environment available through T3 Connect.",
+  "cb9d7d4d61c966b3": "N3 Code 正在为此环境做准备，以便通过 T3 Connect 安全访问。",
+  "c871662337be8ecf": "N3 Code 需要中继客户端，才能通过 T3 Connect 访问此环境。",
   "6ea64dac7a097177": ["第 ", ["step"], "/", ["total"], " 步"],
   "8ad71d41ce8a808e": "中继客户端安装进度",
-  "828a581a0b8fb661": "Keep N3 Code open while the relay client is installed.",
+  "828a581a0b8fb661": "安装中继客户端期间，请保持 N3 Code 打开。",
   "0932e0330e2f409d": "托管中继客户端",
   "9064a8922bed1d91": [
-    "N3 Code will download and install version",
+    "N3 Code 将在本地下载并安装版本",
     " ",
     {
       "i": 1,
       "v": "v"
     },
-    " locally."
+    "。"
   ],
   "f042fc0f38af7e57": "下载并安装",
   "07aba5247a9f1d38": [
@@ -11352,7 +11355,7 @@
   "525b4957642458df": "此 SSH 验证提示已过期，请重新连接。",
   "f76ea65218a25f9f": "需要 SSH 验证",
   "f1e45144bf84b1f0": [
-    "Enter the password or verification code required by",
+    "请输入",
     " ",
     {
       "t": "code",
@@ -11362,7 +11365,7 @@
         "v": "v"
       }
     },
-    ". N3 Code passes your response to the local SSH process and keeps it in memory to reuse for this host. N3 Code does not write it to disk."
+    " 要求的密码或验证码。N3 Code 会将你的回应传给本地 SSH 进程，并保存在内存中供此主机复用。N3 Code 不会将其写入磁盘。"
   ],
   "1c26f62937f27d39": "SSH 密钥可以替代密码，但你的服务器仍可能要求输入验证码。",
   "542ef10ed251b050": "折叠命令超时。",
@@ -12254,7 +12257,7 @@
   ],
   "411a35d2618dc960": ["T3 Connect 为 ", ["environment"], " 提供该地址。每个应用仍需你批准。"],
   "0433d09e488ada99": ["请先连接到 ", ["environment"], "。"],
-  "19143c2f63064689": ["Update N3 Code on ", ["environment"]],
+  "19143c2f63064689": ["更新 ", ["environment"], " 上的 N3 Code"],
   "77270e69fabec88c": ["此设备需要 ", ["environment"], " 上的“查看中继”权限。"],
   "a9698336bd4db2c3": ["解决方法：", ["fix"]],
   "36416b5a3acb3ea3": ["为 ", ["environment"], " 开启 T3 Connect"],
@@ -12290,12 +12293,12 @@
   "88f60e3d23ebcdd8": "正在检查 T3 Connect…",
   "5492129175e04f8d": "你的 T3 Connect 账号已没有可用隧道。",
   "55f6eabff49076ec": [
-    "Restart N3 Code on ",
+    "请在 ",
     {
       "i": 1,
       "v": "v"
     },
-    "."
+    " 上重启 N3 Code。"
   ],
   "82b53d699f86a160": "哪个应用？",
   "9df5ffc1581d2291": "其他应用…",
@@ -12392,7 +12395,7 @@
   "4c55f95d7bf70897": "无法读取设置",
   "a88b5d1676f9a308": "仍在连接",
   "a57764994115b134": "无法加载你保存的设置。",
-  "26865edafa3724cf": "N3 Code could not confirm this workspace.",
+  "26865edafa3724cf": "N3 Code 无法确认此工作区。",
   "cc423ba542c74378": "重新加载",
   "148cf2b3cf1dc68a": "复制登录代码时剪贴板 API 不可用。",
   "462408c0af7ee994": "无法将登录代码复制到剪贴板。",
@@ -12495,7 +12498,6 @@
   "c3d8d2c3bec5635f": "设置",
   "5efc72c86adec3f5": "此连接无法控制终端。",
   "441292fac46ad155": "此连接无法管理智能体。",
-  "ee4d104c54e60bd3": "智能体",
   "179565d65b7426ab": "添加更多智能体",
   "df94c015517e1027": "设置智能体",
   "1f8486f9b5a75976": "无法保存用量访问设置",
@@ -12531,7 +12533,7 @@
   ],
   "7f07dbeb56cf7789": ["无法再次检查项目。", ["error"]],
   "37594e7aadec2c39": "手机",
-  "c3e38f2cfc9834fa": "N3 Code app for iPhone and Android",
+  "c3e38f2cfc9834fa": "适用于 iPhone 和 Android 的 N3 Code 应用",
   "d555ef79e7e50037": "检查 T3 Connect",
   "13cf23e550bff7c3": "T3 Connect 已开启，但应用无法访问这台电脑。",
   "2a87380f9cfca8b4": "已登录。请共享这台电脑，以便应用访问。",
@@ -12578,14 +12580,14 @@
   "e91952ce5869d80c": "刚刚",
   "216ab7514aea1d61": "不使用智能体直接开始",
   "ecc4ca611cefb226": [
-    "N3 Code collects pseudonymous product usage data to improve the app. To opt out, see the",
+    "N3 Code 会收集假名化产品使用数据以改进应用。如需退出，请参阅",
     " ",
     {
       "t": "a",
       "i": 1,
-      "c": "privacy policy"
+      "c": "隐私政策"
     },
-    "."
+    "。"
   ],
   "b33f35083757b42c": [
     "请参阅",
@@ -12611,12 +12613,12 @@
   "2e2db5059c528f47": "浏览",
   "53d6f3510e1d2505": "导入你的项目",
   "4d3cd5a38881c51d": [
-    "N3 Code can read your ",
+    "N3 Code 可以读取你的 ",
     {
       "i": 1,
       "v": "v"
     },
-    " session history to find the folders you worked in, and their git remotes."
+    " 会话历史，以找到你工作过的文件夹及其 git 远程仓库。"
   ],
   "f38cfff76578bff1": "查找我的项目",
   "1c90379ba4454864": "同时显示这些智能体的用量统计（可能会读取其登录信息以查询限额）",
@@ -12636,7 +12638,7 @@
     },
     " 历史记录"
   ],
-  "ca1c97754feb2dd8": "Use N3 Code on your phone",
+  "ca1c97754feb2dd8": "在手机上使用 N3 Code",
   "37c66042ce1906da": "用手机扫码获取应用。",
   "1b4364ef89b07f35": "无法检查 T3 Connect。",
   "7b10d40dd15938e5": "你的手机可以访问这台电脑。请在应用中登录同一账号。",
@@ -12740,7 +12742,7 @@
   ],
   "ea8745cfdf25286d": "清除 Cookie",
   "2f7b5572591cd41e": "清除缓存",
-  "a51b5335cd0624c0": "Preview is only available in the N3 Code desktop app.",
+  "a51b5335cd0624c0": "预览仅在 N3 Code 桌面应用中可用。",
   "4c3c081c81a78125": "请重新配对此客户端并授予预览权限，才能控制浏览器预览。",
   "62b5ae473fdf126c": ["从历史记录中移除 ", ["url"]],
   "88520f583bd9918c": "隐藏详情",
@@ -12810,7 +12812,7 @@
   "b0a1af4e89b4e8f3": "无法截取所选元素",
   "41ac21fdaa637d6d": "标注已保留，但不含截图。",
   "9549a160004549ab": "页面未加载。在页面渲染前无法选取元素",
-  "73ac562fd94ab7da": "This tab is open in the N3 Code desktop app.",
+  "73ac562fd94ab7da": "此标签页已在 N3 Code 桌面应用中打开。",
   "f106196e1bc1a00a": "无法弹出预览",
   "0e3e43dd1a4b9723": "悬浮浏览器预览",
   "8e68e7854bab1b9f": "关闭已弹出的预览",
@@ -12841,7 +12843,7 @@
   "38227f5b6b4c543f": "打开此提示词",
   "167cf684e9d85641": "它会以草稿形式打开。在你点击“发送”之前不会运行任何内容。",
   "7c0f0bd5e505a698": "打开此会话",
-  "d3e166044851e586": "It opens in N3 Code if you're connected to the machine it runs on.",
+  "d3e166044851e586": "如果你已连接到运行它的机器，它会在 N3 Code 中打开。",
   "cbc73ea0c2e9b6cb": "打开你的一个会话。",
   "368639f5fb5b6e49": ["PR ", ["pullRequest"]],
   "b70691c3397cbb6f": ["仓库 ", ["repository"]],
@@ -12851,16 +12853,7 @@
       "count",
       "plural",
       {
-        "one": [
-          "N3 Code removed ",
-          ["count"],
-          " hidden character. Read the prompt before you send it."
-        ],
-        "other": [
-          "N3 Code removed ",
-          ["count"],
-          " hidden characters. Read the prompt before you send it."
-        ]
+        "other": ["N3 Code 移除了 ", ["count"], " 个隐藏字符。发送前请阅读提示词。"]
       }
     ]
   ],
@@ -12868,7 +12861,7 @@
   "60abb7032bfcfda5": "在桌面应用中打开",
   "74da45ffb53c3ab1": "此提示词含有隐藏字符，可能是恶意内容",
   "2053d7c11214c657": "在此继续",
-  "4bd28cd685718a07": "Get N3 Code",
+  "4bd28cd685718a07": "获取 N3 Code",
   "d2e48075c05360e5": "记住我的选择",
   "f3498c9e655a4498": ["链接要求使用 ", ["provider"], "，但这里尚未设置，因此将使用你的默认模型。"],
   "b9cbbc45b37e385f": [
@@ -12879,7 +12872,7 @@
     " 在这里不提供该模型，因此将使用它的默认模型。"
   ],
   "4b20f4873b1cf837": "你的机器目前都无法在没有项目的情况下启动会话。",
-  "074ae7ad205649d8": "This machine cannot clone from a link. Update N3 Code on it, or clone the repository from the command palette.",
+  "074ae7ad205649d8": "这台机器无法从链接克隆。请更新其上的 N3 Code，或从命令面板克隆仓库。",
   "d15324f768b3e25e": "克隆已开始，但对应的项目没有出现。",
   "59be9c259fa76f57": ["正在克隆 ", ["repository"]],
   "1fe57bd1a1dcff23": "克隆完成后，请再次打开此链接。",
@@ -12914,8 +12907,18 @@
   "f0e72f780902f355": "PR URL 或 #42",
   "ec4bf0bce12d6b9c": "正在关联…",
   "3e42814d5a07cf27": "关联",
+  "d623762e04508b76": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " 想要合并到 ",
+    {
+      "i": 2,
+      "v": "v"
+    }
+  ],
   "2fa87a620c5db1e0": "关联 PR",
-  "49c4ec00e1d9271b": "通过 URL 或此会话仓库中的编号，将 pull request 关联到此会话。",
   "0c29d9cc83d6b7a4": "无法保存维护者权限",
   "df7748381aa2e73b": [
     "复制 ",
@@ -13306,25 +13309,14 @@
   "9864e63ca4ff358a": "关闭撰写框",
   "29fb3b6df867952f": "评论",
   "3b15f9504d621ef8": "无法提交审查",
-  "30f9faf608c0b074": [
-    [
-      "term",
-      "select",
-      {
-        "cr": "change request",
-        "mr": "MR",
-        "other": "PR"
-      }
-    ],
-    " 已批准"
-  ],
+  "c92c71007261fb79": "已提交审查",
   "ea920c951eb5d3d8": "解决冲突",
   "d5c847f276c0b2f0": [["label"], "：满足要求后，托管平台会自行合并"],
   "4e4c2216dece760d": "正在启用…",
   "5bfd2fec5d870931": "正在批准…",
   "b581e95321046024": "确认批准？",
   "4126e9ffcc03ecca": "批准待运行的工作流",
-  "444097f14feb63c5": "已批准",
+  "f398801cdffd7c63": "你已批准",
   "1549a5d96bbb3b25": "批准",
   "249c643b02ef3ea5": [
     "检出此",
@@ -13945,7 +13937,6 @@
   "2bc15e77eb0c700f": "已过时",
   "9dde74668b73ad29": "回复",
   "0bfeccb3889fefd7": "评论",
-  "c92c71007261fb79": "已提交审查",
   "0521b5748d7f17ca": "请求修改",
   "796008d45d7ae861": "托管平台拒绝了该审查。你的草稿仍保留，可再次尝试。",
   "58b486c702e22919": "总结你的审查（可选）",
@@ -13968,6 +13959,12 @@
   "4b06ecc433d44388": "没有匹配的有权访问此仓库的人员。",
   "5b111d965d62ac52": "无法读取有访问权限的人员。",
   "6f3a7b3922cc79e5": "已请求",
+  "f123603fdca4349c": "检查失败",
+  "f73f0112ae73e143": "你的审查",
+  "a96d64f451f486ff": "检查运行中",
+  "c4da46c1c7f9360f": "需要审查",
+  "8bab2d861adc005b": "可以合并",
+  "6b283ade3bc91978": "检查通过",
   "3625557b4fc8ba68": "在描述中匹配到",
   "ad822604a0059e71": "在描述中匹配到",
   "e11c623ba869d152": "此仓库没有可用的合并方式。",
@@ -14452,7 +14449,7 @@
   "a29603c0eaad2794": "搜索 PR，或 label:bug",
   "15ee8bc75c1646fe": "请先选择一个 pull request",
   "73b5306b70c02abc": "正在加载 PR…",
-  "4e423966c4799e31": "Update your N3 Code servers to browse pull requests.",
+  "4e423966c4799e31": "更新你的 N3 Code 服务器以浏览 pull request。",
   "afacf4f25b6a2a2a": [["error"], " 以下是上次加载的 pull request。"],
   "0dbb6316a2cd3f42": "正在更新 PR",
   "46980a32845968e2": "正在加载更多",
@@ -14492,22 +14489,31 @@
   "4b45e056cfaefaf6": "从会话中忽略",
   "5f029a6440de2840": "已关联项不可用",
   "f4c3f09d10b451b3": "此会话的环境不可用。",
-  "7079fde621bea037": [
+  "d2645d42c8609ac7": [
     [
-      "openCount",
+      "count",
       "plural",
       {
-        "other": [["openCount"], " 个开放"]
-      }
-    ],
-    " · ",
-    [
-      "linkCount",
-      "plural",
-      {
-        "other": [["linkCount"], " 个已关联"]
+        "other": ["已关联 ", ["count"], " 个"]
       }
     ]
+  ],
+  "5b244ccb8a5d771e": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " 个开放"]
+      }
+    ]
+  ],
+  "a3d03da7c8b9912e": [
+    "关联于",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    }
   ],
   "106c1bf3308a8c33": "关注中：检查完成、有人评论或分支出现冲突时，智能体会被唤醒",
   "15a560968264b0ed": "打开",
@@ -14593,7 +14599,6 @@
   "a47b852425d1385a": "已合并",
   "1b604ba15b1939c0": "在托管平台上打开",
   "90affb45e8855742": ["在 ", ["host"], " 上打开"],
-  "3e8600bbd366d3b6": "复制链接",
   "6a3ad942ccef649c": "无法复制链接",
   "aa33f1bf18961089": "已请求我审查",
   "01ae2533bad86ff9": "我创建的",
@@ -14620,6 +14625,7 @@
   "573791b020560b33": "所有检查均已通过",
   "0e5132973ebc16b0": "部分检查未成功",
   "9aac6b5a4c32e535": "部分检查尚未完成",
+  "444097f14feb63c5": "已批准",
   "1c995f89461b6918": "已批准较早的更改",
   "359dba03e38fe003": "已对较早的更改请求修改",
   "bc9204b56ac17f2f": "对较早更改的审查已忽略",
@@ -14688,6 +14694,7 @@
   ],
   "3067f0998a85baff": ["打开 ", ["login"], " 的主页"],
   "e8f34134e0717d84": "打开个人资料",
+  "7a05b13179a956f4": "没有写入权限时，你的批准会显示，但不计入必需的审查。",
   "536afa69113b3cdc": "请求我审查的 PR",
   "3c0e3770fb13d6a9": "堆叠数据可能已过期，未能刷新。",
   "3b020e1cfbe7b7de": "正在刷新堆叠… 当前显示已保存的数据。",
@@ -15018,6 +15025,10 @@
   "b248f0d328e78d43": "正在加载已归档会话",
   "27c561953cf60eb0": "无法加载已归档会话",
   "d0091af66f464127": "正在检查已连接的环境。",
+  "a1cf50ddc345b7f3": "搜索已归档的会话",
+  "7396d44bd1e6a2d7": "清除搜索",
+  "17465962a6b31078": "没有匹配的已归档会话",
+  "bf48d23c0e9359d6": "请尝试其他标题、项目或环境。",
   "5792186af998d39a": [
     "归档于 ",
     {
@@ -15181,8 +15192,8 @@
   "cd5e05a529847cb4": "无法打开系统设置，请再次点击“允许”。",
   "47fc369e9a4a7dd4": "完全磁盘访问权限",
   "a7d90441942c4c42": ["读取 ", ["browser"], " 的 Cookie 以进行此次导入。"],
-  "63818daa7ae98ed9": "Access is still required. Quit and reopen N3 Code if you just allowed it, then retry the import.",
-  "b1f24bc2ef809f45": "If access doesn't update after you allow it, quit and reopen N3 Code, then retry the import.",
+  "63818daa7ae98ed9": "仍需要访问权限。如果你刚刚授权，请退出并重新打开 N3 Code，然后重试导入。",
+  "b1f24bc2ef809f45": "如果授权后权限状态未更新，请退出并重新打开 N3 Code，然后重试导入。",
   "e4955b221bd7c8ed": "浏览器配置数量已达上限，请选择已有配置作为导入目标。",
   "85ad4f28189b521f": "来源",
   "d61bde17529b8cf1": "目标",
@@ -15249,20 +15260,20 @@
   ],
   "33e46d95a6e43975": "我已退出",
   "ea8f030e77792575": [
-    "Let N3 Code read ",
+    "允许 N3 Code 读取 ",
     {
       "i": 1,
       "v": "v"
     },
-    "’s cookies"
+    " 的 Cookie"
   ],
   "18abca5da0e35c93": [
-    "To import cookies from ",
+    "要从 ",
     {
       "i": 1,
       "v": "v"
     },
-    ", N3 Code needs Full Disk Access. Turn it on in System Settings, then come back to finish the import. You can revoke it again once the import is done."
+    " 导入 Cookie，N3 Code 需要完全磁盘访问权限。请在系统设置中开启，然后返回完成导入。导入完成后你可以再次撤销。"
   ],
   "defcbc970d66a405": [
     "从 ",
@@ -15315,7 +15326,7 @@
   "23c1cb8450787fa4": "正在准备更改…",
   "e5303c69b96c06dc": "查看更改",
   "c2ab637b0bf64772": "正在连接桌面…",
-  "e2e0babde5b542fb": "Restart N3 Code to finish connecting your shortcut.",
+  "e2e0babde5b542fb": "重启 N3 Code 以完成快捷键连接。",
   "85474a0da7454f91": "使用桌面的快捷键设置文件。自定义 --config 或 NIRI_CONFIG 可以更改其位置。",
   "b62fb1454a000d47": "使用桌面的快捷键设置文件。在 Omarchy 上，请使用自己的快捷键配置文件，不要使用默认配置。",
   "1fea9b88e86bfcea": ["备份：", ["path"]],
@@ -15329,10 +15340,10 @@
   "256a718904049152": "快捷键",
   "8e69f303e7e62311": "请按下快捷键，按 Esc 取消。",
   "8ab8ef3dc5c9ccbe": "只会保存这些更改，并保留备份。",
-  "704bdd371f5b6aec": "Allow N3 Code to read your desktop settings. You'll review any changes here before saving.",
+  "704bdd371f5b6aec": "允许 N3 Code 读取桌面设置。保存前，你可以在此检查所有更改。",
   "0f3ce8b38a3b806f": "故障排查",
   "b472a7b2482b54bf": "设置文件",
-  "f90f180c13be67f7": "N3 Code also reads any files included by this file.",
+  "f90f180c13be67f7": "N3 Code 还会读取此文件引用的其他文件。",
   "527020f2ae8b43af": [
     "已链接到 ",
     {
@@ -15346,13 +15357,13 @@
   "efa55bbb1d3aa45e": "查看更改",
   "3e02b74615e20d82": "手动设置",
   "70157fc12438c9e3": [
-    "Turn capture off in N3 Code to stop it. Remove the shortcut from ",
+    "在 N3 Code 中关闭截图即可停止。从 ",
     {
       "i": 1,
       "v": "v"
     },
     " ",
-    "to free up the keys."
+    "中移除快捷键以释放按键。"
   ],
   "4bf700ad94c0c486": "我已添加快捷键",
   "cfbbe439fd61d6dd": "要连接的 ChatGPT 账户",
@@ -15362,7 +15373,7 @@
   "647aa17e2ff223b1": "移除连接",
   "182883a609f139c2": "使用 ChatGPT 继续",
   "6b9b6ebc5d641bc1": "已连接你的 ChatGPT 套餐",
-  "a3ccaf8adb6a08f4": "Eligible usage in N3 Code uses your ChatGPT plan. Manage your shared usage and any credit settings in ChatGPT.",
+  "a3ccaf8adb6a08f4": "N3 Code 中符合条件的用量会计入你的 ChatGPT 套餐。请在 ChatGPT 中管理共享用量和额度设置。",
   "9fab133b45263f32": [
     {
       "i": 1,
@@ -15378,11 +15389,11 @@
   "53d25c6a8148e181": "无法移除 t3",
   "c5e4d388ae5d901d": "无法将 t3 添加到 PATH",
   "bc5cf8d4259aecbf": [
-    "Another t3 at ",
+    "在新终端中，位于 ",
     ["path"],
-    " runs first in a new terminal. Remove it to use N3 Code's."
+    " 的另一个 t3 会优先运行。请将其移除以使用 N3 Code 的版本。"
   ],
-  "4cefcc7a7d5e7f26": "Run N3 Code's CLI as `t3` from any terminal.",
+  "4cefcc7a7d5e7f26": "在任意终端通过 `t3` 运行 N3 Code 的 CLI。",
   "497204e7b2dfae2d": ["已安装在 ", ["path"], "。打开新终端即可使用。"],
   "08a21c563e58a6e1": [
     "已安装在 ",
@@ -15486,10 +15497,10 @@
   "73e395d4cb08ad28": "正在安装 Codex。",
   "2d911c334e9f2a0d": "正在检查 Codex。",
   "cbbe7293960a5d6f": ["使用你已安装的 Codex · v", ["version"], "。"],
-  "c65ddbd39e411002": ["Managed by N3 Code · v", ["version"], "."],
+  "c65ddbd39e411002": ["由 N3 Code 管理 · v", ["version"], "。"],
   "ce84e0c74d921247": "使用你已安装的 Codex。",
-  "bbb67446b99acd87": "Managed by N3 Code.",
-  "f3488705089367c8": "N3 Code downloads and manages Codex for you.",
+  "bbb67446b99acd87": "由 N3 Code 管理。",
+  "f3488705089367c8": "N3 Code 会为你下载和管理 Codex。",
   "66f98835467ce801": "正在完成登录…",
   "222f13f4adfb81ed": ["在 OpenAI 页面以 ", ["email"], " 继续。"],
   "ba40572040ee5f0f": "在浏览器中完成登录。",
@@ -15510,7 +15521,7 @@
   "06356117a40f80ea": "重新连接账户",
   "564d9e9e3de4ea8d": "无法读取 Codex 设置状态。请重新连接后重试。",
   "9a12ec418f919ea5": "可执行文件路径",
-  "614aec69a0e3b81e": "Selected by N3 Code.",
+  "614aec69a0e3b81e": "由 N3 Code 选择。",
   "5154ad8f04662671": "Codex 可执行文件路径",
   "3dade534f028d632": "无法读取运行环境路径",
   "9fe8ab688d5a67b8": "CODEX_HOME 路径",
@@ -15532,7 +15543,7 @@
     },
     "。"
   ],
-  "d8fb8cd0d2e4cf42": "If sign-in doesn't return to N3 Code, paste the URL from the final localhost page.",
+  "d8fb8cd0d2e4cf42": "如果登录后没有返回 N3 Code，请粘贴最后一个 localhost 页面的 URL。",
   "90f46dbf8782cfde": "连接",
   "2c2103f711ffceb5": "尝试在浏览器中登录",
   "f2400365e53495c3": "其他连接方式",
@@ -15675,7 +15686,7 @@
   "4b3ae2362abf9fda": "WSL 后端",
   "40054beb65cb31c5": "（默认）",
   "d239ed7c6e542da6": "仅 WSL",
-  "1bdf4d14f63c5151": "Run only the WSL backend. N3 Code restarts when this changes.",
+  "1bdf4d14f63c5151": "仅运行 WSL 后端。更改后 N3 Code 会重启。",
   "ba3bf51fa2a6ae22": "仅运行 WSL",
   "6a8d63ab52d247dd": "通过 Tailscale Serve，让其他设备使用 MagicDNS HTTPS URL 访问此后端。",
   "98d6a6eacdf5ff2b": "启用 Tailscale HTTPS",
@@ -15700,8 +15711,8 @@
   "a353886ba6693ab7": "已授权的客户端",
   "320abbac2c297ca3": "启用网络访问？",
   "e3f8e8aa11137a18": "停用网络访问？",
-  "d1a66f24b65b0eeb": "Let your other devices connect to N3 Code over the network. Pair devices to give them access. N3 Code will restart.",
-  "fbf7533fc8b6aa60": "Devices connected over your local network will disconnect. Existing tunnels, such as T3 Connect or Tailscale HTTPS, keep working. N3 Code will restart.",
+  "d1a66f24b65b0eeb": "允许你的其他设备通过网络连接 N3 Code。设备配对后即可获得访问权限。N3 Code 将重启。",
+  "fbf7533fc8b6aa60": "通过本地网络连接的设备将断开连接。T3 Connect、Tailscale HTTPS 等现有隧道仍可使用。N3 Code 将重启。",
   "cbe80eca0e698d0a": "重启并启用",
   "2628614d596fcd69": "重启并停用",
   "a2d5eb6f5a1d67ea": "关闭 WSL 并切回 Windows？",
@@ -15710,12 +15721,12 @@
   "25514bc3306419ab": "启动 WSL 后端",
   "05274816cd0b8669": "仅运行 WSL 后端？",
   "c3e67c8230a47a12": "重新启用 Windows 后端？",
-  "5ff3bfba82c4f69a": "N3 Code will restart on the Windows backend. Threads and projects opened against WSL stay safe inside the distro and become available again when you re-enable WSL.",
-  "231be0595bee4821": "The WSL backend will stop. Threads and projects opened against WSL stay safe inside the distro, but they'll be unavailable in N3 Code until you re-enable WSL.",
-  "a42fd855e98c4070": "N3 Code will restart the WSL backend on the new distro. Sessions still running on the current distro will be interrupted.",
+  "5ff3bfba82c4f69a": "N3 Code 将重启并使用 Windows 后端。WSL 中的会话和项目会保留在发行版内，重新启用 WSL 后即可继续访问。",
+  "231be0595bee4821": "WSL 后端将停止。WSL 中的会话和项目会保留在发行版内，重新启用 WSL 前无法在 N3 Code 中访问。",
+  "a42fd855e98c4070": "N3 Code 将在新发行版中重启 WSL 后端。当前发行版中仍在运行的会话会中断。",
   "bf5ef5a44a36a059": "要同时运行 WSL 和 Windows 后端，还是停止 Windows 后端、仅使用 WSL？之后可以在设置中更改。",
-  "b07f9f0791c1acca": "N3 Code will restart and start only the WSL backend. Your Windows-side projects won't be accessible until you turn this off again.",
-  "38bcbd3f2be6803f": "N3 Code will restart and bring the Windows backend back up alongside WSL.",
+  "b07f9f0791c1acca": "N3 Code 将重启并仅启动 WSL 后端。关闭此选项前，你将无法访问 Windows 中的项目。",
+  "38bcbd3f2be6803f": "N3 Code 将重启，并在运行 WSL 的同时重新启动 Windows 后端。",
   "033c5775e5fb5b00": "仅使用 WSL",
   "c920939b5c6dd8af": "同时运行两个后端",
   "81c78109f4ae0e38": "切换到 Windows",
@@ -15745,10 +15756,10 @@
   "5efa21c55ba2ac54": "此连接可以创建访问链接，但无法查看已授权的客户端。",
   "40335d08877bc746": "正在应用…",
   "84fc63fcbcce915e": "停用 Tailscale HTTPS？",
-  "63995546df846ba2": "N3 Code will restart the local backend without Tailscale Serve.",
+  "63995546df846ba2": "N3 Code 将重启本地后端，并停用 Tailscale Serve。",
   "336b538d6e55ed78": "正在重启…",
   "cd7ad8d91a063d09": "设置 Tailscale HTTPS？",
-  "a496a3c82713335d": "N3 Code will restart the local backend with Tailscale Serve enabled and ask Tailscale to proxy HTTPS traffic to this backend.",
+  "a496a3c82713335d": "N3 Code 将重启本地后端并启用 Tailscale Serve，由 Tailscale 将 HTTPS 流量代理到此后端。",
   "2a0148ea9068a814": "HTTPS 端口",
   "7f4f2ba57d3d1c76": "请输入 1 到 65535 之间的端口。",
   "82af9c66caf2f40c": "HTTPS 端点",
@@ -15782,13 +15793,9 @@
   "60edca873aeab5aa": "这些数据库仍占用历史清理后腾出的空间。在各机器上运行此命令即可回收。命令会重启后台服务。如果此环境由桌面应用托管，请先退出桌面应用。",
   "63e94f9165c2d8be": [["environment"], " 上的 ", ["amount"]],
   "5e566004b35a229c": ["正在回收 ", ["environment"], " 上的 ", ["amount"]],
-  "74462246917d2775": ["N3 Code there restarts and is back in about ", ["minutes"], " min."],
+  "74462246917d2775": ["该设备上的 N3 Code 会重启，约 ", ["minutes"], " 分钟后恢复。"],
   "891e6a0042a5823d": ["无法回收 ", ["environment"], " 上的空间"],
-  "77daba40af314462": [
-    "Restarts N3 Code there. It will be offline for about ",
-    ["minutes"],
-    " min."
-  ],
+  "77daba40af314462": ["会重启该设备上的 N3 Code，大约离线 ", ["minutes"], " 分钟。"],
   "127d03b4d22e1c7e": ["上次尝试失败：", ["reason"]],
   "2b083cdcf213ce2f": "回收",
   "32441d85d8403ba4": "复制命令",
@@ -15806,17 +15813,16 @@
     "）？"
   ],
   "b0e031a8046caec8": [
-    "N3 Code on ",
     {
       "i": 1,
       "v": "v"
     },
-    " stops, rebuilds its database, and starts again. It will be offline for about ",
+    " 上的 N3 Code 将停止、重建数据库并重新启动，约 ",
     {
       "i": 2,
       "v": "v"
     },
-    " min. Running agents stop when it restarts."
+    " 分钟内处于离线状态。重启时正在运行的智能体会停止。"
   ],
   "c56b618d212bf018": "重启并回收",
   "2f712bd044f73b7d": "正在检查环境…",
@@ -16326,9 +16332,9 @@
     ]
   ],
   "fef2638aa5e797f4": "显示完整错误",
+  "6a328224de0502b9": "默认",
   "66900542779613c5": ["“", ["font"], "”不是等宽字体"],
   "dda62607690bac8e": "代码和终端需要等宽字体，已保留当前字体。",
-  "6a328224de0502b9": "默认",
   "3a6db4ed8fb7bb53": "搜索字体…",
   "ea08337bcadd35b4": "未找到字体。",
   "552e844450a93349": "无法清除浏览器配置数据。",
@@ -16369,9 +16375,9 @@
   "82af8a0e0d14fc69": "自定义搜索 URL",
   "31d7676b713825e4": "用 %s 代表搜索词。",
   "a34a786b38317a5a": "请输入包含 %s 的 http 或 https URL。在此之前，搜索将使用 DuckDuckGo。",
-  "bf3f7c87258337bd": "Clicking a pull request link opens it in N3 Code. Turn off to open pull request links like any other link, on your git host.",
-  "71e70a5db6613c77": "Reset open pull requests in N3 Code to default",
-  "ff1d49fd6f5107b0": "Open pull requests in N3 Code",
+  "bf3f7c87258337bd": "点击 pull request 链接时在 N3 Code 中打开。关闭后会像其他链接一样，在 Git 托管平台上打开。",
+  "71e70a5db6613c77": "重置在 N3 Code 中打开 PR 为默认值",
+  "ff1d49fd6f5107b0": "在 N3 Code 中打开 PR",
   "62017ef7b25bf4cd": "部分环境未保存设备设置",
   "1fa14cc049b3d8bc": ["无法更新 ", ["environments"], "。"],
   "b54d5742ca89d371": "更新",
@@ -16595,7 +16601,7 @@
   "0d1271defa812dae": "打开 keybindings.json",
   "ba861fd9cbf4595e": "请连接一个环境以修改快捷键。",
   "d2579ef5c9a5da83": "此连接可查看快捷键，但无权修改。",
-  "a996ec118e930b9d": "N3 Code does not recognize this condition yet. It can still be saved, but it may not match unless the runtime provides it.",
+  "a996ec118e930b9d": "N3 Code 尚不识别此条件。仍可保存，但只有运行时提供该条件时才可能匹配。",
   "be1f3ea0fa490562": "当两个条件都适用时，最近添加的匹配绑定优先。",
   "bc73d7a0c9ccc021": "请先修正上方表达式，再继续可视化编辑。",
   "7189314b73d9fe61": "未分配",
@@ -16607,12 +16613,13 @@
   "67b629d0f2dcabdb": "当我要求时",
   "7649181bd2173f19": "自动",
   "a0027242afc82925": "智能体不会向 T3 团队发送反馈。",
-  "e958587060690034": "When you ask, agents show you a short report about N3 Code and send it to the T3 team if you approve.",
-  "bad8b489a685c73e": "Agents also report N3 Code problems they hit on their own, such as a T3 tool that failed.",
+  "e958587060690034": "当你要求时，智能体会向你展示一份关于 N3 Code 的简短报告，经你批准后发送给 T3 团队。",
+  "bad8b489a685c73e": "智能体还会主动报告自己遇到的 N3 Code 问题，例如 T3 工具运行失败。",
+  "7fb7ec3e37bcad13": "无法保存，请重试。",
   "9d32746c0e493ffb": "测试版",
   "305873990baf4738": "按项目文件夹对侧边栏的会话分组。置顶会话保留在顶部，“稍后处理”和“已搞定”分组显示在文件夹下方。",
   "ccc1e5c173b087a2": "简洁侧边栏（按项目分组）",
-  "450a2adc716f74ab": "将这台机器上相关的会话与其他项目和机器的会话一起归拢在侧边栏中。这台机器上的智能体可以读取和更改分组。请为每台机器分别开启。关闭时，会话仍保留分组，但任何地方都不会显示。",
+  "163de303cac06994": "在侧边栏选择“添加到分组…”或“移至分组…”。如有“整理”子菜单，请在其中选择。分叉和智能体发起的会话会自动加入分组。子智能体保持独立。",
   "2f50aa20dc2b1bf0": "会话分组",
   "d15c3375b72fa1de": "将文件夹中的线程显示为两行：标题，以及你在“外观”中放到侧边栏线程卡片上的项目。",
   "6601877529f4e924": "双行文件夹列表",
@@ -16627,13 +16634,18 @@
   "b02798098387a77e": "保留的已跳过运行",
   "bb45f1f3e73b1a88": "各不相同",
   "bfe8496c33b2169d": "后台压缩",
-  "9068a72148ad38a7": "Agents reach HTTP MCP servers through N3 Code, which signs them in and keeps the sign-in out of the agent's config. Servers signed in elsewhere sign in again here. Open threads switch over when their agent restarts.",
+  "9068a72148ad38a7": "智能体通过 N3 Code 访问 HTTP MCP 服务器，由 N3 Code 登录，并且不把登录信息放进智能体的配置。在别处登录过的服务器需要在这里重新登录。已打开的会话会在其智能体重启后切换。",
   "889c35cc22f62748": "MCP 网关",
   "a9a30551ce8c448f": "Simlock 设备主机",
   "852caba091be79ab": "在 Mac 上，从缓存在 T3 主目录中的工作副本克隆新的工作树，无需逐个写入每个文件。无法使用时改为 Git 的常规检出。关闭后会删除缓存。",
   "eaa192350a5a77de": "快速创建工作树",
   "c883c4e2a030429c": "所选机器使用的智能体反馈模式不同。",
   "81db114dcfa23e26": "智能体反馈",
+  "6a1d62b29c4562f0": "Labs 功能尚不稳定",
+  "d35a2f7b216acf35": "Labs 中的所有功能仍在开发中。这些功能可能在任何更新中发生变化、出现故障或被移除，其中一些会影响你的线程和机器。",
+  "66825eec862c9c1c": "只开启你想尝试的功能。之后可以随时在这里关闭。",
+  "454bb336dd9f898e": "返回",
+  "0cba1f5dd57f69fe": "我明白了",
   "ec7623deed751c05": [
     "与访客共享会话，访客可在浏览器中实时观看并发送需经你批准的消息。需要 T3 Connect：请登录并在",
     " ",
@@ -16645,7 +16657,7 @@
     "中关联此机器。关闭后会停止所有访客链接。"
   ],
   "093573de4e076f4a": [
-    "Let the Device panel lease simulators and emulators from your own",
+    "让设备面板从你自己的",
     " ",
     {
       "t": "a",
@@ -16653,14 +16665,14 @@
       "c": "Simlock"
     },
     " ",
-    "pool, added in",
+    "池租用模拟器，该池在",
     " ",
     {
       "t": "Link",
       "i": 2,
-      "c": "Devices"
+      "c": "设备"
     },
-    ". An alpha that may change or break. N3 Code never installs Simlock."
+    "中添加。此为 alpha 功能，可能会变更或失效。N3 Code 从不安装 Simlock。"
   ],
   "3836976622328d61": "这里的智能体在另一环境中的权限",
   "b20c269e7ad96f42": "智能体在另一环境中的权限不会高于它在这里的运行模式。未授予完全访问权限时，它只能更改通过此连接启动的会话，不能更改该机器自身的会话、项目或设置。",
@@ -16741,7 +16753,7 @@
   "03860d65c4052ab5": "正在检查哪些机器已关联…",
   "6ae265d3fb660da8": "无法加载已关联的环境",
   "0b6c86f601844b68": "没有已关联的环境",
-  "78ad7c9251501aa8": "Link another machine running N3 Code, such as a VPS, so agents here can launch and drive threads there.",
+  "78ad7c9251501aa8": "关联另一台运行 N3 Code 的机器（例如 VPS），让这里的智能体能够在那台机器上启动和操作会话。",
   "193ef0f7d070bed2": [["via"], " 无法从 ", ["target"], " 获取配对码"],
   "bd3cdefd7c725f7f": "请改为输入它的地址和从它获取的配对码。",
   "0e731b3862330fb5": "无法关联环境",
@@ -16767,9 +16779,9 @@
   ],
   "0c2beb684fd0c722": [["label"], " 没有响应"],
   "e014a84bce535a32": [
-    "Revoke \"N3 Code · …\" in ",
+    "在 ",
     ["label"],
-    "'s Sharing & access to end the session there too."
+    " 的“共享与访问”中撤销“N3 Code · …”，以同时结束那里的连接。"
   ],
   "135dc50eb50cd920": "无法移除关联",
   "130e51beb6cf5aad": "关联环境",
@@ -16787,25 +16799,25 @@
   "0437f14dc850d81d": [["environment"], " 的负载偏好"],
   "a49a651079f9664d": "共享项目的新会话会根据各机器的偏好权重，在空闲 CPU 和内存最多的机器上启动。",
   "eee9cceb562f819c": "无法更改此设置。",
-  "e94c0891639a7c02": "Run agents on this computer. Turn off to use N3 Code only with remote environments.",
+  "e94c0891639a7c02": "在本机上运行智能体。关闭后，N3 Code 将仅使用远程环境。",
   "6dae9abc78e31699": "已关闭。智能体仅在远程环境中运行。",
   "c876a52d35e9bda6": "本地环境",
   "98f22d2462790e6b": "关闭本地环境？",
   "b0923967c1b81c03": "开启本地环境？",
-  "40434989ad894614": "N3 Code will restart without running a server on this computer. Any agents and terminals running here will stop, and other devices will no longer be able to connect to this computer. Your projects, history, and remote environments are unaffected.",
-  "cff760be14246311": "N3 Code will restart and start running a server on this computer again.",
+  "40434989ad894614": "N3 Code 将重启，不再在本机上运行服务器。本机上运行的智能体和终端将停止，其他设备也将无法连接本机。你的项目、历史记录和远程环境不受影响。",
+  "cff760be14246311": "N3 Code 将重启，并重新在本机上运行服务器。",
   "ad4c0dc7cb149010": "重启并关闭",
   "6cf55bab5d92fa90": "重启并开启",
   "46d479d1b152442f": ["已保存 ", ["server"]],
   "d4a54e392cc7b9aa": ["已添加 ", ["server"]],
   "f59c4eab59b5c8dd": "添加 MCP 服务器",
   "d3262164682ff1f5": ["编辑 ", ["server"]],
-  "9f00e32a7a719e9d": ["Add ", ["server"], " to N3 Code"],
-  "8ac8a1aa62fd38fe": "How N3 Code reaches it",
+  "9f00e32a7a719e9d": ["将 ", ["server"], " 添加到 N3 Code"],
+  "8ac8a1aa62fd38fe": "N3 Code 的连接方式",
   "b9c4c7d3dfe7987e": "客户端注册",
   "e97d4e7821636f8b": "已保存。输入新值即可替换。",
   "29dd981bf838aad1": "仅当客户端有密钥时",
-  "620eb5799fc74942": ["N3 Code doesn't keep these settings: ", ["settings"], "."],
+  "620eb5799fc74942": ["N3 Code 不会保留这些设置：", ["settings"], "。"],
   "be21b2f58d2e4c60": "标头名称",
   "1894118c5ac15892": "变量名称",
   "3bcdb4aa83c99ebf": "值",
@@ -16813,7 +16825,7 @@
   "9d81377ebcc1ad8c": [["name"], " 的值"],
   "305dbd9eab931373": "移除标头",
   "a8f1086a51ee475d": "移除变量",
-  "5c9ef69534a1339b": "Every agent gets it from N3 Code. The agent's own config stays as it is.",
+  "5c9ef69534a1339b": "每个智能体都从 N3 Code 获取它。智能体自己的配置保持不变。",
   "c6441dec648218e1": "此环境中的每个智能体都会获取它。",
   "dc634d8a4725cea7": "URL",
   "4b38d6d240fa28ea": "参数，每行一个",
@@ -16833,15 +16845,15 @@
   "8bc4b2121710b2ea": "客户端注册",
   "5f35cdb6701a255d": "自动",
   "503855211a14e0ae": "手动",
-  "46b76883e2bee01d": "Use a client you registered with the server, for servers such as Google's that don't let N3 Code register one.",
-  "fadcbcfd4a5cd050": "N3 Code registers a client itself when the server signs in with OAuth and allows it.",
+  "46b76883e2bee01d": "对于 Google 等不允许 N3 Code 注册客户端的服务器，请使用你在服务器上注册的客户端。",
+  "fadcbcfd4a5cd050": "当服务器使用 OAuth 登录并允许时，N3 Code 会自行注册客户端。",
   "43c1f0f9ff920a00": "客户端 ID",
   "c684ff9c409fc8c0": "客户端密钥",
   "2645be659a9140fb": "签发方（如非服务器本身）",
   "7cdd2d273988c65d": "令牌端点（如不在签发方地址上）",
   "ef9d2fa913e924e7": "此 MCP 服务器已不存在。",
   "27b44316eab62b46": "添加服务器",
-  "f8bfcf94b91c348e": "N3 Code already has a server with this name.",
+  "f8bfcf94b91c348e": "N3 Code 已有同名服务器。",
   "d5ae1220fef464ca": "请使用小写字母、数字、- 和 _，并以字母开头。",
   "b8f689eb90bde889": "请输入启动服务器的命令。",
   "5997d8db800cf069": "请输入服务器的 URL。",
@@ -16889,20 +16901,20 @@
   "003aa9115365f752": "排序方式",
   "736406a96ddadcd8": "仅已下载",
   "f124d31daa306eb8": [
-    "We do not recommend managing multiple ",
+    "我们不建议在 N3 Code 中管理多个 ",
     {
       "i": 1,
       "v": "v"
     },
-    " accounts in N3 Code.",
+    " 账户。",
     " ",
     {
       "t": "a",
       "i": 2,
-      "c": "More info"
+      "c": "了解详情"
     }
   ],
-  "a97ff12b8b73629d": "System alerts when a thread finishes, fails, or needs input or approval. Applies to this device while N3 Code is open.",
+  "a97ff12b8b73629d": "会话完成、失败或需要输入或批准时发送系统提醒。仅在此设备上打开 N3 Code 时生效。",
   "8f3543ce0f2efc8f": "通知功能需要通过 HTTPS 访问的受支持浏览器，或使用桌面应用。仍可选择“仅声音”。",
   "ef17f1556922239b": "此浏览器不支持通知。仍可选择“仅声音”。",
   "9ee6f063bf6f5ed6": "请在浏览器或系统设置中允许通知，然后重新选择此选项。仍可选择“仅声音”。",
@@ -17369,7 +17381,7 @@
   "49c842ce00271970": "Kiro CLI 可执行文件的路径。",
   "8c50f508a32ef536": "此环境中 Muse Code 的可执行文件路径。在该主机上用 muse login 登录。",
   "55c5e772a15a272b": "OpenCode 可执行文件的路径。",
-  "1bbd9efb802fab4b": "Leave blank to let N3 Code spawn the server when needed.",
+  "1bbd9efb802fab4b": "留空则让 N3 Code 在需要时启动服务器。",
   "85ed7d87f9d82e97": "单独存储在主机上。",
   "05100e67460b0231": "Pi 编码智能体可执行文件的路径。",
   "0cd1d572e8d4d0de": "启动智能体会话时传给 pi --mode rpc 的额外 CLI 参数。",
@@ -17417,7 +17429,7 @@
   "e466d65f3252de93": ["无法更新 ", ["provider"]],
   "f3d22b20bb1626fd": "无法启动提供方更新命令。",
   "bf8dc75bfb03ff52": "无法更新提供方实例",
-  "ad934e079ca6198e": "This environment does not support this setting. Update N3 Code on it.",
+  "ad934e079ca6198e": "此环境不支持该设置，请更新该环境上的 N3 Code。",
   "169deb753849aaea": ["移除 ", ["provider"], " 提供方实例？"],
   "c7cbf68c5346e288": "无法删除提供方实例",
   "e2b388715f77b641": "已删除提供方，但仍有托管文件残留",
@@ -17589,7 +17601,7 @@
   "a7ed9f047a895afc": "朗读时跳过代码块",
   "c4bc14284dfb850e": "试听",
   "327315889483ee44": "使用所选语音提供方播放一段简短示例。",
-  "babf7f86d29bd29d": "This is N3 Code. Your agent’s response is ready to read aloud.",
+  "babf7f86d29bd29d": "这里是 N3 Code。你的智能体回复已可以朗读。",
   "95be9183d2878d55": "停止试听",
   "92d17671e6a4dff8": "播放试听",
   "41713934f94f2521": [
@@ -17637,7 +17649,7 @@
   "172bd168010e1783": "没有匹配的语音模型。",
   "15cf1e5f6faf65ee": "没有匹配的声音。",
   "add9fe899cdbb545": "连接到此环境后才能重命名它。",
-  "644534f8a5892f9c": "Update N3 Code on this environment to rename it.",
+  "644534f8a5892f9c": "在此环境中更新 N3 Code 后才能重命名它。",
   "d9b307729a2ddeaf": "机器名称",
   "7a5b4572ef7aeae7": "重命名环境",
   "5316e9d9a5da0eb9": [["value"], " 秒"],
@@ -17855,7 +17867,7 @@
   "62af7bbbac72b205": "T3 Connect 已开启，尚未检查能否访问。",
   "fecead165d17a845": "T3 Connect 状态不同步。此环境的关联仅用于发布智能体活动，其他设备无法连接。请开启 T3 Connect 修复。",
   "96c9afd98d0a44c0": "此环境已从 T3 Connect 移除。请在主机上运行 `t3 connect link` 重新关联。",
-  "521c7315145660a4": "Run `t3 connect link` on the host, then restart N3 Code there.",
+  "521c7315145660a4": "请在主机上运行 `t3 connect link`，然后在那里重启 N3 Code。",
   "6e2e0ba1e1976ebf": "登录后即可向手机通知和实时活动发送活动信息。",
   "ca17332d83eb1bd3": "无需 T3 Connect，即可将活动发送到手机通知和实时活动。",
   "d7034d415686736e": "向移动客户端发布智能体活动",
@@ -17977,7 +17989,7 @@
   "4f24fa4f183c947d": "间隔无效",
   "20ff7cde5d7004c3": "请输入至少一分钟的间隔。",
   "5e234c337a1af33b": "此环境不支持单次运行",
-  "e777818cccebb35a": "This environment runs an older N3 Code. Update it to schedule a one-time task, or pick another schedule.",
+  "e777818cccebb35a": "此环境运行的是旧版 N3 Code。请更新后再创建单次定时任务，或选择其他定时规则。",
   "99799e968e7056d2": "请填写工作副本路径",
   "cab08d42617e77cc": "请输入任务运行所在的工作副本路径。",
   "e9cb2528597b7ea5": "无法保存定时任务",
@@ -18121,12 +18133,12 @@
   "89f807b5e63060fe": "切换账户可见性",
   "c65abbd37077ac5b": ["不支持的提供方（", ["kind"], "）"],
   "cede17d65bd9dd7b": [
-    "Update N3 Code on ",
+    "更新 ",
     {
       "i": 1,
       "v": "v"
     },
-    " to manage its secret providers."
+    " 上的 N3 Code 以管理其凭据提供方。"
   ],
   "13d4f258e93f1dc1": "连接一个环境，即可管理其提供方变量使用的凭据提供方。",
   "88466f5a03be2419": "这是环境级设置，请先选择一个环境再修改。",
@@ -18278,7 +18290,7 @@
   "c3a48b9bbe9004ae": "显示已用比例",
   "3ac964c639e5b2de": "时间格式",
   "6a994710fa6038b8": "应用内通知",
-  "34e6a30e96e3a25c": "项目分组",
+  "34e6a30e96e3a25c": "跨环境仓库分组",
   "c1ad7ceaf68ebad5": "项目排序",
   "557a6e22489fb58d": "工作中分组",
   "2cbe9321e5d8acd4": "自动将不活跃的会话标为已搞定",
@@ -18322,8 +18334,8 @@
   "ca14743711c0ef6a": "无法恢复主题设置",
   "6fe6f36c8f891637": "标为已搞定前的闲置天数",
   "6274c9c302ffafc6": "侧边栏",
-  "d3fcfd3978110b84": "重置项目分组为默认值",
-  "dc07aa37cbf0c321": "项目分组",
+  "d3fcfd3978110b84": "重置跨环境仓库分组为默认值",
+  "dc07aa37cbf0c321": "跨环境仓库分组",
   "2d56fec612cd7754": "重置项目排序为默认值",
   "a5169b903d6a9126": "重置“工作中”分组为默认值",
   "3ab816eed991790d": "确认操作",
@@ -18454,9 +18466,10 @@
   "bc3bebe2f976680a": "Updated to scriptc by Vercel by Jason Kneen. Unofficial fork of T3 Code.",
   "f21837892a7c1322": "查看你的智能体、导入项目并设置手机。",
   "4caaafb5bd6e5556": "法律信息",
-  "5afa8e32a8cb8f0d": "How we handle your data, including the pseudonymous product usage data N3 Code collects.",
+  "5afa8e32a8cb8f0d": "我们如何处理你的数据，包括 N3 Code 收集的假名化产品使用数据。",
   "839480a750be0623": ["我们如何处理你的数据。", ["telemetryOff"]],
-  "3a8689bb3be332c4": "Notices for dependencies, assets, and optional tools used by N3 Code.",
+  "3a8689bb3be332c4": "N3 Code 使用的依赖项、素材和可选工具的声明。",
+  "bfd4ecb7c3b3287e": "打开下载页面",
   "e39a57514be028e9": "查看",
   "7c0512387c3a42ea": "稳定版",
   "3476687eaa175b32": "Nightly 版",
@@ -18662,6 +18675,16 @@
   "776b57ff6b80a04d": "搜索设置",
   "9576ed9e37ba8a78": "清除设置搜索",
   "df39fd80b3b9e7e7": "设置搜索结果",
+  "88159ef0732ea254": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " 个 MCP 服务器需要处理"],
+        "other": [["count"], " 个 MCP 服务器需要处理"]
+      }
+    ]
+  ],
   "be82bbfef472ab44": "未找到设置",
   "6dc60d2bf74253b3": "显示所有导航项",
   "4ffc7bec32e0b867": ["导航项：已启用 ", ["enabled"], "/", ["total"], " 项"],
@@ -18826,7 +18849,7 @@
   "7c4ba57761477cff": "无法允许获取应用文本",
   "f39eb68f8fe1edc6": "无法检查此快捷键。",
   "33de3826e1268c6a": "请按下快捷键，按 Esc 取消。",
-  "e3358256b16f0d8f": ["N3 Code already uses this for \"", ["command"], "\"."],
+  "e3358256b16f0d8f": ["N3 Code 已将此快捷键用于“", ["command"], "”。"],
   "eb34ce091b425e55": "正在检查快捷键…",
   "8babdbdd84de9c84": "可以保存。",
   "3f6cbae9912730a2": "请尝试 Ctrl+Shift+2 等快捷键。",
@@ -18865,7 +18888,7 @@
   "2d192f49e02b8859": "访问权限",
   "17c269657b2c23a1": "快捷键",
   "1815b62081d354ef": "安装扩展",
-  "cf1bc32c664f89c1": "The N3 Code GNOME extension lets you capture other windows and bring them into your draft. Sign out once after installing.",
+  "cf1bc32c664f89c1": "N3 Code 的 GNOME 扩展可截取其他窗口并将截图添加到草稿。安装后需退出系统并重新登录一次。",
   "08a52827eb121ee5": "扩展已安装",
   "82803d4b15897dd5": "保存工作后，退出系统并重新登录。回来后可在此继续设置。",
   "7fa9827113b721e0": "更新扩展",
@@ -18873,13 +18896,13 @@
   "c0b46f14d6e28750": "允许 GNOME 扩展",
   "18d968335ebca0e2": "打开 GNOME 扩展应用并开启扩展，然后重新检查。",
   "9f3f07294dea7d56": "启用扩展",
-  "697d410be806153e": "Enable N3 Code SnapShots to start capturing windows.",
+  "697d410be806153e": "启用 N3 Code SnapShots 扩展，即可开始截取窗口。",
   "a89203266254bb69": "截图已就绪",
   "f9e09253d998c3a3": "接下来，选择快捷键。",
   "76a265aaea458a65": "无法自动截图",
   "a34017c7bb90d72b": "在命令面板中选择“拍摄快照”，然后选择窗口。",
   "9368ba432b822921": "无法设置扩展",
-  "ece0f1693c87513f": "Check N3 Code SnapShots in GNOME Extensions, then try again.",
+  "ece0f1693c87513f": "在 GNOME 扩展应用中检查 N3 Code SnapShots 扩展，然后重试。",
   "b330a212b79494e3": "再试一次",
   "b2ade4e31e35e148": "无法检查快照，请重试后继续。",
   "40ad1b4baf743921": "检查截图权限",
@@ -18888,7 +18911,7 @@
   "0cc7fef8947a1735": "请重新安装截图辅助程序，然后重新检查。",
   "09b4a36d585552d2": "更新截图辅助程序",
   "b360e6afc4560223": "允许快照",
-  "51bc63c0b44f2e49": "N3 Code's capture helper lets you capture other apps and return to your draft. It's included with N3 Code.",
+  "51bc63c0b44f2e49": "N3 Code 的截图辅助程序可截取其他应用的窗口，再返回草稿。辅助程序已随 N3 Code 提供。",
   "1c17416799e52ded": "每次选择窗口",
   "83c414f0c86928ae": "你的桌面不支持自动截图，需要手动选择要截图的窗口。",
   "f23678ed61f02362": "首次截图时，桌面可能会请求权限。",
@@ -18919,7 +18942,7 @@
   "065d4e8c98bf7fd1": "重新安装辅助程序",
   "96f626130ea0ccc5": "截图需要处理，请返回检查权限。",
   "435b1ca4e061c17d": "无法完成此步骤。请重试，或展开“高级”查看帮助。",
-  "adbfc9db0b8b6009": "Included with N3 Code. No download needed.",
+  "adbfc9db0b8b6009": "已随 N3 Code 提供，无需下载。",
   "e67452f247cc5272": "停用扩展",
   "199401965e68b97b": "移除截图辅助程序",
   "1da20f6040c60f86": [
@@ -19422,7 +19445,6 @@
   "bd4222786f070821": "删除保存超过设定天数的浏览器截图和录制。旧的截图和录制链接将无法打开。",
   "2c7c50c2fa083703": "删除旧轮转日志",
   "9b4cb2120752a649": "删除超过设定天数且不再写入的轮转日志文件。保留当前日志。",
-  "80d58a3fd4e4212a": "项目",
   "de770505be25f1ff": "文件夹",
   "ada7b9a4d96959d2": "会话",
   "3c0300c97b7abfeb": [
@@ -19687,7 +19709,7 @@
   "2d5c2ae988aab0e2": "主题文件无效。",
   "e0dba26c06830eb7": "选择文件",
   "7a0519cb192a9918": "正在读取…",
-  "c5cc3ec35033c392": "Drop N3 Code or VS Code .json files",
+  "c5cc3ec35033c392": "拖入 N3 Code 或 VS Code .json 文件",
   "d9b33fc9ec6e71e5": "添加主题",
   "bd980445dcea2bc1": "或导入文件",
   "00980f2deaad3a4c": "主题 JSON",
@@ -19820,25 +19842,28 @@
   "4a1a459e284d0d3e": "标题保持简短，开头点明主题。",
   "66029954dc3532cb": "MCP 服务器",
   "c5f83d20a9dc96d6": "MCP 服务器适用于整个环境。选择“所有项目”即可更改。",
-  "f0636125267e255b": ["无法退出登录：", ["server"]],
-  "7f29049c25857579": ["已退出登录：", ["server"]],
+  "969c6dfdfacd5f51": "需要处理",
+  "7acaee18e3a7470e": ["需要在 ", ["provider"], " 中登录"],
+  "30a9a76e5bc07697": ["在 ", ["provider"], " 中启动失败"],
   "50c4ca8304c74866": ["无法移除 ", ["server"]],
   "e63d54d19bfab6c5": ["已移除 ", ["server"]],
+  "903283fb59559453": ["从 N3 Code 中移除 ", ["server"]],
+  "68175de4e6df4d1d": ["移除 ", ["server"], "？"],
+  "f0636125267e255b": ["无法退出登录：", ["server"]],
+  "7f29049c25857579": ["已退出登录：", ["server"]],
   "3945df5ce3096fc9": ["退出登录：", ["server"]],
   "ca1bdac0c5379462": ["重新检查 ", ["server"]],
-  "4f9386d0bebc066a": [["server"], " 的更多操作"],
-  "68175de4e6df4d1d": ["移除 ", ["server"], "？"],
-  "2354a8fa6832f30f": ["在 T3 Code 中为智能体重新启用 ", ["server"]],
+  "2872d9a8f29a598d": ["在 N3 Code 中为智能体重新启用 ", ["server"]],
   "ed16b7112186fcee": "在你的智能体中找到",
   "ac0e43322ffe0fa7": "显示来自以下来源的服务器",
-  "f310ffb23c352d78": "Already in N3 Code.",
-  "56729fea170f921e": "Uses SSE, which N3 Code doesn't support.",
+  "f310ffb23c352d78": "已在 N3 Code 中。",
+  "56729fea170f921e": "使用 SSE，N3 Code 暂不支持。",
   "62f675cebd956a18": "已关闭",
-  "502a14b8b0c669e6": "Turned off in settings. N3 Code still holds its sign-in.",
+  "502a14b8b0c669e6": "已在设置中关闭。N3 Code 仍保留其登录信息。",
   "0462bb0803bc46c8": "本地",
-  "1615f961ef3e28d9": "Runs on this machine. N3 Code still holds its sign-in.",
+  "1615f961ef3e28d9": "在本机运行。N3 Code 仍保留其登录信息。",
   "4fb23f60717d69d3": "明文 HTTP",
-  "ef507b3a7c6e09b0": "Plain HTTP to another machine; N3 Code won't send it a sign-in. N3 Code still holds its sign-in.",
+  "ef507b3a7c6e09b0": "通往其他机器的未加密 HTTP，N3 Code 不会向其发送登录信息。N3 Code 仍保留其登录信息。",
   "eb18941d08cbd941": "无法连接",
   "56f2dbd498ad43c7": "无法连接到它以检查是否需要登录。",
   "6e26e63dc5feafca": "使用标头",
@@ -19846,7 +19871,7 @@
   "599789f783e8fee1": "无需登录",
   "9eac33b5dfe37339": "无需登录。每个智能体都会获取它。",
   "df44fd2648fe2216": "在本机运行，由智能体自行启动。",
-  "c990f0cd1a511f47": "Plain HTTP to another machine; N3 Code won't send it a sign-in.",
+  "c990f0cd1a511f47": "通往其他机器的未加密 HTTP，N3 Code 不会向其发送登录信息。",
   "87f474254f5564fe": "已在设置中关闭。",
   "d7bf7c4fdd617190": "正在检查你的 MCP 服务器…",
   "0b5843cf39b250c2": "无法检查你的 MCP 服务器",
@@ -19862,11 +19887,12 @@
   "1513719fec2eab1c": "已登录",
   "09699211838572a5": "需要登录",
   "4cfc9c05b5b568d7": "其他服务器",
+  "e9166f1347950b07": "N3 Code 中的智能体将停止加载此服务器。原始配置会保留。你可以在“在你的智能体中找到”中重新启用它。",
+  "84fc07a620edca47": "如果没有其他配置使用此登录，N3 Code 将退出登录。",
+  "c68a32f191d2278e": "智能体不再从 N3 Code 获取它。",
   "ce3e67b64d87bb9c": "正在退出登录…",
-  "224596b5f7738aae": "Agents stop getting it from N3 Code, and N3 Code signs out of it.",
-  "c68a32f191d2278e": "Agents stop getting it from N3 Code.",
   "6e033e6754f40bdd": "启用",
-  "aef37baf4a22624f": "Servers from your agents' own configs. Adding one copies it to N3 Code without changing their files.",
+  "aef37baf4a22624f": "来自智能体自身配置的服务器。添加后会复制到 N3 Code，不会修改原文件。",
   "7d15dc75ec276b91": "正在读取智能体的配置…",
   "14f96c8b70800339": "无法读取智能体的配置",
   "afa0931235ed3081": "未找到 MCP 服务器",
@@ -19915,7 +19941,7 @@
   ],
   "203b0c7de6b8a59b": ["切换到 ", ["label"], "？"],
   "b12bea69716ccd10": "此应用已停用更新，请手动重新安装以切换通道。",
-  "0314eea0fc4d1bee": "If N3 Code does not reopen after it restarts, open it again.",
+  "0314eea0fc4d1bee": "如果 N3 Code 重启后没有重新打开，请再次打开。",
   "af1ffbe630449b72": ["切换到 ", ["label"]],
   "3f2a49a89d19f97d": [
     "切换到 ",
@@ -20114,12 +20140,11 @@
   "d0e96f3fe761fab8": "自定义 API 端点",
   "8666717172688da8": "正在检查提供方状态",
   "e855a298a345f695": "正在等待服务器返回安装和认证信息。",
-  "64d4062234157f19": "This provider is installed but disabled for new sessions in N3 Code.",
+  "64d4062234157f19": "此提供方已安装，但已停用，无法用于 N3 Code 的新会话。",
   "0e32cc7d63961210": "未找到",
   "f07b905ec4f8c3cb": "未在 PATH 中找到 CLI。",
   "08edaeb8f59af541": ["未认证 · ", ["method"]],
   "95ed222ecd6d69b3": "已安装 · 未检查登录状态",
-  "969c6dfdfacd5f51": "需要处理",
   "847d799e8022d258": "提供方已安装，但服务器无法完成验证。",
   "93195db6f63012c0": "不可用",
   "0beaafddbbdc15ea": "提供方未通过启动检查。",
@@ -20247,7 +20272,7 @@
   "31ca09a5a167e0ab": "排版 高级 提示词 代码 终端 字体 字号 单独",
   "a21b972592cbd8b3": "排版 文本 灰度 抗锯齿 macos 细",
   "11d55d2e33a6a8b3": "长行 代码块 差异 文件预览",
-  "c545435b9a68df44": "合并 相同 仓库 环境 侧边栏",
+  "c545435b9a68df44": "合并 相同 仓库 环境 侧边栏 项目分组",
   "39194bef4bf64ce3": "隐藏 显示 侧边栏 标签页 PR 拉取请求 问题 用量",
   "097214df6550b5b2": "排序 项目 侧边栏 手动 创建 最近",
   "f1057208d1899124": "稍后处理 预设 时间 稍后 今晚 明天 下周 提醒",
@@ -20255,7 +20280,7 @@
   "97159b8f9c3349a4": "用量 配额 速率限制 重置 恢复 继续",
   "cac7d70a0cd22347": "隐藏 折叠 收起 工作中 运行中 监控中 会话 收件箱 侧边栏 分组",
   "743dda5e37bdd614": "测试版 文件夹 项目 树 经典 侧边栏",
-  "cb6e8342b756a092": "测试版 分组 相关 会话 侧边栏 机器",
+  "5e44213d3518a6cd": "测试版 分组 相关 会话 侧边栏 机器 添加到分组 移至分组 整理 按主题 项目 分叉 子智能体",
   "43eeee8c6cc810b8": "测试版 简洁侧边栏 文件夹 行 多行 分支 PR 详情",
   "0419a86dcbff1088": "beta 弹出 独立 浮动 窗口 会话",
   "87826b0c9c56666e": "隐藏 工具调用 命令 编辑 搜索 工作日志 活动 安静 聊天 专注 仅最终回答",
@@ -20462,7 +20487,7 @@
   "5d79960ab601b701": "选择快捷键",
   "2fbd421139ce3c29": "后退",
   "c4828c33d09ed09c": "前进",
-  "e94be7d408abd780": "N3 Code home",
+  "e94be7d408abd780": "N3 Code 首页",
   "aba2fe3ecdb4e1ed": [
     [
       "count",
@@ -20479,11 +20504,10 @@
   "559c03ba240f117f": "尚未连接本机的服务器",
   "4f9941ad8ed5c541": "请在连接后重试。",
   "9a31dcf7a4717ebd": ["无法添加“", ["name"], "”"],
-  "0d16dd05f3d9e30e": "N3 Code could not read the folder's path.",
+  "0d16dd05f3d9e30e": "N3 Code 无法读取文件夹路径。",
   "975137f883225ea8": "只能将文件夹添加为项目",
   "b1334089f58d4000": "将文件拖入会话即可添加附件。",
   "ba96aa0a018ba351": "拖入文件夹以添加项目",
-  "48fd5559566d388a": "关闭通知",
   "8331636ba4228be0": [["agent"], "（共享）"],
   "c153f5c952ec25fd": [["count"], " 台机器需要处理"],
   "dbf65348c52b51c2": [["count"], " 台机器内存不足"],
@@ -20497,8 +20521,9 @@
   "cc68f10e6c5a1150": "系统释放内存时智能体会反复等待，因此可能停止响应。停止占用最多的智能体可以帮助其余智能体。",
   "86bfd4007360f1b2": "磁盘满后智能体会失败。请删除不再需要的工作树。",
   "8e72799d8813d30d": [
+    "N3 Code 存放数据和工作树的位置还剩 ",
     ["free"],
-    " left where N3 Code keeps its data and worktrees. Agents fail once it is full. Remove worktrees you no longer need."
+    "。空间用尽后智能体会失败。请删除不再需要的工作树。"
   ],
   "79c1175191d93fb9": "大部分时间工作都在等待空闲的 CPU，因此智能体和构建运行缓慢。",
   "a6932d527b6e3772": "大部分时间工作都在等待磁盘读写，因此智能体运行缓慢。",
@@ -20525,6 +20550,17 @@
     ]
   ],
   "0d3c18666db35887": ["分组「", ["name"], "」的操作"],
+  "9440a93941cd8f94": "正在设置",
+  "9d97a7f9e1151ede": "目标",
+  "a64bf8a49e0b84ca": "工作中",
+  "9842880493c5d4b3": "等待中",
+  "4e36ecfa529e06a6": "待批准",
+  "853f8ef3cf7eddc8": "待输入",
+  "6a2627f2d443b9d1": "待响应",
+  "4e2cda7e59c8b279": "受限",
+  "f2c2d92538d121a6": "失败",
+  "615d2fdc0a93bb24": "已唤醒",
+  "3289313a9cc92802": "完成",
   "fff4e0dabbb7668d": "在分组中新建会话",
   "e63f39d2dec63ede": "取消置顶分组",
   "9f574222c0dc9b59": "置顶分组",
@@ -20557,17 +20593,6 @@
   ],
   "5b43574dce682f85": "发生错误",
   "f923e3ed6cf7fd31": "稍后处理",
-  "9440a93941cd8f94": "正在设置",
-  "9d97a7f9e1151ede": "目标",
-  "a64bf8a49e0b84ca": "工作中",
-  "9842880493c5d4b3": "等待中",
-  "4e36ecfa529e06a6": "待批准",
-  "853f8ef3cf7eddc8": "待输入",
-  "6a2627f2d443b9d1": "待响应",
-  "4e2cda7e59c8b279": "受限",
-  "f2c2d92538d121a6": "失败",
-  "615d2fdc0a93bb24": "已唤醒",
-  "3289313a9cc92802": "完成",
   "915c92ecde05b381": "待同步",
   "5d951bbad16901a1": "已置顶",
   "c44f94c59e5d5430": [
@@ -20667,6 +20692,7 @@
   "f2b9f0ec0a0cdd88": "无法开始下载更新",
   "090e7070ddac5217": "正在检查更新…",
   "8c7ca771b5379228": "无法全部更新",
+  "f463760dbdf1e4fa": ["请在这台设备上手动将 T3 Code 更新到 ", ["version"], " 版本。"],
   "59872434619c8cae": [["tooltip"], "：", ["detail"]],
   "27800417c1db21cd": "更新说明",
   "9dd53d8800e2c835": "Apple Silicon 上的 Intel 版本",
@@ -20772,7 +20798,7 @@
   "3d9a2f6b9c114039": "智能体提供方",
   "f4baf8deafbb227d": "已跳过",
   "f938bb483eb3d189": "最后重启",
-  "2e36e343f2da96ee": "update N3 Code on that machine",
+  "2e36e343f2da96ee": "请在该机器上更新 N3 Code",
   "4a537961b4c9ed6d": "未连接",
   "b65827a0bb2842d9": "需要手动更新",
   "034c3b83bc55849a": ["使用 ", ["channel"], " 通道"],
@@ -21017,11 +21043,11 @@
   "a7be9c004ebea0fa": [["minutes"], " 分钟后仍未恢复"],
   "2d7f09fb99b5c4a9": "更新未生效",
   "d66908068df84c36": [
-    "N3 Code is still on ",
+    "N3 Code 仍为 ",
     ["current"],
-    ". Install ",
+    "。请通过更新按钮重新安装 ",
     ["version"],
-    " again from the update button."
+    "。"
   ],
   "9e415f0ae5ad30e1": "提供方更新已中断",
   "aed147971ae54e39": "复制失败",
@@ -21049,13 +21075,13 @@
   "e7bc1ae8c3cc7ad1": [["step"], "，第 ", ["number"], " 步，", ["summary"]],
   "714f828e9d55616b": [["step"], "，第 ", ["number"], " 步"],
   "8d802467f2a7f93b": "显示智能体用量吗？",
-  "a42890422f2a32fc": "N3 Code reads these from each agent, system-wide. Pick which agents to allow.",
+  "a42890422f2a32fc": "N3 Code 会在整个系统范围内读取每个智能体的这些内容。请选择允许哪些智能体。",
   "d0eb90f0a42166b7": "不允许",
   "c23c1f8ee3808edb": "允许",
   "bdce0ad68690fdc1": "读取其会话历史，以及其登录信息，用于将限额关联到你的账户并向 Anthropic 查询你的重置额度。",
   "693a46777fff9c2c": "读取其用量数据库，以及其 Go 密钥，用于向 OpenCode 查询你的 Go 限额。",
   "642b2fc0473884a4": "读取其对话历史，以及其登录信息，用于向 Google 查询你的限额。",
-  "d40c45a333231908": "Asks Grok Build for your account's usage, using the API key you gave N3 Code.",
+  "d40c45a333231908": "使用你提供给 N3 Code 的 API 密钥，向 Grok Build 查询你账户的用量。",
   "dd05e52097323d6a": "读取其会话历史。",
   "7c9ec5cf59c9dbda": "消耗偏快：用量消耗进度超过本周期的时间进度",
   "5c8b7faca2aff2b3": "与时间进度一致",
@@ -21099,8 +21125,6 @@
   "41f3328940bf1211": ["账户 ", ["initials"]],
   "21fbd82ecb2862c7": "套餐",
   "542b6cc324265cb6": "来源",
-  "1d28859f957f9a4b": "已用",
-  "b542cf2e60ab1a0a": "剩余",
   "d842db45f35ec58e": "重置时间",
   "e686e0ac1986b577": "匀速进度",
   "4817dcff4ca87b3a": ["此时应已用 ", ["elapsed"], "%"],
@@ -21135,7 +21159,7 @@
       "v": "v"
     }
   ],
-  "467c47e43b0a45fc": "N3 Code cannot show limits for ChatGPT connections. View your usage in ChatGPT, or use a Codex CLI subscription login to see limits here.",
+  "467c47e43b0a45fc": "N3 Code 无法显示 ChatGPT 连接的限制。请在 ChatGPT 中查看用量，或改用 Codex CLI 订阅登录以在这里查看限制。",
   "8bd6f07136317c8f": "选中的环境上没有提供方报告订阅限制。",
   "d57eef71f53204b9": "费用",
   "794c799ae95f95cd": "未定价",
@@ -21299,6 +21323,7 @@
   "28b61d66af6934a2": "缓存读取",
   "8a51da6d48b38844": "缓存写入",
   "0d0ebe731397aaf5": "输出",
+  "df402692553d8fd4": "其他输出",
   "d1d1a52cef61e4ec": "标准",
   "713e62905a105d79": "快速",
   "b451c62a2d45932a": "极速",

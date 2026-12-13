@@ -3,6 +3,7 @@
   "ee478f4526b4ca8f": "Wątek",
   "e059497cb4d3306a": ["Wątek na ", ["machine"]],
   "921d084f1108785b": "Komputer",
+  "d168aa43f84324d6": "Sprawdź projekt i gałąź bazową",
   "246f4ced8ab2303e": "Pobieranie gałęzi bazowej",
   "3086508951da85a5": "Checkout plików",
   "fcf990eb937638a9": "Inicjowanie submodułów",
@@ -16,10 +17,10 @@
   "ece7c59acc26a52f": "Rozwiązywanie delt",
   "72ff7998c0bc5796": "Checkout plików",
   "f999afca00c8768e": "Utknął",
-  "74a9afd7ec277fc8": [["organization"], " manages N3 Code updates."],
+  "74a9afd7ec277fc8": [["organization"], " zarządza aktualizacjami N3 Code."],
   "08e24a306bf53b7f": [
     ["organization"],
-    " manages N3 Code updates. Only stable releases can be installed."
+    " zarządza aktualizacjami N3 Code. Instalować można tylko wersje stabilne."
   ],
   "78f24f0bffc911e5": [["organization"], " ogranicza wątki do trybu Nadzorowany."],
   "3d01047596ba4f86": [
@@ -66,7 +67,7 @@
   "173fdc5b4643db9d": "Nie zainstalowano na tym komputerze.",
   "844111bf06abda7b": "Potrzebuje dostępu do Pęku kluczy, aby odczytać swoje pliki cookie.",
   "5200d1e06ba2b6af": "Brak klucza szyfrowania w Twoim Pęku kluczy. Zaloguj się raz w tej przeglądarce, a następnie spróbuj ponownie.",
-  "20ad31ab51aad4d6": "Give N3 Code Full Disk Access in System Settings → Privacy & Security, then retry.",
+  "20ad31ab51aad4d6": "Nadaj N3 Code pełny dostęp do dysku w Ustawienia systemowe → Prywatność i ochrona, a następnie spróbuj ponownie.",
   "0014fd338f658c7e": "Najpierw zamknij przeglądarkę, aby można było odczytać jej bazę plików cookie.",
   "a9c9b92f663fa340": "Import z tej przeglądarki nie jest możliwy na tej platformie.",
   "d8429a8868b599d8": "Nie udało się uzyskać dostępu do systemowego pęku kluczy. Upewnij się, że pęk kluczy pulpitu działa i jest odblokowany, a następnie spróbuj ponownie.",
@@ -497,6 +498,8 @@
     ["number"],
     " wymaga ścieżki w sekcji body, headers lub query oraz wartości."
   ],
+  "ae5217891f33d8de": "Dostęp agenta 24 h",
+  "e2e8254c030c566c": "Ukryte przed agentem",
   "56bee13ecd65205d": "Przechowywane bezpiecznie, nigdy niewidoczne dla agenta",
   "8e204ff0a93b163a": "Przechowywane poza czatem, w prywatnym pliku, który polecenia tego agenta mogą odczytać przez 24 godziny",
   "a378af4be3c2c500": "Przechowywane poza czatem, w prywatnych plikach, które polecenia tego agenta mogą odczytać przez 24 godziny",
@@ -3370,27 +3373,27 @@
     "."
   ],
   "68aee3020d8832bb": [
-    "This client requires a newer server. Update N3 Code on ",
+    "Ten klient wymaga nowszego serwera. Zaktualizuj N3 Code na ",
     ["host"],
-    " to connect."
+    ", aby się połączyć."
   ],
   "061db4286660c980": "To urządzenie jest offline",
   "7ada273df5553bca": "To urządzenie nadal ładuje logowanie T3 Connect",
   "bc1e9f13486ec3a5": [["host"], " czeka na zatwierdzenie tego urządzenia"],
-  "47b53af33b185029": [["host"], " runs an older N3 Code"],
+  "47b53af33b185029": [["host"], " ma starszą wersję N3 Code"],
   "1264a8595d7f54c0": "Zegar tego urządzenia jest źle ustawiony",
   "4b3c32488aeb6888": ["Sesja tego urządzenia na ", ["host"], " wygasła"],
   "4f999b756625e3c9": ["Dostęp tego urządzenia do ", ["host"], " został odwołany"],
-  "b122d743c4d35988": ["N3 Code on ", ["host"], " did not receive this device's sign-in"],
+  "b122d743c4d35988": ["N3 Code na ", ["host"], " nie otrzymał logowania tego urządzenia"],
   "96b19540d3b0d48b": "T3 Connect odrzuciło dowód logowania tego urządzenia",
-  "aa6a1fee8ddacfbb": ["N3 Code on ", ["host"], " rejected this device's sign-in proof"],
+  "aa6a1fee8ddacfbb": ["N3 Code na ", ["host"], " odrzucił dowód logowania tego urządzenia"],
   "7f1fbbeca06af652": [["host"], " nie jest powiązany z Twoim kontem T3 Connect"],
   "a74cb03733de05dd": "T3 Connect zwróciło błąd",
   "9cb566bb725d2984": ["Tunel hosta ", ["host"], " jest jeszcze konfigurowany"],
   "57dea97fc7fb406f": ["T3 Connect nie jest włączone na ", ["host"]],
   "ec84381209552a7a": ["Tunel hosta ", ["host"], " jest offline"],
-  "2410d153059591de": ["Tunnel works, but N3 Code on ", ["host"], " did not answer"],
-  "2c71f50941abce60": ["N3 Code on ", ["host"], " sent an unexpected answer"],
+  "2410d153059591de": ["Tunel działa, ale N3 Code na ", ["host"], " nie odpowiedział"],
+  "2c71f50941abce60": ["N3 Code na ", ["host"], " wysłał nieoczekiwaną odpowiedź"],
   "1eaee247ae41504e": ["Adres tunelu hosta ", ["host"], " nie mógł zostać rozpoznany"],
   "e10f24b8aaffb6cc": ["Bezpieczne połączenie z tunelem hosta ", ["host"], " nie powiodło się"],
   "89afd6fd3f7e1da0": ["Tunel hosta ", ["host"], " odmówił połączenia"],
@@ -3401,16 +3404,16 @@
   "8f820ec6dbabefd2": ["To urządzenie nie może połączyć się z tunelem hosta ", ["host"]],
   "5ec39810fe974f5c": ["T3 Connect nie mogło połączyć się z tunelem hosta ", ["host"]],
   "99764ff16fb386f2": ["To urządzenie nie ma uprawnień do dostępu do ", ["host"]],
-  "f23872f8fd5a68b7": ["N3 Code on ", ["host"], " did not accept this device"],
-  "02252a80aaf30227": ["N3 Code on ", ["host"], " did not answer"],
+  "f23872f8fd5a68b7": ["N3 Code na ", ["host"], " nie zaakceptował tego urządzenia"],
+  "02252a80aaf30227": ["N3 Code na ", ["host"], " nie odpowiedział"],
   "bb54c41bcdcd711b": [
     "Na ",
     ["host"],
     " sprawdź Ustawienia > Udostępnianie i dostęp albo uruchom `t3 connect status`."
   ],
-  "1658ad301e798125": "Connect this device to the internet. N3 Code reconnects on its own.",
-  "ba01c02ea1981f0d": "Wait a moment. N3 Code retries on its own.",
-  "23fbd7d565661dc7": "If it keeps waiting, reload or restart N3 Code on this device.",
+  "1658ad301e798125": "Połącz to urządzenie z internetem. N3 Code połączy się ponownie samodzielnie.",
+  "ba01c02ea1981f0d": "Odczekaj chwilę. N3 Code spróbuje ponownie samodzielnie.",
+  "23fbd7d565661dc7": "Jeśli nadal czeka, odśwież lub uruchom ponownie N3 Code na tym urządzeniu.",
   "d8acbd125d2486c5": [
     "Na urządzeniu już połączonym z ",
     ["host"],
@@ -3430,7 +3433,7 @@
     ["host"],
     "."
   ],
-  "68d1045e65fa4d91": ["Update N3 Code on ", ["host"], "."],
+  "68d1045e65fa4d91": ["Zaktualizuj N3 Code na ", ["host"], "."],
   "1bac9f2b328d0f1a": [
     "Włącz automatyczną datę i godzinę na tym urządzeniu oraz na ",
     ["host"],
@@ -3481,18 +3484,18 @@
     ["host"],
     " otwórz Ustawienia > Udostępnianie i dostęp i włącz T3 Connect."
   ],
-  "2254eedd2167b7cc": "Wait a minute. N3 Code retries on its own.",
-  "7ffa0560fa0360c3": "Wait a few minutes. N3 Code retries on its own.",
+  "2254eedd2167b7cc": "Odczekaj minutę. N3 Code spróbuje ponownie samodzielnie.",
+  "7ffa0560fa0360c3": "Odczekaj kilka minut. N3 Code spróbuje ponownie samodzielnie.",
   "e3f82d69d5f4af68": "Jeśli nadal się nie udaje, skopiuj diagnostykę i zgłoś to.",
-  "dbfb97923408cce1": ["Make sure ", ["host"], " is awake and N3 Code is running on it."],
+  "dbfb97923408cce1": ["Upewnij się, że ", ["host"], " nie śpi i że działa na nim N3 Code."],
   "39eb7a38b5f05efa": [
     "VPN lub węzeł wyjściowy Tailscale na ",
     ["host"],
     " może blokować tunel (port 7844). Wyłącz go lub zezwól na tunel."
   ],
-  "f6f1667a2759a018": ["Open or restart N3 Code on ", ["host"], "."],
+  "f6f1667a2759a018": ["Otwórz lub uruchom ponownie N3 Code na ", ["host"], "."],
   "9bf7e48e6694d2cf": ["Upewnij się, że ", ["host"], " nie śpi i jest online."],
-  "bbf926e55243884f": "Restart N3 Code on this device.",
+  "bbf926e55243884f": "Uruchom ponownie N3 Code na tym urządzeniu.",
   "a06bdd94d9a766d7": [
     "Jeśli nadal się nie udaje, usuń ",
     ["host"],
@@ -3516,9 +3519,9 @@
     ", który przyznaje potrzebne uprawnienia."
   ],
   "67c1d57996a6a371": [
-    "N3 Code on ",
+    "N3 Code na ",
     ["host"],
-    " did not accept this device's sign-in. Retry, or sign out of T3 Connect and sign in again."
+    " nie zaakceptował logowania tego urządzenia. Spróbuj ponownie albo wyloguj się z T3 Connect i zaloguj się ponownie."
   ],
   "a13e24621d73dee1": [
     "Logowanie tego urządzenia do ",
@@ -3527,11 +3530,11 @@
     ["host"],
     "."
   ],
-  "ffb91b3ce25fc321": ["Make sure N3 Code is running on ", ["host"], "."],
+  "ffb91b3ce25fc321": ["Upewnij się, że na ", ["host"], " działa N3 Code."],
   "908211dc25baaa25": "Spróbuj ponownie. Jeśli nadal się nie udaje, skopiuj diagnostykę.",
   "d794ec1b0592d85a": "To urządzenie",
   "febd60fc49e52e52": ["Tunel ", ["host"]],
-  "fa246f2ecca30a00": ["N3 Code on ", ["host"]],
+  "fa246f2ecca30a00": ["N3 Code na ", ["host"]],
   "19525502f7f9d83d": "Przyczyna",
   "142615b813f083e3": "Status HTTP",
   "5097e97ca9105f0b": "Próby",
@@ -3546,11 +3549,11 @@
   "f5ab5f07f6647836": ["Profil połączenia ", ["connectionId"], " jest niedostępny."],
   "1b71a62f4551088c": ["Poświadczenie połączenia ", ["connectionId"], " jest niedostępne."],
   "5c68dea9494d7912": [
-    "This address now runs a different N3 Code install (",
+    "Ten adres prowadzi teraz do innej instalacji N3 Code (",
     ["actual"],
-    ", not ",
+    ", nie ",
     ["expected"],
-    "). Remove this connection and add it again."
+    "). Usuń to połączenie i dodaj je ponownie."
   ],
   "57b997ea239b01eb": "Środowisko nie otrzymało poświadczeń dla tego żądania.",
   "4e35f20768655e8d": "Sesja środowiska wygasła.",
@@ -3578,7 +3581,7 @@
     ],
     ")."
   ],
-  "71996060e20f436f": ["N3 Code on ", ["host"], " was too busy to answer."],
+  "71996060e20f436f": ["N3 Code na ", ["host"], " był zbyt zajęty, by odpowiedzieć."],
   "8abbb805af80b2a5": "Dane parowania są nieprawidłowe.",
   "f0d1a3ad1f6a872f": [
     "Ten adres prowadzi do ",
@@ -3588,7 +3591,7 @@
   "a00650204a67f954": "Bezpośrednio można sparować tylko adres znaleziony przez T3 Connect.",
   "3706b4712aa54731": "Połącz się z tym środowiskiem przed bezpośrednim parowaniem.",
   "4d46008614db6682": "Połącz się z tym środowiskiem przez T3 Connect przed bezpośrednim parowaniem.",
-  "dc1e7c1139009a7a": "Update N3 Code on this environment to pair directly.",
+  "dc1e7c1139009a7a": "Zaktualizuj N3 Code w tym środowisku, aby sparować bezpośrednio.",
   "2f27f3ecb9bf8c15": ["Środowisko nie mogło wydać kodu parowania: ", ["cause"]],
   "fdf05ae83a79abfe": "To środowisko nie jest już zapisane.",
   "515cd49a93147b17": "To urządzenie nie mogło podpisać żądania parowania.",
@@ -3596,8 +3599,12 @@
   "9e0bfb0117e752dd": "Adres URL środowiska jest nieprawidłowy.",
   "78b74c9039fcde9a": "Edytować można tylko środowiska z zapisanym tokenem bearer.",
   "3aebd53b885b54da": "Zapisane poświadczenie bearer jest niedostępne.",
-  "622a02be82702562": ["Update N3 Code on ", ["host"], " manually; it cannot update itself."],
-  "d0963fbf3e1c8a3f": [["host"], " did not come back on a compatible N3 Code version."],
+  "622a02be82702562": [
+    "Zaktualizuj N3 Code na ",
+    ["host"],
+    " ręcznie; nie może zaktualizować się samodzielnie."
+  ],
+  "d0963fbf3e1c8a3f": [["host"], " nie wrócił na zgodną wersję N3 Code."],
   "967e098b5f1cd486": "Dostępne",
   "7ca97056e5a14fad": "Offline",
   "e5178e2feb17b236": "Łączenie...",
@@ -3746,7 +3753,7 @@
   "95690dfe04bff138": ["Relay napotkało błąd wewnętrzny (", ["reason"], ")."],
   "451052f59781a678": "Relay przekroczyło limit czasu, zanim zakończyło żądanie (HTTP 504). Spróbuj ponownie za kilka minut. Jeśli nadal się nie udaje, skopiuj Trace ID podczas zgłaszania.",
   "cd1b7f7fe4209f60": ["Relay zwróciło nieoczekiwany HTTP ", ["status"], "."],
-  "f6cf662419a4940d": "Offline for a while, so its T3 Connect tunnel was removed. Start N3 Code on that computer and update it to the latest version to reconnect.",
+  "f6cf662419a4940d": "Było offline przez dłuższy czas, więc jego tunel T3 Connect został usunięty. Uruchom N3 Code na tym komputerze i zaktualizuj go do najnowszej wersji, aby połączyć się ponownie.",
   "2047a3b7ca77f365": "Nie udało się załadować klucza dowodu DPoP relay.",
   "9516251633488486": "Wymiana tokena dostępu DPoP relay przekroczyła limit czasu.",
   "1860144bdea16f13": "Wyświetlanie listy środowisk relay przekroczyło limit czasu.",
@@ -4159,14 +4166,14 @@
   "94e485621988ab44": ["Ścieżka: ", ["path"]],
   "ff56417bdb195448": ["Środowisko: ", ["environment"]],
   "d4c2ae84e841347e": ["To usuwa ", ["count"], " zgrupowanych wpisów projektów."],
-  "5fa5f6b09b908f57": "Those threads and any archived threads are deleted from N3 Code. Provider sessions are kept.",
-  "aa147c287872944d": "Any archived threads are deleted from N3 Code. Provider sessions are kept.",
+  "5fa5f6b09b908f57": "Te wątki i wszystkie zarchiwizowane wątki zostaną usunięte z N3 Code. Sesje dostawców są zachowywane.",
+  "aa147c287872944d": "Wszystkie zarchiwizowane wątki zostaną usunięte z N3 Code. Sesje dostawców są zachowywane.",
   "bebcd316dae945d9": "To usuwa tylko wpisy projektów, nie pliki na dysku.",
   "35dbd4fa0d95b57e": "Inne wpisy w tym zgrupowanym projekcie pozostają nietknięte.",
   "0e54bead1984a4c7": "Tego działania nie można cofnąć.",
   "dfed99393c514126": "Ta sesja środowiska wygasła. Odśwież stronę lub sparuj to urządzenie ponownie.",
   "e86e515f1ecc08b7": "Ta sesja środowiska została odwołana. Sparuj to urządzenie ponownie, aby przywrócić dostęp.",
-  "0bad0cd11f32f5db": "This environment session is no longer valid (invalid_credential). Refresh the page or quit and reopen N3 Code.",
+  "0bad0cd11f32f5db": "Ta sesja środowiska nie jest już ważna (invalid_credential). Odśwież stronę lub zamknij i otwórz ponownie N3 Code.",
   "f35ed412353e4761": "Środowisko nie odpowiedziało na żądanie PR.",
   "fbd8f6c6e68baa18": "Środowisko zostało usunięte.",
   "d08ccb18ce9f350f": "Połączenie HTTP ze środowiskiem nie jest gotowe.",
@@ -4441,7 +4448,7 @@
   "86fd5e56fce46f08": "Skonfigurowany hook",
   "983f531acc51c3c2": "Dlaczego dostaję to pytanie?",
   "2f74dfe54d8347e3": "Pełny dostęp pomija zatwierdzenia, ale reguła pytania we własnych ustawieniach agenta pasuje do tej akcji, więc nadal pyta. Usuń lub zawęź tę regułę, aby te monity zniknęły.",
-  "6be8e3c00813f54e": "Full access skips approvals, but the agent still stops for a few safety checks of its own that no setting can skip, such as a delete whose path it can't verify. N3 Code can't turn these off, so check the request and approve it if it's what you expect.",
+  "6be8e3c00813f54e": "Pełny dostęp pomija zatwierdzenia, ale agent nadal zatrzymuje się na kilka własnych sprawdzeń bezpieczeństwa, których żadne ustawienie nie może pominąć, na przykład usunięcie, którego ścieżki nie może zweryfikować. N3 Code nie może ich wyłączyć, więc sprawdź żądanie i zatwierdź je, jeśli jest takie, jakiego się spodziewasz.",
   "1c7d050a23500052": [
     [
       "count",
@@ -6459,6 +6466,7 @@
   "dcfb78b72269e855": ["Kontynuował przez ", ["duration"]],
   "01d648b9b0fedad7": "Kontynuował",
   "5ede12d8455e7071": "Wcześniejsza praca",
+  "ee4d104c54e60bd3": "Agenci",
   "01a5a4203bb508e0": ["Uruchamianie ", ["program"]],
   "d0afd5296ea5b685": ["Niepowodzenie ", ["program"]],
   "fa8fc2599c4baea4": ["Odrzucono ", ["program"]],
@@ -6537,14 +6545,14 @@
   "28876a1af0f91aaf": [["name"], " (konfiguracja)"],
   "88cabe9d3d76aa3c": [["name"], " (po zakończeniu)"],
   "c4fd3c424378d92f": [
-    "This prompt is longer than ",
+    "Ten prompt jest dłuższy niż ",
     ["maxLength"],
-    " characters, so N3 Code did not open it."
+    " znaków, więc N3 Code go nie otworzył."
   ],
-  "3fc787ca527c458c": "This prompt had only hidden characters, so it may be malicious. N3 Code did not open it.",
-  "f6c1f39158ea1c44": "This link names a pull request N3 Code cannot read.",
+  "3fc787ca527c458c": "Ten prompt zawierał tylko ukryte znaki, więc może być złośliwy. N3 Code go nie otworzył.",
+  "f6c1f39158ea1c44": "Ten link wskazuje pull request, którego N3 Code nie może odczytać.",
   "7e2a2a42f64ae9aa": "Ten link nie ma promptu.",
-  "87ad437912a7ad34": "This link names a repository N3 Code cannot read.",
+  "87ad437912a7ad34": "Ten link wskazuje repozytorium, którego N3 Code nie może odczytać.",
   "f6dd82054d2c8b75": [
     "Po zatrzymaniu ",
     ["environment"],
@@ -7035,7 +7043,7 @@
   "6d29eb163aa86dc7": ["Wygasa za ", ["duration"]],
   "33097b99f6ffff3b": "Plik jest niedostępny na tym komputerze.",
   "5e082ee6394012c0": "Nie można przeciągnąć pliku",
-  "8ab762f03c26fa28": "Version mismatch. Try syncing the client and server to the same N3 Code version.",
+  "8ab762f03c26fa28": "Niezgodność wersji. Zsynchronizuj klienta i serwer do tej samej wersji N3 Code.",
   "5a9071da109c45cb": "Ten plik motywu nie jest prawidłowym formatem JSON.",
   "891e0ec4c7b45484": "Motyw VS Code",
   "a7bcc4ed3e4e3383": "Ten motyw VS Code nie ma koloru \"editor.background\", więc nie ma z czego zbudować palety.",
@@ -7113,7 +7121,7 @@
   "3f9563182b529c14": "Nie udało się podpisać dowodu DPoP.",
   "ff1dd4ea3170126c": "Nie udało się sprawdzić dostępności klienta relay.",
   "eef90f2e9fbb9b31": [
-    "N3 Code cannot install the relay client automatically on ",
+    "N3 Code nie może automatycznie zainstalować klienta relay na ",
     ["platform"],
     "-",
     ["arch"],
@@ -7270,9 +7278,9 @@
   "f438670e424867a6": "Nie udało się skopiować ścieżki",
   "715bb3406a22f84d": "Każde repozytorium zaczyna od własnej domyślnej gałęzi",
   "5b971ee9c0fee782": ["Repozytoria zaczynają od ", ["branch"], ", gdzie ją mają"],
-  "094778b30d68d027": "Każdy model uruchamia się we własnym worktree.",
   "a1ebe663f55465b5": "Uruchom na",
   "3ee53199085cd423": ["Kontekst uruchomienia: ", ["context"]],
+  "094778b30d68d027": "Każdy model uruchamia się we własnym worktree.",
   "e7fa4b36cd271dda": "Automatyczne balansowanie",
   "0835c108d19201de": "Uruchom na",
   "b969a1b480d68ad4": "Workspace",
@@ -7435,7 +7443,7 @@
   "a3bf0c85c10be78d": "Czaty boczne nie mogą uruchamiać czatów bocznych.",
   "809d0e3585ae77f9": "Wątki subagentów nie mogą uruchamiać czatów bocznych.",
   "2bf8fbd744403f7e": "Czaty boczne nie są jeszcze gotowe. Spróbuj ponownie za chwilę.",
-  "795fd69587ba3546": "Update this environment's N3 Code server to use side chats.",
+  "795fd69587ba3546": "Zaktualizuj serwer N3 Code tego środowiska, aby korzystać z czatów bocznych.",
   "7ce4baaec52762dd": "Wróć do głównego okna, aby uruchomić czat boczny.",
   "04c97ae61f290b83": "Czaty boczne uruchamiają się po pierwszej wiadomości.",
   "48b6684ebd5e0190": "Dostępne po skonfigurowaniu worktree wątku.",
@@ -7504,7 +7512,7 @@
   "7ad1ff3a368cfe88": "Nowy wątek w...",
   "571ffaa4bc0b1432": "Nowy wątek bez projektu",
   "9a9813c9ac981d18": "Klasyfikuj zgłoszenie",
-  "e33fef6cd1c83365": "An agent investigates a N3 Code problem and helps file an issue",
+  "e33fef6cd1c83365": "Agent bada problem z N3 Code i pomaga utworzyć zgłoszenie",
   "cfbdf75fdb0c8102": "Własny frontend",
   "3fe91fa543770231": "Konfiguruj…",
   "a348c948219c6dbf": "Przywróć wbudowany frontend",
@@ -7524,7 +7532,7 @@
   "5e80a98bcdfca4b7": "Otwórz folder WSL",
   "62b66356b58cb841": "Otwórz pull requesty",
   "6e63446be265174c": "Otwórz zgłoszenia",
-  "9dedfcec86b4010b": "Use N3 Code in another app (MCP)",
+  "9dedfcec86b4010b": "Użyj N3 Code w innej aplikacji (MCP)",
   "c4a57796810f295b": "Otwórz przepływy pracy",
   "cb786d50180baabf": "Otwórz użycie",
   "43bf8f748f083289": "Przejdź do następnego obszaru workspace",
@@ -7534,6 +7542,7 @@
   "518bcedca1107e81": "Przypnij projekt",
   "48ac658eee08010e": "Ustawienia projektu",
   "7bb1f03cc97c271a": "Nie udało się dodać projektu",
+  "49bebc42afdc9546": "Nazwa tego folderu kończy się białym znakiem, którego nie można zachować w ścieżce projektu. Zmień nazwę folderu i wybierz go ponownie.",
   "26e917e1e9996511": "Ścieżki w stylu Windows są obsługiwane tylko w Windows.",
   "2f2d2f8df1924538": "Ścieżki względne wymagają aktywnego projektu.",
   "d147f1131d17866e": "Nie udało się przywrócić projektu z archiwum",
@@ -7851,7 +7860,7 @@
   "2c7dd1701c1e4878": "Dostawca nagrał zawartość pliku bez diff.",
   "7af7238975f15a8f": "Wczytywanie kodu...",
   "0b9f7b7a24d4faf3": ["Komputer, ", ["label"]],
-  "4534a3778c71c17f": "N3 Code environment",
+  "4534a3778c71c17f": "Środowisko N3 Code",
   "6f06b922ea9c03e7": "Komputer nie jest w tej aplikacji",
   "ad68fc61081a248e": "VM w chmurze",
   "4d1054ac404cc03d": "Linux/WSL",
@@ -8190,9 +8199,9 @@
   "809d74fd98dd8b0f": "Checkoutnij gałąź funkcjonalności i kontynuuj",
   "cfb1a85746fe42a4": "Dodawanie gwiazdki…",
   "567b7f461cf778d0": "Dzięki za gwiazdkę!",
-  "c19f6cbaf58251cf": "It really helps N3 Code grow.",
+  "c19f6cbaf58251cf": "To naprawdę pomaga N3 Code rosnąć.",
   "3c5be802ccc64b05": "Otwórz GitHuba",
-  "b9ced8eca51ed670": "Enjoying N3 Code?",
+  "b9ced8eca51ed670": "Podoba Ci się N3 Code?",
   "99020a2649fd8ba8": "Daj nam gwiazdkę na GitHubie, żebyśmy wiedzieli!",
   "0bd1b8f50cb4b363": "Daj gwiazdkę na GitHubie",
   "a9c009ddc444e832": "Zamknij",
@@ -8200,7 +8209,7 @@
   "ae659281075cedc6": "Brak podłączonego komputera",
   "3ad17519c118edf8": "Włącz go ponownie lub podłącz inny komputer.",
   "1fa714c0c7855545": "Twoi agenci działają na Twoim komputerze.",
-  "6c2067aed976bde7": "Your agents run on your computer. Start N3 Code there first.",
+  "6c2067aed976bde7": "Twoi agenci działają na Twoim komputerze. Najpierw uruchom N3 Code tam.",
   "0e2f68b7c6915c72": "Otwórz Środowiska",
   "6b4bbecf3df324fa": "Ponów logowanie",
   "83be7aade7ff6360": "Zalogowano",
@@ -8567,7 +8576,7 @@
   "d71dae2d1974f886": ["Naciśnij ", ["shortcut"], " ponownie, aby wyjść"],
   "95edd468c7119d8f": "Nie udało się ponownie otworzyć widoku",
   "158a785cabe10dda": "Panel obszaru roboczego",
-  "b261c3cc163d1f72": "Browser previews are only available in the N3 Code desktop app.",
+  "b261c3cc163d1f72": "Przeglądarka podglądu jest dostępna tylko w aplikacji desktopowej N3 Code.",
   "0391227db64b87f9": "Terminale są dostępne tylko z wątku projektu.",
   "102c7f0fb471514a": "Pliki są dostępne tylko wtedy, gdy projekt jest otwarty.",
   "f50dec606ae09c8d": "Diff jest dostępny tylko dla wątków serwera w repozytoriach Git.",
@@ -8689,9 +8698,9 @@
   "d301890d58e8e79d": "Clipboard API jest niedostępne podczas kopiowania polecenia ponownego uruchomienia.",
   "2bf4d5fc40e2f0fa": "Nie udało się skopiować polecenia ponownego uruchomienia do schowka.",
   "c2ccf5154b3befe3": [
-    "Update the N3 Code desktop apps on ",
+    "Zaktualizować aplikacje desktopowe N3 Code na ",
     ["servers"],
-    "? They will close and relaunch on those machines."
+    "? Zostaną zamknięte i ponownie uruchomione na tych komputerach."
   ],
   "4b615738deb70c94": "Zaktualizuj wszystkie",
   "fcd997c4fbc229c5": "Polecenie aktualizacji skopiowane",
@@ -8712,9 +8721,9 @@
   ],
   "bb3c0629dd10fa7b": "Nie udało się skopiować polecenia aktualizacji",
   "cac0286c65bd4416": [
-    "Update the N3 Code desktop app that runs the ",
+    "Zaktualizować aplikację desktopową N3 Code, która uruchamia ",
     ["serverLabel"],
-    "? It will close and relaunch on that machine."
+    "? Zostanie zamknięta i ponownie uruchomiona na tym komputerze."
   ],
   "791034d8f578b489": "Skopiuj polecenie aktualizacji",
   "e57d9acafee56822": "Skopiuj polecenie ponownego uruchomienia",
@@ -8821,28 +8830,6 @@
   "6392f9e0f61ae70c": "Nie ma jeszcze projektów",
   "19df05d390e2c3ae": "Pokaż wszystkie projekty",
   "84fa7d3765db7e84": "Nie ma jeszcze wątków",
-  "57f6a7a84e965183": [
-    [
-      "count",
-      "plural",
-      {
-        "few": [["count"], " żądania czekają dłużej niż ", ["thresholdSeconds"], " s."],
-        "many": [["count"], " żądań czeka dłużej niż ", ["thresholdSeconds"], " s."],
-        "one": [["count"], " żądanie czeka dłużej niż ", ["thresholdSeconds"], " s."],
-        "other": [["count"], " żądań czeka dłużej niż ", ["thresholdSeconds"], " s."]
-      }
-    ]
-  ],
-  "f9bc0acb1ca61d7a": "Ukryj żądania",
-  "6e31427d97fded16": "Pokaż żądania",
-  "c53fad41bd81565b": "Niektóre żądania są wolne",
-  "66a2c5194e53910c": [
-    "Rozpoczęto ",
-    {
-      "i": 1,
-      "v": "v"
-    }
-  ],
   "5a1318ba39deca58": [
     {
       "i": 1,
@@ -9363,6 +9350,66 @@
       }
     ]
   ],
+  "0c48e9d021669ff5": [
+    [
+      "count",
+      "plural",
+      {
+        "few": [
+          ["count"],
+          " ",
+          [
+            "term",
+            "select",
+            {
+              "cr": "change requesty",
+              "mr": "merge requesty",
+              "other": "pull requesty"
+            }
+          ]
+        ],
+        "many": [
+          ["count"],
+          " ",
+          [
+            "term",
+            "select",
+            {
+              "cr": "change requestów",
+              "mr": "merge requestów",
+              "other": "pull requestów"
+            }
+          ]
+        ],
+        "one": [
+          ["count"],
+          " ",
+          [
+            "term",
+            "select",
+            {
+              "cr": "change request",
+              "mr": "merge request",
+              "other": "pull request"
+            }
+          ]
+        ],
+        "other": [
+          ["count"],
+          " ",
+          [
+            "term",
+            "select",
+            {
+              "cr": "change requesta",
+              "mr": "merge requesta",
+              "other": "pull requesta"
+            }
+          ]
+        ]
+      }
+    ]
+  ],
   "156e2b42b0b5133e": [
     [
       "count",
@@ -9393,8 +9440,7 @@
     },
     " więcej w Powiązanych elementach"
   ],
-  "56f37ff8ca568059": "stos",
-  "6831e9a46cbd8939": "łańcuch",
+  "4d6f7abb7c73b034": "Stos",
   "3326a14ee3ac5341": "Dodaj do czatu",
   "54346cbaeca965aa": "Kopiuj",
   "e210444d674a40d1": "Wklej",
@@ -9534,9 +9580,10 @@
   "d8b012879dd4aea8": ["Załącznik obrazu, ", ["name"], ", ", ["size"]],
   "c8cd74c7315ff2e9": ["Niedostępny kontekst, ", ["label"]],
   "37f1cbba3275d771": "Ta instalacja używa poprawnej architektury.",
-  "4a49bb22fa897ef7": "This Mac has Apple Silicon, but N3 Code is still running the Intel build under Rosetta. Download the available update to switch to the native Apple Silicon build.",
-  "6a7ab14e515a5a6f": "This Mac has Apple Silicon, but N3 Code is still running the Intel build under Rosetta. Restart to install the downloaded Apple Silicon build.",
-  "3a63148ee171798c": "This Mac has Apple Silicon, but N3 Code is still running the Intel build under Rosetta. The next app update will replace it with the native Apple Silicon build.",
+  "4a49bb22fa897ef7": "Ten Mac ma Apple Silicon, ale N3 Code nadal uruchamia wersję Intel pod Rosettą. Pobierz dostępną aktualizację, aby przełączyć się na natywną wersję Apple Silicon.",
+  "6a7ab14e515a5a6f": "Ten Mac ma Apple Silicon, ale N3 Code nadal uruchamia wersję Intel pod Rosettą. Uruchom ponownie, aby zainstalować pobraną wersję Apple Silicon.",
+  "3a63148ee171798c": "Ten Mac ma Apple Silicon, ale N3 Code nadal uruchamia wersję Intel pod Rosettą. Następna aktualizacja aplikacji zastąpi ją natywną wersją Apple Silicon.",
+  "50423d47fe8e463f": "Ta kopia nie może instalować aktualizacji. Uruchom plik AppImage bezpośrednio lub zainstaluj pakiet .deb w Ubuntu lub Debianie.",
   "58403ab5a809153d": [
     "Aktualizacja ",
     ["version"],
@@ -9555,6 +9602,7 @@
     " pobrana. Kliknij, aby ponownie uruchomić i zainstalować."
   ],
   "048f1619c9b7a71d": "Aktualizacja nie powiodła się",
+  "c38ec1ad5100c82e": "Wymagana ręczna aktualizacja",
   "b80079f025b79057": [
     "Ta wersja ",
     ["build"],
@@ -9566,11 +9614,11 @@
   "1d45e88138b4a837": "Aktualizacja gotowa do pobrania",
   "f44a122983fb1952": "Aktualizacja gotowa do instalacji",
   "8151946a0ed00dac": [
-    "Install update ",
+    "Zainstalować aktualizację ",
     ["version"],
-    " and restart N3 Code?\n\nAny running tasks will be interrupted. Make sure you're ready before continuing."
+    " i ponownie uruchomić N3 Code?\n\nWszelkie uruchomione zadania zostaną przerwane. Upewnij się, że jesteś gotowy, zanim kontynuujesz."
   ],
-  "d61877b8b2a73528": "Install update and restart N3 Code?\n\nAny running tasks will be interrupted. Make sure you're ready before continuing.",
+  "d61877b8b2a73528": "Zainstalować aktualizację i ponownie uruchomić N3 Code?\n\nWszelkie uruchomione zadania zostaną przerwane. Upewnij się, że jesteś gotowy, zanim kontynuujesz.",
   "592fa6b64e637926": "Automatyczne aktualizacje nie są dostępne w tej wersji.",
   "21f3082feec7a4a3": "Aktualizacje niedostępne",
   "785d723afe13e35d": "Sprawdź aktualizacje",
@@ -9646,7 +9694,6 @@
   "f5abe37d221769d7": "Nowa grupa…",
   "78b96e6088c4cb45": "Usuń z grupy",
   "53f81ff92ff07943": "Identyfikator wątku",
-  "5d17cc8341b19ee1": "Link do wątku",
   "f9849d33b5718e2e": "Odepnij",
   "1d0c0c1419decff5": "Przypnij",
   "7e902de2e09b5afc": "Wybudź",
@@ -9665,6 +9712,8 @@
   "4e4aef4304d3d46b": "Wróć do głównego okna",
   "fdce7a834dd0dc4e": "Otwórz w osobnym oknie",
   "4412f47232ce48f8": "Przekaż",
+  "3e8600bbd366d3b6": "Kopiuj link",
+  "dbffeb94bb6f66bb": "Kopiuj inne",
   "232e5d23fb153493": "Archiwizuj",
   "3929694003d683ca": "Usuń…",
   "22cdd22bba830acc": "Usuń",
@@ -9728,15 +9777,15 @@
   ],
   "36d32aa585e17cec": [
     ["label"],
-    " runs N3 Code ",
+    " uruchamia N3 Code ",
     ["serverVersion"],
-    ", but this desktop is ",
+    ", ale ten desktop to ",
     ["appVersion"],
-    ", and that server could not accept its pairing. Restart the T3 server on ",
+    " i tamten serwer nie mógł przyjąć parowania. Uruchom ponownie serwer T3 na ",
     ["label"],
-    " so it runs ",
+    ", aby działał w wersji ",
     ["appVersion"],
-    ", then retry."
+    ", a następnie ponów."
   ],
   "c491de1edb2de01a": "Zaloguj się do T3 Connect, aby połączyć to środowisko.",
   "1ffd2114f5398807": "Sesja T3 Connect jest niedostępna.",
@@ -9937,7 +9986,7 @@
     ["error"],
     " Pojawi się na pasku bocznym, gdy ten klient nadrobi opóźnienie."
   ],
-  "77dd87926435dfb8": "N3 Code could not add the project.",
+  "77dd87926435dfb8": "N3 Code nie mógł dodać projektu.",
   "fb68ae7ea4686b5e": "Połącz wybrane środowisko i spróbuj ponownie.",
   "12c17fc60b42a941": ["Połącz ", ["environment"], " i spróbuj ponownie."],
   "03a98c96b3759e56": [["title"], " na bieżącym środowisku"],
@@ -9976,7 +10025,7 @@
     ["command"],
     " w terminalu na tym komputerze."
   ],
-  "6e3200a9fd6b3406": "N3 Code could not open a new thread.",
+  "6e3200a9fd6b3406": "N3 Code nie mógł otworzyć nowego wątku.",
   "6e01e12de3f3f856": "Ten komputer nie może rozpoczynać wątków bez projektu.",
   "2154e532c4f5d9e7": "Rozpoczynanie triażu…",
   "d8110806b37e275e": "Nie udało się utworzyć wątku",
@@ -10303,7 +10352,7 @@
     " aby zmienić jego ustawienia."
   ],
   "886648d451e3a22e": "Podgląd tylko na desktopie",
-  "abd745057d81a919": "Open N3 Code in the desktop app to use the in-app preview.",
+  "abd745057d81a919": "Otwórz N3 Code w aplikacji desktopowej, aby korzystać z podglądu w aplikacji.",
   "ea57f4b5a0a6b25f": [
     [
       "mode",
@@ -10481,14 +10530,14 @@
   "c54cc9c75db9dc58": "Zatwierdzaj tylko logowanie, które właśnie rozpocząłeś.",
   "e9f4b93c4ec30453": "Kod logowania",
   "86850677ac3895d7": [
-    "Get one from Use N3 Code in another app (MCP), Settings → Sharing & access, or",
+    "Uzyskaj go w opcji Użyj N3 Code w innej aplikacji (MCP), w Ustawienia → Udostępnianie i dostęp albo po wykonaniu",
     " ",
     {
       "t": "code",
       "i": 1,
       "c": "t3 auth pairing create"
     },
-    " on this machine."
+    " na tym komputerze."
   ],
   "49e3cf16b3ac3e5f": "Dostęp",
   "9699d255b374e215": "Co może robić",
@@ -10835,6 +10884,9 @@
   "a8175464e9a87042": "Więcej opcji zatwierdzenia",
   "6c11f1262e9345cf": "Pokaż pytanie i jego opcje",
   "8d81f55316b149aa": "Ukryj pytanie i jego opcje",
+  "4664bc74668eba7f": "Pytanie",
+  "495fcf43280549d1": [["provider"], " potrzebuje odpowiedzi"],
+  "f2491d1cd8ba6272": "Agent potrzebuje odpowiedzi",
   "2b5e43938bc6c7cf": "Zamknij pytanie bez udzielania odpowiedzi",
   "22fd06b218d9da8a": "Przesyłanie...",
   "90fb00d7799dd2a1": "Prześlij",
@@ -11016,12 +11068,12 @@
   "51e0f242bd644054": "Rozwinięty podgląd wideo",
   "3ec8b826fe5d5456": "Rozwinięty podgląd obrazu",
   "d9a3a57899d29e65": "Anuluj rysowanie",
+  "5e042a9c692125e7": "Poprzednie multimedia",
+  "99a118d99dd0626c": "Rysuj na obrazie",
   "10f12314e3757c24": "Zamknij podgląd wideo",
   "1b151e9e571d226f": "Zamknij podgląd obrazu",
-  "5e042a9c692125e7": "Poprzednie multimedia",
   "ee904ce2d9eb12e8": "Nie udało się wczytać tego obrazu.",
   "66641d0669ac2b37": "Obraz niedostępny. Plik mógł zostać przeniesiony lub usunięty.",
-  "99a118d99dd0626c": "Rysuj na obrazie",
   "2b36dc7c5be8ad4e": "Następne multimedia",
   "49e543f73bb88d18": "Połącz ponownie z tym środowiskiem i otwórz multimedia ponownie.",
   "d6b607cda6d4b09c": "Środowisko zwróciło nieprawidłowy adres URL multimediów.",
@@ -11029,8 +11081,8 @@
   "87d0ae0723ba75d1": "To wszystko, co opuszcza Twój komputer. Nic nie zostanie wysłane, dopóki nie naciśniesz Wyślij.",
   "bf19826f81484328": "Dołącz rozmowę",
   "ddb7e6f8ce99e657": "Tylko ktoś, kto może uruchamiać agentów na tym komputerze, może go wysłać lub odrzucić.",
-  "03c1eb603c112f47": "Nie wysyłaj",
   "653405e4ed498d9f": "Wyślij",
+  "03c1eb603c112f47": "Nie wysyłaj",
   "f983c86e40757526": ["Wiersz ", ["lineStart"]],
   "a2d36524ccd2b5fb": ["Wiersze ", ["lineStart"], "–", ["lineEnd"]],
   "f63fb71a692af97e": "Zawartość pliku",
@@ -11092,9 +11144,9 @@
   "f857fb59247dda45": "Przenieść ten wątek na inny komputer?",
   "1ad453f8658db1fe": "Przenosi się z rozmową i kodem, łącznie z niezatwierdzonymi zmianami. Ta kopia staje się tylko do odczytu.",
   "6b2743e5e1d65c18": "Tylko osoba, która może uruchamiać agentów na tym komputerze, może go przenieść lub odmówić.",
-  "21d0ab2cb7685f9c": "Nie teraz",
   "599ad83173ef7607": "Przenieś",
   "8d565e4ae2a09706": "Powiąż i przenieś",
+  "21d0ab2cb7685f9c": "Nie teraz",
   "7a8be2a02eeeb420": ["Rozwinięty podgląd: ", ["title"]],
   "d14a69aabac45068": "Pomniejsz",
   "f4dee37d2c7da429": "Resetuj powiększenie",
@@ -11282,14 +11334,14 @@
     },
     " "
   ],
-  "247271111f0b1553": ["Zaloguj się do ", ["server"]],
   "6a8ce5846e51d3bd": ["Wyłącz ", ["server"], " dla agentów w T3 Code"],
   "44217ed844aab32e": ["Nie pytaj ponownie o logowanie do ", ["server"]],
+  "247271111f0b1553": ["Zaloguj się do ", ["server"]],
   "f43fa890850a3e27": "Wyłączony",
   "34866ffe6c166212": "Wyłącz",
   "7833bb766b06f6d4": "Nie pytaj ponownie",
   "03266c0790a8be16": ["Zalogowano do ", ["server"]],
-  "8046fe0597236645": [["server"], " needs a sign-in in N3 Code"],
+  "8046fe0597236645": [["server"], " wymaga zalogowania w N3 Code"],
   "40444c5493b45927": "Agent potrzebuje tego logowania, aby korzystać z serwera. Dokończysz je w przeglądarce.",
   "8aecbd38f1facf71": "Zatwierdź dostęp w przeglądarce. Następnie otworzy się strona, która może się nie wczytać: skopiuj adres tej strony i wklej go tutaj.",
   "2281dc87b05d4a4c": "Rozpoczynanie logowania…",
@@ -11594,7 +11646,7 @@
   "0a390286be34ef82": "Zapisywanie",
   "aa48b4d278b7fae5": "Edytowanie w kompozytorze",
   "49414ffb9aed57ab": "Usuń z kolejki",
-  "d7cab885ff8fe516": "Sent by N3 Code",
+  "d7cab885ff8fe516": "Wysłane przez N3 Code",
   "ded43a280aed9f20": "Otwórz wątek",
   "7635dd64bbbe10ec": "Otwórz automatyzację",
   "a5f0bcfda41e0b8c": "Wznów czytanie",
@@ -11608,9 +11660,9 @@
   "88e63f144acff25e": "Zatrzymaj czytanie",
   "912fdb97fe4427d7": "Anuluj generowanie mowy",
   "6f0e108a57a89d78": "Pull requesty niedostępne",
-  "da0e75fdcbf9758b": "Update this environment's N3 Code server to browse pull requests.",
+  "da0e75fdcbf9758b": "Zaktualizuj serwer N3 Code tego środowiska, aby przeglądać pull requesty.",
   "9d4dd7d1d3c2c1bf": "Zgłoszenia niedostępne",
-  "a31165ca05f6c980": "Update this environment's N3 Code server to browse issues.",
+  "a31165ca05f6c980": "Zaktualizuj serwer N3 Code tego środowiska, aby przeglądać zgłoszenia.",
   "d11234c744676a1e": ["Pokaż ", ["label"]],
   "993dcd04611f9571": "Zapisz bezpiecznie",
   "37369a29116b293b": "Wróć do subagentów",
@@ -11980,6 +12032,8 @@
   "552e139c0166cffe": "W tempie",
   "e9a32d3bc6c4b17d": "Poniżej tempa",
   "0424f7ef1bbd30f8": "Limity",
+  "1d28859f957f9a4b": "Wykorzystano",
+  "b542cf2e60ab1a0a": "Zostało",
   "4dd4656ecbf1e048": "Skonfiguruj",
   "f70dcd91536eb023": "Okno kontekstu",
   "000eb0d8ff801e9b": "Kontekst",
@@ -11991,16 +12045,16 @@
   "f706aecb14cff5d5": ["Wejście: ", ["tokens"], ", ", ["cached"], " z pamięci podręcznej"],
   "4dfea773d58f15a8": ["Wejście: ", ["tokens"]],
   "a9de1f058a7e1f55": ["Wyjście: ", ["tokens"]],
-  "95937b8d260b6a03": ["pozostało ", ["timeLeft"], "% okna"],
-  "faee49a94a7f52f7": ["Reset za ", ["duration"], " · ", ["time"]],
-  "97e259062514b692": ["pozostało ", ["left"], "%"],
-  "ce5c14971ba74aae": [["label"], ": wykorzystano ", ["used"], "%"],
-  "b2623d5adf5b4887": [["label"], ": pozostało ", ["left"], "%"],
   "8e3bdf76bd97ef90": "Zalogowane konta",
+  "95937b8d260b6a03": ["pozostało ", ["timeLeft"], "% okna"],
   "f6729ad1815600e9": ["+", ["percent"], "% w ", ["duration"], " · ", ["time"]],
+  "faee49a94a7f52f7": ["Reset za ", ["duration"], " · ", ["time"]],
   "cc79e9adf707d227": ["Źródła: ", ["sources"]],
   "ca834f7ebabb9f37": [["label"], ": wykorzystano ", ["used"], "% na ", ["accounts"], " kontach"],
+  "ce5c14971ba74aae": [["label"], ": wykorzystano ", ["used"], "%"],
   "bdcef6cf8a531442": [["label"], ": pozostało ", ["left"], "% na ", ["accounts"], " kontach"],
+  "b2623d5adf5b4887": [["label"], ": pozostało ", ["left"], "%"],
+  "97e259062514b692": ["pozostało ", ["left"], "%"],
   "fb9a968239b0bfc2": [["label"], ": ", ["value"]],
   "3484ce88f43275a5": "Clipboard API jest niedostępne podczas kopiowania żądania do administratora.",
   "2009fe299751c846": "Nie udało się skopiować żądania dla administratora do schowka.",
@@ -12104,9 +12158,10 @@
   "3e43ba38dc317506": ["Scal tę rozmowę z powrotem z ", ["parentTitle"]],
   "74a75caba8d196d3": "Scal tę rozmowę z powrotem z jej źródłem",
   "70072b424c800470": ["Zatrzymaj subagenta ", ["threadTitle"]],
+  "dff03ea9a1e7f90c": "Zamknij prawy panel",
+  "06dea1c0b1c820eb": "Otwórz subagentów w panelu",
   "010274c4de338057": ["Pochodzenie · ", ["runningCount"], " w toku"],
   "205aebd39280171b": "Pochodzenie",
-  "06dea1c0b1c820eb": "Otwórz subagentów w panelu",
   "e9cc11706d0f04d4": "Więcej akcji wątku",
   "e570baebc968676c": ["Czaty boczne · ", ["runningSideChats"], " w toku"],
   "f3867dc4375508d8": "Czaty boczne",
@@ -12331,6 +12386,18 @@
   "3a02a2fef4bc8115": "Aktywność",
   "2e3883e61e916493": "obraz",
   "ba2e438fdf4bed98": "Wywołania narzędzi",
+  "63765670d612e2c0": [
+    [
+      "count",
+      "plural",
+      {
+        "few": [["count"], " aktywne agenty"],
+        "many": [["count"], " aktywnych agentów"],
+        "one": [["count"], " aktywny agent"],
+        "other": [["count"], " aktywnych agentów"]
+      }
+    ]
+  ],
   "f4863adc6ba72b82": "Skrypt konfiguracji",
   "573cc24c455d486e": [
     "Konfiguracja w tle nadal działa: ",
@@ -12368,7 +12435,7 @@
   "75cdbffdefbbae3a": "Tryb ultraszybki włączony",
   "79c3a186139f8c86": "Tryb szybki włączony",
   "a772b49a38a3db40": "Co poszło nie tak?",
-  "55974353e42e90f3": "The agent reads N3 Code's logs and source here, and asks before it applies a fix or posts anything.",
+  "55974353e42e90f3": "Agent czyta tutaj logi i kod N3 Code i pyta, zanim zastosuje poprawkę albo coś opublikuje.",
   "b29e1856c4aab31f": "Ten komputer",
   "275a97b4af3c6482": "Skopiuj polecenie, do terminala",
   "e7588632064e0364": "Skopiowano",
@@ -12509,6 +12576,7 @@
   "c9be494877701d18": "Konfiguracja worktree anulowana",
   "0064c9cb5e658322": "pominięte",
   "b45e82f739d3d83f": "Konfiguracja worktree",
+  "80d58a3fd4e4212a": "Projekt",
   "8747248ce40d33be": "Gałąź",
   "6769d95831ddd2d2": "Baza",
   "8a26eab2f53bfc4e": "Ścieżka",
@@ -13024,7 +13092,7 @@
   "5f22769ea6e0ca23": "Klienci mobilni",
   "e3fdf96d0915cc82": "Urządzenia mobilne, które otrzymują powiadomienia z Twoich środowisk.",
   "fe4e834cd36123fe": "Brak klientów mobilnych",
-  "186ab73dc2907769": "Install N3 Code on your phone and sign in to T3 Connect to get push notifications and Live Activities.",
+  "186ab73dc2907769": "Zainstaluj N3 Code na telefonie i zaloguj się do T3 Connect, aby otrzymywać powiadomienia push i Live Activities.",
   "de111af2fe5653a6": "Nie udało się wczytać klientów mobilnych",
   "789f6d23627d33da": "Ustawienia T3 Connect",
   "095fd3460c161958": "Nie ma go już na Twoim koncie T3 Connect.",
@@ -13204,7 +13272,7 @@
   "d87189f4efe88d9a": "Spróbuj ponownie za chwilę.",
   "cd54512f1e4f9f95": "Komputery czekające na dołączenie",
   "f640237cc3848e8d": [
-    "Reported: ",
+    "Zgłoszone: ",
     {
       "i": 1,
       "v": "v"
@@ -13214,8 +13282,7 @@
       "i": 2,
       "v": "v"
     },
-    ", N3 Code",
-    " ",
+    ", N3 Code ",
     {
       "i": 3,
       "v": "v"
@@ -13248,20 +13315,20 @@
   "cc1b93a186ef9ecd": "Walidowanie pliku wykonywalnego",
   "3d8d39f959fa89d0": "Aktywowanie instalacji",
   "3b60fb128c3c1e17": "Zainstalować klienta relay?",
-  "cb9d7d4d61c966b3": "N3 Code is preparing this environment for secure access through T3 Connect.",
-  "c871662337be8ecf": "N3 Code needs the relay client to make this environment available through T3 Connect.",
+  "cb9d7d4d61c966b3": "N3 Code przygotowuje to środowisko do bezpiecznego dostępu przez T3 Connect.",
+  "c871662337be8ecf": "N3 Code potrzebuje klienta relay, aby udostępnić to środowisko przez T3 Connect.",
   "6ea64dac7a097177": [["step"], " z ", ["total"]],
   "8ad71d41ce8a808e": "Postęp instalacji klienta relay",
-  "828a581a0b8fb661": "Keep N3 Code open while the relay client is installed.",
+  "828a581a0b8fb661": "Trzymaj N3 Code otwarte podczas instalacji klienta relay.",
   "0932e0330e2f409d": "Zarządzany klient relay",
   "9064a8922bed1d91": [
-    "N3 Code will download and install version",
+    "N3 Code pobierze i zainstaluje wersję",
     " ",
     {
       "i": 1,
       "v": "v"
     },
-    " locally."
+    " lokalnie."
   ],
   "f042fc0f38af7e57": "Pobierz i zainstaluj",
   "07aba5247a9f1d38": [
@@ -13308,7 +13375,7 @@
   "525b4957642458df": "Ten monit weryfikacji SSH wygasł. Spróbuj połączyć się ponownie.",
   "f76ea65218a25f9f": "Wymagana weryfikacja SSH",
   "f1e45144bf84b1f0": [
-    "Enter the password or verification code required by",
+    "Wpisz hasło lub kod weryfikacyjny wymagany przez",
     " ",
     {
       "t": "code",
@@ -13318,7 +13385,7 @@
         "v": "v"
       }
     },
-    ". N3 Code passes your response to the local SSH process and keeps it in memory to reuse for this host. N3 Code does not write it to disk."
+    ". N3 Code przekazuje Twoją odpowiedź do lokalnego procesu SSH i trzyma ją w pamięci, aby ponownie użyć dla tego hosta. N3 Code nie zapisuje jej na dysk."
   ],
   "1c26f62937f27d39": "Klucze SSH mogą zastąpić hasło, ale Twój serwer może nadal wymagać kodu weryfikacyjnego.",
   "542ef10ed251b050": "Polecenie składania przekroczyło czas oczekiwania.",
@@ -14292,7 +14359,7 @@
     " ten adres. Każda aplikacja nadal wymaga Twojej zgody."
   ],
   "0433d09e488ada99": ["Najpierw połącz się z ", ["environment"], "."],
-  "19143c2f63064689": ["Update N3 Code on ", ["environment"]],
+  "19143c2f63064689": ["Zaktualizuj N3 Code w ", ["environment"]],
   "77270e69fabec88c": ["To urządzenie wymaga uprawnienia Podgląd relay w ", ["environment"], "."],
   "a9698336bd4db2c3": ["Poprawka: ", ["fix"]],
   "36416b5a3acb3ea3": ["Włącz T3 Connect dla ", ["environment"]],
@@ -14331,7 +14398,7 @@
   "88f60e3d23ebcdd8": "Sprawdzanie T3 Connect…",
   "5492129175e04f8d": "Konto T3 Connect wykorzystało już wszystkie tunele.",
   "55f6eabff49076ec": [
-    "Restart N3 Code on ",
+    "Zrestartuj N3 Code w ",
     {
       "i": 1,
       "v": "v"
@@ -14433,7 +14500,7 @@
   "4c55f95d7bf70897": "Nie udało się odczytać ustawień",
   "a88b5d1676f9a308": "Nadal trwa łączenie",
   "a57764994115b134": "Nie udało się wczytać zapisanych ustawień.",
-  "26865edafa3724cf": "N3 Code could not confirm this workspace.",
+  "26865edafa3724cf": "N3 Code nie mógł potwierdzić tego obszaru roboczego.",
   "cc423ba542c74378": "Przeładuj",
   "148cf2b3cf1dc68a": "Interfejs API schowka jest niedostępny podczas kopiowania kodu logowania.",
   "462408c0af7ee994": "Nie udało się skopiować kodu logowania do schowka.",
@@ -14553,7 +14620,6 @@
   "c3d8d2c3bec5635f": "Skonfiguruj",
   "5efc72c86adec3f5": "To połączenie nie może sterować terminalami.",
   "441292fac46ad155": "To połączenie nie może zarządzać agentami.",
-  "ee4d104c54e60bd3": "Agenci",
   "179565d65b7426ab": "Dodaj więcej agentów",
   "df94c015517e1027": "Skonfiguruj agenta",
   "1f8486f9b5a75976": "Nie udało się zapisać dostępu do użycia",
@@ -14598,7 +14664,7 @@
   ],
   "7f07dbeb56cf7789": ["Nie udało się ponownie sprawdzić projektów. ", ["error"]],
   "37594e7aadec2c39": "Telefon",
-  "c3e38f2cfc9834fa": "N3 Code app for iPhone and Android",
+  "c3e38f2cfc9834fa": "Aplikacja N3 Code na iPhone'a i Androida",
   "d555ef79e7e50037": "Sprawdź T3 Connect",
   "13cf23e550bff7c3": "T3 Connect jest włączone, ale aplikacja nie może uzyskać dostępu do tego komputera.",
   "2a87380f9cfca8b4": "Zalogowano. Udostępnij ten komputer, aby aplikacja miała do niego dostęp.",
@@ -14673,12 +14739,12 @@
   "e91952ce5869d80c": "teraz",
   "216ab7514aea1d61": "Rozpocznij bez agenta",
   "ecc4ca611cefb226": [
-    "N3 Code collects pseudonymous product usage data to improve the app. To opt out, see the",
+    "N3 Code zbiera pseudonimowe dane o użytkowaniu produktu, aby ulepszać aplikację. Jak z tego zrezygnować, opisuje",
     " ",
     {
       "t": "a",
       "i": 1,
-      "c": "privacy policy"
+      "c": "polityka prywatności"
     },
     "."
   ],
@@ -14706,12 +14772,12 @@
   "2e2db5059c528f47": "Przeglądaj",
   "53d6f3510e1d2505": "Zaimportuj swoje projekty",
   "4d3cd5a38881c51d": [
-    "N3 Code can read your ",
+    "N3 Code może odczytać historię sesji ",
     {
       "i": 1,
       "v": "v"
     },
-    " session history to find the folders you worked in, and their git remotes."
+    ", aby znaleźć foldery, w których pracowano, oraz ich zdalne repozytoria git."
   ],
   "f38cfff76578bff1": "Znajdź moje projekty",
   "1c90379ba4454864": "Pokaż też moje statystyki użycia z tych agentów, co może odczytać ich dane logowania w celu sprawdzenia limitów",
@@ -14731,7 +14797,7 @@
     },
     " "
   ],
-  "ca1c97754feb2dd8": "Use N3 Code on your phone",
+  "ca1c97754feb2dd8": "Korzystaj z N3 Code na telefonie",
   "37c66042ce1906da": "Zeskanuj telefonem, aby pobrać aplikację.",
   "1b4364ef89b07f35": "Nie udało się sprawdzić T3 Connect.",
   "7b10d40dd15938e5": "Twój telefon ma dostęp do tego komputera. Zaloguj się do aplikacji tym samym kontem.",
@@ -14835,7 +14901,7 @@
   ],
   "ea8745cfdf25286d": "Wyczyść pliki cookie",
   "2f7b5572591cd41e": "Wyczyść pamięć podręczną",
-  "a51b5335cd0624c0": "Preview is only available in the N3 Code desktop app.",
+  "a51b5335cd0624c0": "Podgląd jest dostępny tylko w aplikacji komputerowej N3 Code.",
   "4c3c081c81a78125": "Sparuj tego klienta ponownie z dostępem do podglądu, aby sterować podglądami przeglądarki.",
   "62b5ae473fdf126c": ["Usuń ", ["url"], " z historii"],
   "88520f583bd9918c": "Ukryj szczegóły",
@@ -14905,7 +14971,7 @@
   "b0a1af4e89b4e8f3": "Nie udało się przechwycić wybranego elementu",
   "41ac21fdaa637d6d": "Adnotacja została zachowana bez zrzutu ekranu.",
   "9549a160004549ab": "Strona się nie wczytała. Wybieranie jest niedostępne do czasu wyrenderowania strony",
-  "73ac562fd94ab7da": "This tab is open in the N3 Code desktop app.",
+  "73ac562fd94ab7da": "Ta karta jest otwarta w aplikacji komputerowej N3 Code.",
   "f106196e1bc1a00a": "Nie udało się odpiąć podglądu",
   "0e3e43dd1a4b9723": "Pływający podgląd przeglądarki",
   "8e68e7854bab1b9f": "Zamknij odpięty podgląd",
@@ -14936,7 +15002,7 @@
   "38227f5b6b4c543f": "Otwórz ten prompt",
   "167cf684e9d85641": "Otwiera się jako wersja robocza. Nic nie zostanie uruchomione, dopóki nie naciśniesz Wyślij.",
   "7c0f0bd5e505a698": "Otwórz ten wątek",
-  "d3e166044851e586": "It opens in N3 Code if you're connected to the machine it runs on.",
+  "d3e166044851e586": "Otwiera się w N3 Code, jeśli jesteś połączony z komputerem, na którym działa.",
   "cbc73ea0c2e9b6cb": "Otwiera jeden z Twoich wątków.",
   "368639f5fb5b6e49": ["Pull request ", ["pullRequest"]],
   "b70691c3397cbb6f": ["Repozytorium ", ["repository"]],
@@ -14946,15 +15012,17 @@
       "count",
       "plural",
       {
-        "one": [
-          "N3 Code removed ",
+        "few": ["N3 Code usunęło ", ["count"], " ukryte znaki. Przeczytaj prompt przed wysłaniem."],
+        "many": [
+          "N3 Code usunęło ",
           ["count"],
-          " hidden character. Read the prompt before you send it."
+          " ukrytych znaków. Przeczytaj prompt przed wysłaniem."
         ],
+        "one": ["N3 Code usunęło ", ["count"], " ukryty znak. Przeczytaj prompt przed wysłaniem."],
         "other": [
-          "N3 Code removed ",
+          "N3 Code usunęło ",
           ["count"],
-          " hidden characters. Read the prompt before you send it."
+          " ukrytych znaków. Przeczytaj prompt przed wysłaniem."
         ]
       }
     ]
@@ -14963,7 +15031,7 @@
   "60abb7032bfcfda5": "Otwórz w aplikacji komputerowej",
   "74da45ffb53c3ab1": "Ten prompt zawierał ukryte znaki, może być złośliwy",
   "2053d7c11214c657": "Kontynuuj tutaj",
-  "4bd28cd685718a07": "Get N3 Code",
+  "4bd28cd685718a07": "Pobierz N3 Code",
   "d2e48075c05360e5": "Zapamiętaj mój wybór",
   "f3498c9e655a4498": [
     "Ten link prosi o ",
@@ -14978,7 +15046,7 @@
     " tutaj nie oferuje, więc użyto jego domyślnego modelu."
   ],
   "4b20f4873b1cf837": "Żaden z Twoich komputerów nie może teraz rozpocząć wątku bez projektu.",
-  "074ae7ad205649d8": "This machine cannot clone from a link. Update N3 Code on it, or clone the repository from the command palette.",
+  "074ae7ad205649d8": "Ten komputer nie może klonować z linku. Zaktualizuj na nim N3 Code lub sklonuj repozytorium z palety poleceń.",
   "d15324f768b3e25e": "Klonowanie rozpoczęło się, ale projekt się nie pojawił.",
   "59be9c259fa76f57": ["Klonowanie ", ["repository"]],
   "1fe57bd1a1dcff23": "Otwórz ten link ponownie po zakończeniu klonowania.",
@@ -15013,8 +15081,18 @@
   "f0e72f780902f355": "Adres URL pull requesta lub #42",
   "ec4bf0bce12d6b9c": "Podlinkowywanie...",
   "3e42814d5a07cf27": "Podlinkuj",
+  "d623762e04508b76": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " chce scalić do ",
+    {
+      "i": 2,
+      "v": "v"
+    }
+  ],
   "2fa87a620c5db1e0": "Podlinkuj pull requesta",
-  "49c4ec00e1d9271b": "Dołącz pull request do tego wątku przez jego adres URL lub numer w repozytorium tego wątku.",
   "0c29d9cc83d6b7a4": "Nie udało się zapisać dostępu opiekuna",
   "df7748381aa2e73b": [
     "Nie udało się skopiować numeru ",
@@ -15480,25 +15558,14 @@
   "9864e63ca4ff358a": "Zamknij edytor",
   "29fb3b6df867952f": "Skomentuj",
   "3b15f9504d621ef8": "Nie udało się przesłać przeglądu",
-  "30f9faf608c0b074": [
-    [
-      "term",
-      "select",
-      {
-        "cr": "Change request",
-        "mr": "Merge request",
-        "other": "Pull request"
-      }
-    ],
-    " zatwierdzony"
-  ],
+  "c92c71007261fb79": "Przesłano przegląd",
   "ea920c951eb5d3d8": "Rozwiąż konflikty",
   "d5c847f276c0b2f0": [["label"], ": host scali to sam, gdy jego wymagania zostaną spełnione"],
   "4e4c2216dece760d": "Włączanie...",
   "5bfd2fec5d870931": "Zatwierdzanie...",
   "b581e95321046024": "Potwierdzić zatwierdzenie?",
   "4126e9ffcc03ecca": "Zatwierdź uruchomienie przepływów pracy",
-  "444097f14feb63c5": "Zatwierdzono",
+  "f398801cdffd7c63": "Zatwierdzono przez Ciebie",
   "1549a5d96bbb3b25": "Zatwierdź",
   "249c643b02ef3ea5": [
     "Wykonaj checkout tego",
@@ -16141,7 +16208,6 @@
   "2bc15e77eb0c700f": "Nieaktualne",
   "9dde74668b73ad29": "Odpowiedz",
   "0bfeccb3889fefd7": "Skomentuj",
-  "c92c71007261fb79": "Przesłano przegląd",
   "0521b5748d7f17ca": "Zażądaj zmian",
   "796008d45d7ae861": "Host odrzucił przegląd. Twoja wersja robocza jest nadal tutaj, aby spróbować ponownie.",
   "58b486c702e22919": "Podsumuj swój przegląd (opcjonalne)",
@@ -16167,6 +16233,12 @@
   "4b06ecc433d44388": "Żadna osoba z dostępem nie pasuje.",
   "5b111d965d62ac52": "Nie udało się odczytać osób z dostępem.",
   "6f3a7b3922cc79e5": "Już poproszono",
+  "f123603fdca4349c": "Kontrole nie przechodzą",
+  "f73f0112ae73e143": "Twój przegląd",
+  "a96d64f451f486ff": "Kontrole w toku",
+  "c4da46c1c7f9360f": "Wymagany przegląd",
+  "8bab2d861adc005b": "Gotowe do scalenia",
+  "6b283ade3bc91978": "Kontrole przechodzą",
   "3625557b4fc8ba68": "Dopasowano w opisie",
   "ad822604a0059e71": "dopasowano w opisie",
   "e11c623ba869d152": "Dla tego repozytorium nie jest dostępna żadna metoda scalania.",
@@ -16850,7 +16922,7 @@
   "a29603c0eaad2794": "Szukaj pull requestów albo label:bug",
   "15ee8bc75c1646fe": "Najpierw wybierz pull request",
   "73b5306b70c02abc": "Wczytywanie pull requestów…",
-  "4e423966c4799e31": "Update your N3 Code servers to browse pull requests.",
+  "4e423966c4799e31": "Zaktualizuj swoje serwery N3 Code, aby przeglądać pull requesty.",
   "afacf4f25b6a2a2a": [["error"], " Pokazuję ostatnio wczytane pull requesty."],
   "0dbb6316a2cd3f42": "Aktualizowanie pull requestów",
   "46980a32845968e2": "Wczytywanie kolejnych",
@@ -16896,28 +16968,37 @@
   "4b45e056cfaefaf6": "Odrzuć z wątku",
   "5f029a6440de2840": "Powiązane elementy są niedostępne",
   "f4c3f09d10b451b3": "Środowisko tego wątku jest niedostępne.",
-  "7079fde621bea037": [
+  "d2645d42c8609ac7": [
     [
-      "openCount",
+      "count",
       "plural",
       {
-        "few": [["openCount"], " otwarte"],
-        "many": [["openCount"], " otwartych"],
-        "one": [["openCount"], " otwarte"],
-        "other": [["openCount"], " otwartych"]
-      }
-    ],
-    " · ",
-    [
-      "linkCount",
-      "plural",
-      {
-        "few": [["linkCount"], " powiązane"],
-        "many": [["linkCount"], " powiązanych"],
-        "one": [["linkCount"], " powiązane"],
-        "other": [["linkCount"], " powiązanych"]
+        "few": [["count"], " powiązane"],
+        "many": [["count"], " powiązanych"],
+        "one": [["count"], " powiązany"],
+        "other": [["count"], " powiązanego"]
       }
     ]
+  ],
+  "5b244ccb8a5d771e": [
+    [
+      "count",
+      "plural",
+      {
+        "few": [["count"], " otwarte"],
+        "many": [["count"], " otwartych"],
+        "one": [["count"], " otwarty"],
+        "other": [["count"], " otwartego"]
+      }
+    ]
+  ],
+  "a3d03da7c8b9912e": [
+    "powiązano",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    }
   ],
   "106c1bf3308a8c33": "Obserwowanie: agent budzi się, gdy sprawdzenia się zakończą, ktoś skomentuje albo gałąź wchodzi w konflikt",
   "15a560968264b0ed": "Otwarte",
@@ -17003,7 +17084,6 @@
   "a47b852425d1385a": "Scalone",
   "1b604ba15b1939c0": "Otwórz na hoście",
   "90affb45e8855742": ["Otwórz na ", ["host"]],
-  "3e8600bbd366d3b6": "Kopiuj link",
   "6a3ad942ccef649c": "Nie udało się skopiować linku",
   "aa33f1bf18961089": "Zażądano przeglądu",
   "01ae2533bad86ff9": "Autorstwo",
@@ -17030,6 +17110,7 @@
   "573791b020560b33": "Wszystkie sprawdzenia zakończyły się powodzeniem",
   "0e5132973ebc16b0": "Niektóre sprawdzenia nie zakończyły się powodzeniem",
   "9aac6b5a4c32e535": "Niektóre sprawdzenia jeszcze się nie zakończyły",
+  "444097f14feb63c5": "Zatwierdzono",
   "1c995f89461b6918": "Zatwierdził wcześniejsze zmiany",
   "359dba03e38fe003": "Zażądał zmian we wcześniejszych zmianach",
   "bc9204b56ac17f2f": "Odrzucił przegląd wcześniejszych zmian",
@@ -17117,6 +17198,7 @@
   ],
   "3067f0998a85baff": ["Otwórz profil użytkownika ", ["login"]],
   "e8f34134e0717d84": "Otwórz profil",
+  "7a05b13179a956f4": "Bez uprawnień do zapisu Twoje zatwierdzenie jest widoczne, ale nie liczy się do wymaganych przeglądów.",
   "536afa69113b3cdc": "Pull requesty oczekujące na mój przegląd",
   "3c0e3770fb13d6a9": "Dane stacku mogą być nieaktualne. Nie udało się ich odświeżyć.",
   "3b020e1cfbe7b7de": "Odświeżanie stacku… Wyświetlam zapisane dane.",
@@ -17501,6 +17583,10 @@
   "b248f0d328e78d43": "Wczytywanie zarchiwizowanych wątków",
   "27c561953cf60eb0": "Nie udało się wczytać zarchiwizowanych wątków",
   "d0091af66f464127": "Sprawdzanie połączonych środowisk.",
+  "a1cf50ddc345b7f3": "Przeszukaj zarchiwizowane wątki",
+  "7396d44bd1e6a2d7": "Wyczyść wyszukiwanie",
+  "17465962a6b31078": "Brak pasujących zarchiwizowanych wątków",
+  "bf48d23c0e9359d6": "Spróbuj innego tytułu, projektu albo środowiska.",
   "5792186af998d39a": [
     "Zarchiwizowano ",
     {
@@ -17677,8 +17763,8 @@
     ["browser"],
     " na potrzeby tego importu."
   ],
-  "63818daa7ae98ed9": "Access is still required. Quit and reopen N3 Code if you just allowed it, then retry the import.",
-  "b1f24bc2ef809f45": "If access doesn't update after you allow it, quit and reopen N3 Code, then retry the import.",
+  "63818daa7ae98ed9": "Dostęp jest nadal wymagany. Zamknij i otwórz ponownie N3 Code, jeśli właśnie na to zezwoliłeś, a następnie ponów import.",
+  "b1f24bc2ef809f45": "Jeśli dostęp nie zaktualizuje się po zezwoleniu, zamknij i otwórz ponownie N3 Code, a następnie ponów import.",
   "e4955b221bd7c8ed": "Osiągnięto limit profili. Wybierz istniejący profil, do którego chcesz zaimportować.",
   "85ad4f28189b521f": "Z",
   "d61bde17529b8cf1": "Do",
@@ -17778,20 +17864,20 @@
   ],
   "33e46d95a6e43975": "Zamknąłem ją",
   "ea8f030e77792575": [
-    "Let N3 Code read ",
+    "Pozwól N3 Code odczytać pliki cookie ",
     {
       "i": 1,
       "v": "v"
     },
-    "’s cookies"
+    ""
   ],
   "18abca5da0e35c93": [
-    "To import cookies from ",
+    "Aby zaimportować pliki cookie z ",
     {
       "i": 1,
       "v": "v"
     },
-    ", N3 Code needs Full Disk Access. Turn it on in System Settings, then come back to finish the import. You can revoke it again once the import is done."
+    ", N3 Code potrzebuje pełnego dostępu do dysku. Włącz go w ustawieniach systemowych, a potem wróć, aby dokończyć import. Możesz cofnąć dostęp po zakończeniu importu."
   ],
   "defcbc970d66a405": [
     "Importuj z ",
@@ -17842,7 +17928,7 @@
   "23c1cb8450787fa4": "Przygotowywanie zmian…",
   "e5303c69b96c06dc": "Przejrzyj zmiany",
   "c2ab637b0bf64772": "Łączenie z Twoim pulpitem…",
-  "e2e0babde5b542fb": "Restart N3 Code to finish connecting your shortcut.",
+  "e2e0babde5b542fb": "Uruchom ponownie N3 Code, aby dokończyć podłączanie skrótu.",
   "85474a0da7454f91": "Użyj pliku ustawień skrótów Twojego pulpitu. Niestandardowy parametr --config albo NIRI_CONFIG może zmienić jego położenie.",
   "b62fb1454a000d47": "Użyj pliku ustawień skrótów Twojego pulpitu. W Omarchy użyj własnego pliku powiązań, nie jego domyślnych.",
   "1fea9b88e86bfcea": ["Kopia zapasowa: ", ["path"]],
@@ -17856,10 +17942,10 @@
   "256a718904049152": "Skrót",
   "8e69f303e7e62311": "Naciśnij swój skrót. Esc anuluje.",
   "8ab8ef3dc5c9ccbe": "Tylko te zmiany zostaną zapisane. Zachowamy kopię zapasową.",
-  "704bdd371f5b6aec": "Allow N3 Code to read your desktop settings. You'll review any changes here before saving.",
+  "704bdd371f5b6aec": "Pozwól N3 Code odczytać ustawienia Twojego pulpitu. Przejrzysz tutaj wszystkie zmiany przed zapisaniem.",
   "0f3ce8b38a3b806f": "Rozwiązywanie problemów",
   "b472a7b2482b54bf": "Plik ustawień",
-  "f90f180c13be67f7": "N3 Code also reads any files included by this file.",
+  "f90f180c13be67f7": "N3 Code odczytuje też wszystkie pliki dołączone przez ten plik.",
   "527020f2ae8b43af": [
     "Powiązane z ",
     {
@@ -17873,13 +17959,13 @@
   "efa55bbb1d3aa45e": "Przejrzyj zmiany",
   "3e02b74615e20d82": "Konfiguracja ręczna",
   "70157fc12438c9e3": [
-    "Turn capture off in N3 Code to stop it. Remove the shortcut from ",
+    "Wyłącz przechwytywanie w N3 Code, aby to zatrzymać. Usuń skrót z ",
     {
       "i": 1,
       "v": "v"
     },
     " ",
-    "to free up the keys."
+    "aby zwolnić klawisze."
   ],
   "4bf700ad94c0c486": "Dodałem skrót",
   "cfbbe439fd61d6dd": "Konto ChatGPT do połączenia",
@@ -17889,7 +17975,7 @@
   "647aa17e2ff223b1": "Usuń połączenie",
   "182883a609f139c2": "Kontynuuj z ChatGPT",
   "6b9b6ebc5d641bc1": "Twój plan ChatGPT jest połączony",
-  "a3ccaf8adb6a08f4": "Eligible usage in N3 Code uses your ChatGPT plan. Manage your shared usage and any credit settings in ChatGPT.",
+  "a3ccaf8adb6a08f4": "Kwalifikujące się użycie w N3 Code korzysta z Twojego planu ChatGPT. Zarządzaj współdzielnym użyciem i ustawieniami kredytów w ChatGPT.",
   "9fab133b45263f32": [
     {
       "i": 1,
@@ -17905,11 +17991,11 @@
   "53d25c6a8148e181": "Nie udało się usunąć t3",
   "c5e4d388ae5d901d": "Nie udało się dodać t3 do PATH",
   "bc5cf8d4259aecbf": [
-    "Another t3 at ",
+    "Inne t3 w ",
     ["path"],
-    " runs first in a new terminal. Remove it to use N3 Code's."
+    " uruchamia się pierwsze w nowym terminalu. Usuń je, aby korzystać z wersji N3 Code."
   ],
-  "4cefcc7a7d5e7f26": "Run N3 Code's CLI as `t3` from any terminal.",
+  "4cefcc7a7d5e7f26": "Uruchamiaj CLI N3 Code jako `t3` z dowolnego terminala.",
   "497204e7b2dfae2d": [
     "Zainstalowano w ",
     ["path"],
@@ -18025,10 +18111,10 @@
   "73e395d4cb08ad28": "Instalowanie Codex.",
   "2d911c334e9f2a0d": "Sprawdzanie Codex.",
   "cbbe7293960a5d6f": ["Twój zainstalowany Codex · v", ["version"], "."],
-  "c65ddbd39e411002": ["Managed by N3 Code · v", ["version"], "."],
+  "c65ddbd39e411002": ["Zarządzany przez N3 Code · v", ["version"], "."],
   "ce84e0c74d921247": "Używa zainstalowanego przez Ciebie Codex.",
-  "bbb67446b99acd87": "Managed by N3 Code.",
-  "f3488705089367c8": "N3 Code downloads and manages Codex for you.",
+  "bbb67446b99acd87": "Zarządzany przez N3 Code.",
+  "f3488705089367c8": "N3 Code pobiera Codex i zarządza nim za Ciebie.",
   "66f98835467ce801": "Kończenie logowania...",
   "222f13f4adfb81ed": ["Kontynuuj jako ", ["email"], " na OpenAI."],
   "ba40572040ee5f0f": "Dokończ logowanie w przeglądarce.",
@@ -18049,7 +18135,7 @@
   "06356117a40f80ea": "Połącz konto ponownie",
   "564d9e9e3de4ea8d": "Nie udało się odczytać stanu konfiguracji Codex. Połącz ponownie i spróbuj jeszcze raz.",
   "9a12ec418f919ea5": "Ścieżka pliku binarnego",
-  "614aec69a0e3b81e": "Selected by N3 Code.",
+  "614aec69a0e3b81e": "Wybrany przez N3 Code.",
   "5154ad8f04662671": "Ścieżka pliku binarnego Codex",
   "3dade534f028d632": "Nie udało się odczytać ścieżki środowiska uruchomieniowego",
   "9fe8ab688d5a67b8": "Ścieżka CODEX_HOME",
@@ -18071,7 +18157,7 @@
     },
     "."
   ],
-  "d8fb8cd0d2e4cf42": "If sign-in doesn't return to N3 Code, paste the URL from the final localhost page.",
+  "d8fb8cd0d2e4cf42": "Jeśli logowanie nie wraca do N3 Code, wklej adres URL z końcowej strony localhost.",
   "90f46dbf8782cfde": "Połącz",
   "2c2103f711ffceb5": "Wypróbuj logowanie w przeglądarce",
   "f2400365e53495c3": "Inne sposoby połączenia",
@@ -18219,7 +18305,7 @@
   "4b3ae2362abf9fda": "Backend WSL",
   "40054beb65cb31c5": "(domyślnie)",
   "d239ed7c6e542da6": "Tylko WSL",
-  "1bdf4d14f63c5151": "Run only the WSL backend. N3 Code restarts when this changes.",
+  "1bdf4d14f63c5151": "Uruchamia tylko backend WSL. N3 Code uruchamia się ponownie po zmianie.",
   "ba3bf51fa2a6ae22": "Uruchamiaj tylko WSL",
   "6a8d63ab52d247dd": "Użyj Tailscale Serve, aby udostępnić ten backend przez adres URL HTTPS MagicDNS.",
   "98d6a6eacdf5ff2b": "Włącz Tailscale HTTPS",
@@ -18248,8 +18334,8 @@
   "a353886ba6693ab7": "Autoryzowani klienci",
   "320abbac2c297ca3": "Włączyć dostęp do sieci?",
   "e3f8e8aa11137a18": "Wyłączyć dostęp do sieci?",
-  "d1a66f24b65b0eeb": "Let your other devices connect to N3 Code over the network. Pair devices to give them access. N3 Code will restart.",
-  "fbf7533fc8b6aa60": "Devices connected over your local network will disconnect. Existing tunnels, such as T3 Connect or Tailscale HTTPS, keep working. N3 Code will restart.",
+  "d1a66f24b65b0eeb": "Pozwól swoim innym urządzeniom łączyć się z N3 Code przez sieć. Sparuj urządzenia, aby nadać im dostęp. N3 Code uruchomi się ponownie.",
+  "fbf7533fc8b6aa60": "Urządzenia połączone przez sieć lokalną zostaną rozłączone. Istniejące tunele, takie jak T3 Connect czy Tailscale HTTPS, będą nadal działać. N3 Code uruchomi się ponownie.",
   "cbe80eca0e698d0a": "Uruchom ponownie i włącz",
   "2628614d596fcd69": "Uruchom ponownie i wyłącz",
   "a2d5eb6f5a1d67ea": "Wyłączyć WSL i przełączyć z powrotem na Windows?",
@@ -18258,12 +18344,12 @@
   "25514bc3306419ab": "Uruchom backend WSL",
   "05274816cd0b8669": "Uruchamiać tylko backend WSL?",
   "c3e67c8230a47a12": "Włączyć ponownie backend Windows?",
-  "5ff3bfba82c4f69a": "N3 Code will restart on the Windows backend. Threads and projects opened against WSL stay safe inside the distro and become available again when you re-enable WSL.",
-  "231be0595bee4821": "The WSL backend will stop. Threads and projects opened against WSL stay safe inside the distro, but they'll be unavailable in N3 Code until you re-enable WSL.",
-  "a42fd855e98c4070": "N3 Code will restart the WSL backend on the new distro. Sessions still running on the current distro will be interrupted.",
+  "5ff3bfba82c4f69a": "N3 Code uruchomi się ponownie na backendzie Windows. Wątki i projekty otwarte na WSL pozostają bezpieczne w dystrybucji i będą znów dostępne po ponownym włączeniu WSL.",
+  "231be0595bee4821": "Backend WSL zatrzyma się. Wątki i projekty otwarte na WSL pozostają bezpieczne w dystrybucji, ale będą niedostępne w N3 Code do czasu ponownego włączenia WSL.",
+  "a42fd855e98c4070": "N3 Code uruchomi ponownie backend WSL na nowej dystrybucji. Sesje działające na obecnej dystrybucji zostaną przerwane.",
   "bf5ef5a44a36a059": "Uruchomić backend WSL obok Windows, czy zatrzymać backend Windows i używać tylko WSL? Możesz to później zmienić w Ustawieniach.",
-  "b07f9f0791c1acca": "N3 Code will restart and start only the WSL backend. Your Windows-side projects won't be accessible until you turn this off again.",
-  "38bcbd3f2be6803f": "N3 Code will restart and bring the Windows backend back up alongside WSL.",
+  "b07f9f0791c1acca": "N3 Code uruchomi się ponownie i wystartuje tylko backend WSL. Twoje projekty po stronie Windows będą niedostępne, dopóki tego nie wyłączysz.",
+  "38bcbd3f2be6803f": "N3 Code uruchomi się ponownie i przywróci backend Windows obok WSL.",
   "033c5775e5fb5b00": "Używaj tylko WSL",
   "c920939b5c6dd8af": "Uruchom oba backendy",
   "81c78109f4ae0e38": "Przełącz na Windows",
@@ -18293,10 +18379,10 @@
   "5efa21c55ba2ac54": "To połączenie może tworzyć linki dostępu, ale nie może wyświetlać autoryzowanych klientów.",
   "40335d08877bc746": "Zastosowywanie…",
   "84fc63fcbcce915e": "Wyłączyć Tailscale HTTPS?",
-  "63995546df846ba2": "N3 Code will restart the local backend without Tailscale Serve.",
+  "63995546df846ba2": "N3 Code uruchomi ponownie lokalny backend bez Tailscale Serve.",
   "336b538d6e55ed78": "Ponowne uruchamianie…",
   "cd7ad8d91a063d09": "Skonfigurować Tailscale HTTPS?",
-  "a496a3c82713335d": "N3 Code will restart the local backend with Tailscale Serve enabled and ask Tailscale to proxy HTTPS traffic to this backend.",
+  "a496a3c82713335d": "N3 Code uruchomi ponownie lokalny backend z włączonym Tailscale Serve i poprosi Tailscale o proxyfikację ruchu HTTPS do tego backendu.",
   "2a0148ea9068a814": "Port HTTPS",
   "7f4f2ba57d3d1c76": "Podaj port z zakresu od 1 do 65535.",
   "82af9c66caf2f40c": "Punkt końcowy HTTPS",
@@ -18330,10 +18416,10 @@
   "60edca873aeab5aa": "Te bazy danych wciąż zajmują przestrzeń zwolnioną przez czyszczenie historii. Uruchom polecenie na każdym komputerze, aby ją odzyskać. To uruchamia ponownie usługę w tle. Najpierw zamknij aplikację na komputerze, jeśli hostuje to środowisko.",
   "63e94f9165c2d8be": [["amount"], " w ", ["environment"]],
   "5e566004b35a229c": ["Odzyskiwanie ", ["amount"], " w ", ["environment"]],
-  "74462246917d2775": ["N3 Code there restarts and is back in about ", ["minutes"], " min."],
+  "74462246917d2775": ["N3 Code tam restartuje i wraca za około ", ["minutes"], " min."],
   "891e6a0042a5823d": ["Nie udało się odzyskać przestrzeni w ", ["environment"]],
   "77daba40af314462": [
-    "Restarts N3 Code there. It will be offline for about ",
+    "Uruchamia N3 Code tam ponownie. Będzie offline przez około ",
     ["minutes"],
     " min."
   ],
@@ -18354,17 +18440,17 @@
     "?"
   ],
   "b0e031a8046caec8": [
-    "N3 Code on ",
+    "N3 Code na ",
     {
       "i": 1,
       "v": "v"
     },
-    " stops, rebuilds its database, and starts again. It will be offline for about ",
+    " zatrzymuje się, przebudowuje swoją bazę danych i startuje ponownie. Będzie offline przez około ",
     {
       "i": 2,
       "v": "v"
     },
-    " min. Running agents stop when it restarts."
+    " min. Działające agenty zatrzymują się przy restarcie."
   ],
   "c56b618d212bf018": "Uruchom ponownie i odzyskaj",
   "2f712bd044f73b7d": "Sprawdzanie środowisk…",
@@ -18954,9 +19040,9 @@
     ]
   ],
   "fef2638aa5e797f4": "Pokaż pełny błąd",
+  "6a328224de0502b9": "domyślna",
   "66900542779613c5": ["Czcionka \"", ["font"], "\" nie jest o stałej szerokości"],
   "dda62607690bac8e": "Kod i terminal wymagają czcionki o stałej szerokości, dlatego bieżąca czcionka została zachowana.",
-  "6a328224de0502b9": "domyślna",
   "3a6db4ed8fb7bb53": "Szukaj czcionek…",
   "ea08337bcadd35b4": "Nie znaleziono czcionek.",
   "552e844450a93349": "Brak danych profilu przeglądarki do wyczyszczenia.",
@@ -18997,9 +19083,9 @@
   "82af8a0e0d14fc69": "Niestandardowy adres URL wyszukiwania",
   "31d7676b713825e4": "Użyj %s tam, gdzie mają trafić szukane hasła.",
   "a34a786b38317a5a": "Podaj adres http lub https zawierający %s. Do tego czasu wyszukiwania używają DuckDuckGo.",
-  "bf3f7c87258337bd": "Clicking a pull request link opens it in N3 Code. Turn off to open pull request links like any other link, on your git host.",
-  "71e70a5db6613c77": "Reset open pull requests in N3 Code to default",
-  "ff1d49fd6f5107b0": "Open pull requests in N3 Code",
+  "bf3f7c87258337bd": "Kliknięcie linku pull request otwiera go w N3 Code. Wyłącz, aby otwierać linki pull request jak każdy inny, na Twoim hoście gita.",
+  "71e70a5db6613c77": "Resetuj otwieranie pull requestów w N3 Code do wartości domyślnej",
+  "ff1d49fd6f5107b0": "Otwieraj pull requesty w N3 Code",
   "62017ef7b25bf4cd": "Ustawienia urządzenia niezapisane na wszystkich środowiskach",
   "1fa14cc049b3d8bc": ["Nie udało się zaktualizować ", ["environments"], "."],
   "b54d5742ca89d371": "Aktualizuj",
@@ -19223,7 +19309,7 @@
   "0d1271defa812dae": "Otwórz keybindings.json",
   "ba861fd9cbf4595e": "Połącz środowisko, aby zmieniać skróty klawiszowe.",
   "d2579ef5c9a5da83": "To połączenie może wyświetlać skróty klawiszowe, ale nie może ich zmieniać.",
-  "a996ec118e930b9d": "N3 Code does not recognize this condition yet. It can still be saved, but it may not match unless the runtime provides it.",
+  "a996ec118e930b9d": "N3 Code nie rozpoznaje jeszcze tego warunku. Da się go zapisać, ale może nie pasować, dopóki nie zapewni go środowisko uruchomieniowe.",
   "be1f3ea0fa490562": "Gdy oba warunki mogą wystąpić, wygrywa najnowszy pasujący skrót.",
   "bc73d7a0c9ccc021": "Popraw powyższe wyrażenie, aby dalej edytować wizualnie.",
   "7189314b73d9fe61": "Nieprzypisany",
@@ -19235,12 +19321,13 @@
   "67b629d0f2dcabdb": "Kiedy o to poproszę",
   "7649181bd2173f19": "Automatyczne",
   "a0027242afc82925": "Agenci nie wysyłają zespołowi T3 żadnych informacji zwrotnych.",
-  "e958587060690034": "When you ask, agents show you a short report about N3 Code and send it to the T3 team if you approve.",
-  "bad8b489a685c73e": "Agents also report N3 Code problems they hit on their own, such as a T3 tool that failed.",
+  "e958587060690034": "Gdy o to poprosisz, agenci pokazują Ci krótki raport o N3 Code i wysyłają go zespołowi T3, jeśli wyrazisz zgodę.",
+  "bad8b489a685c73e": "Agenci zgłaszają też samodzielnie napotkane problemy z N3 Code, na przykład narzędzie T3, które zawiodło.",
+  "7fb7ec3e37bcad13": "Nie udało się zapisać. Spróbuj ponownie.",
   "9d32746c0e493ffb": "Beta",
   "305873990baf4738": "Grupuj wątki panelu bocznego w foldery projektów. Przypięte wątki zostają na górze, a Uśpione i Dokończone pod folderami.",
   "ccc1e5c173b087a2": "Nieciekawy panel boczny (grupowanie po projekcie)",
-  "450a2adc716f74ab": "Trzymaj powiązane wątki tego komputera razem na pasku bocznym, z wątkami z innych projektów i komputerów. Jego agenci mogą odczytywać i zmieniać grupy. Włącz to dla każdego komputera. Gdy jest wyłączone, jego wątki zachowują grupy, ale nic ich nie pokazuje.",
+  "163de303cac06994": "Na pasku bocznym wybierz „Dodaj do grupy…” lub „Przenieś do grupy…” (w „Uporządkuj”, jeśli jest widoczne). Forki i wątki uruchomione przez agenta dołączają automatycznie. Subagenci pozostają osobno.",
   "2f50aa20dc2b1bf0": "Grupy wątków",
   "d15c3375b72fa1de": "Pokazuj wątki w folderach w dwóch wierszach: tytuł, a pod nim elementy, które umieścisz na karcie wątku na pasku bocznym w sekcji Wygląd.",
   "6601877529f4e924": "Wiersze folderów w dwóch liniach",
@@ -19255,13 +19342,18 @@
   "b02798098387a77e": "Przechowywane pominięte uruchomienia",
   "bb45f1f3e73b1a88": "Mieszane",
   "bfe8496c33b2169d": "Kompaktowanie w tle",
-  "9068a72148ad38a7": "Agents reach HTTP MCP servers through N3 Code, which signs them in and keeps the sign-in out of the agent's config. Servers signed in elsewhere sign in again here. Open threads switch over when their agent restarts.",
+  "9068a72148ad38a7": "Agenci łączą się z serwerami HTTP MCP przez N3 Code, który się na nich loguje i trzyma logowanie poza konfiguracją agenta. Serwery zalogowane gdzie indziej logują się tu ponownie. Otwarte wątki przełączają się po ponownym uruchomieniu agenta.",
   "889c35cc22f62748": "Brama MCP",
   "a9a30551ce8c448f": "Hosty urządzeń Simlock",
   "852caba091be79ab": "Na Macu nowe worktree są klonowane z checkoutu przechowywanego w folderze katalogu domowego T3, zamiast zapisywać każdy plik po kolei. Gdy nie jest to możliwe, używany jest zwykły checkout gita. Wyłączenie usuwa ten cache.",
   "eaa192350a5a77de": "Szybki checkout worktree",
   "c883c4e2a030429c": "Wybrane komputery używają różnych trybów informacji zwrotnej agentów.",
   "81db114dcfa23e26": "Informacje zwrotne agentów",
+  "6a1d62b29c4562f0": "Funkcje Labs nie są stabilne",
+  "d35a2f7b216acf35": "Wszystko w Labs jest wciąż w budowie. Te funkcje mogą się zmienić, przestać działać lub zniknąć w dowolnej aktualizacji, a niektóre działają na Twoich wątkach i maszynach.",
+  "66825eec862c9c1c": "Włącz tylko to, co chcesz wypróbować. Każdą z nich możesz później wyłączyć tutaj.",
+  "454bb336dd9f898e": "Wróć",
+  "0cba1f5dd57f69fe": "Rozumiem",
   "ec7623deed751c05": [
     "Udostępnij wątek gościowi, który ogląda go na żywo w przeglądarce i wysyła wiadomości przez Ciebie zatwierdzane. Wymaga T3 Connect: zaloguj się i powiąż ten komputer w",
     " ",
@@ -19273,7 +19365,7 @@
     ". Wyłączenie kończy wszystkie linki gości."
   ],
   "093573de4e076f4a": [
-    "Let the Device panel lease simulators and emulators from your own",
+    "Pozwól panelowi urządzeń dzierżawić symulatory i emulatory z Twojej własnej",
     " ",
     {
       "t": "a",
@@ -19281,14 +19373,14 @@
       "c": "Simlock"
     },
     " ",
-    "pool, added in",
+    "puli, dodanej w",
     " ",
     {
       "t": "Link",
       "i": 2,
-      "c": "Devices"
+      "c": "Urządzenia"
     },
-    ". An alpha that may change or break. N3 Code never installs Simlock."
+    ". Wersja alfa, która może się zmienić lub zepsuć. N3 Code nigdy nie instaluje Simlock."
   ],
   "3836976622328d61": "Co agenci tutaj mogą robić tam",
   "b20c269e7ad96f42": "Agent nigdy nie uzyska tam więcej dostępu niż wynika z jego trybu tutaj. Poniżej pełnego dostępu może zmieniać tylko wątki rozpoczęte przez to powiązanie, a nie własne wątki, projekty ani ustawienia tamtego komputera.",
@@ -19387,7 +19479,7 @@
   "03860d65c4052ab5": "Sprawdzanie, które komputery są już powiązane…",
   "6ae265d3fb660da8": "Nie udało się wczytać powiązanych środowisk",
   "0b6c86f601844b68": "Brak powiązanych środowisk",
-  "78ad7c9251501aa8": "Link another machine running N3 Code, such as a VPS, so agents here can launch and drive threads there.",
+  "78ad7c9251501aa8": "Powiąż inny komputer z uruchomionym N3 Code, np. VPS, aby agenci tutaj mogli tam uruchamiać wątki i sterować nimi.",
   "193ef0f7d070bed2": [["via"], " nie udało się pobrać kodu parowania z ", ["target"]],
   "bd3cdefd7c725f7f": "Zamiast tego podaj jego adres i kod parowania z niego.",
   "0e731b3862330fb5": "Nie udało się powiązać środowiska",
@@ -19419,9 +19511,9 @@
   ],
   "0c2beb684fd0c722": [["label"], " nie odpowiedział"],
   "e014a84bce535a32": [
-    "Revoke \"N3 Code · …\" in ",
+    "Odwołaj \"N3 Code · …\" w Udostępnianiu i dostępie ",
     ["label"],
-    "'s Sharing & access to end the session there too."
+    "'s, aby tam też zakończyć sesję."
   ],
   "135dc50eb50cd920": "Nie udało się zapomnieć powiązania",
   "130e51beb6cf5aad": "Powiąż środowisko",
@@ -19439,25 +19531,25 @@
   "0437f14dc850d81d": ["Preferencje obciążenia: ", ["environment"]],
   "a49a651079f9664d": "Nowe wątki we współdzielonych projektach uruchamiają się na komputerze z największą ilością wolnego CPU i pamięci, ważonym zgodnie z preferencjami każdego komputera.",
   "eee9cceb562f819c": "Nie udało się zmienić tego ustawienia.",
-  "e94c0891639a7c02": "Run agents on this computer. Turn off to use N3 Code only with remote environments.",
+  "e94c0891639a7c02": "Uruchamiaj agentów na tym komputerze. Wyłącz, aby używać N3 Code tylko ze zdalnymi środowiskami.",
   "6dae9abc78e31699": "Wyłączono. Agenci uruchamiają się tylko w zdalnych środowiskach.",
   "c876a52d35e9bda6": "Środowisko lokalne",
   "98f22d2462790e6b": "Wyłączyć środowisko lokalne?",
   "b0923967c1b81c03": "Włączyć środowisko lokalne?",
-  "40434989ad894614": "N3 Code will restart without running a server on this computer. Any agents and terminals running here will stop, and other devices will no longer be able to connect to this computer. Your projects, history, and remote environments are unaffected.",
-  "cff760be14246311": "N3 Code will restart and start running a server on this computer again.",
+  "40434989ad894614": "N3 Code uruchomi się ponownie bez serwera na tym komputerze. Wszyscy agenci i terminale działające tutaj się zatrzymają, a inne urządzenia nie będą już mogły łączyć się z tym komputerem. Twoje projekty, historia i zdalne środowiska pozostają bez zmian.",
+  "cff760be14246311": "N3 Code uruchomi się ponownie i zacznie znowu prowadzić serwer na tym komputerze.",
   "ad4c0dc7cb149010": "Uruchom ponownie i wyłącz",
   "6cf55bab5d92fa90": "Uruchom ponownie i włącz",
   "46d479d1b152442f": ["Zapisano ", ["server"]],
   "d4a54e392cc7b9aa": ["Dodano ", ["server"]],
   "f59c4eab59b5c8dd": "Dodaj serwer MCP",
   "d3262164682ff1f5": ["Edytuj ", ["server"]],
-  "9f00e32a7a719e9d": ["Add ", ["server"], " to N3 Code"],
-  "8ac8a1aa62fd38fe": "How N3 Code reaches it",
+  "9f00e32a7a719e9d": ["Dodaj ", ["server"], " do N3 Code"],
+  "8ac8a1aa62fd38fe": "Jak N3 Code się z nim łączy",
   "b9c4c7d3dfe7987e": "Rejestracja klienta",
   "e97d4e7821636f8b": "Zapisano. Wpisz, aby zastąpić.",
   "29dd981bf838aad1": "Tylko jeśli klient go ma",
-  "620eb5799fc74942": ["N3 Code doesn't keep these settings: ", ["settings"], "."],
+  "620eb5799fc74942": ["N3 Code nie zachowuje tych ustawień: ", ["settings"], "."],
   "be21b2f58d2e4c60": "Nazwa nagłówka",
   "1894118c5ac15892": "Nazwa zmiennej",
   "3bcdb4aa83c99ebf": "Wartość",
@@ -19465,7 +19557,7 @@
   "9d81377ebcc1ad8c": ["Wartość ", ["name"]],
   "305dbd9eab931373": "Usuń nagłówek",
   "a8f1086a51ee475d": "Usuń zmienną",
-  "5c9ef69534a1339b": "Every agent gets it from N3 Code. The agent's own config stays as it is.",
+  "5c9ef69534a1339b": "Każdy agent dostaje go od N3 Code. Własna konfiguracja agenta pozostaje bez zmian.",
   "c6441dec648218e1": "Każdy agent w tym środowisku go dostaje.",
   "dc634d8a4725cea7": "URL",
   "4b38d6d240fa28ea": "Argumenty, jeden na wiersz",
@@ -19485,15 +19577,15 @@
   "8bc4b2121710b2ea": "Rejestracja klienta",
   "5f35cdb6701a255d": "Automatyczna",
   "503855211a14e0ae": "Ręczna",
-  "46b76883e2bee01d": "Use a client you registered with the server, for servers such as Google's that don't let N3 Code register one.",
-  "fadcbcfd4a5cd050": "N3 Code registers a client itself when the server signs in with OAuth and allows it.",
+  "46b76883e2bee01d": "Użyj klienta zarejestrowanego na serwerze, dla serwerów takich jak Google, które nie pozwalają N3 Code zarejestrować własnego.",
+  "fadcbcfd4a5cd050": "N3 Code sam rejestruje klienta, gdy serwer loguje przez OAuth i na to pozwala.",
   "43c1f0f9ff920a00": "ID klienta",
   "c684ff9c409fc8c0": "Sekret klienta",
   "2645be659a9140fb": "Wystawca, jeśli inny niż serwer",
   "7cdd2d273988c65d": "Endpoint tokenów, jeśli nie pod adresem wystawcy",
   "ef9d2fa913e924e7": "Ten serwer MCP już nie istnieje.",
   "27b44316eab62b46": "Dodaj serwer",
-  "f8bfcf94b91c348e": "N3 Code already has a server with this name.",
+  "f8bfcf94b91c348e": "N3 Code ma już serwer o tej nazwie.",
   "d5ae1220fef464ca": "Użyj małych liter, cyfr, - i _, zaczynając od litery.",
   "b8f689eb90bde889": "Wpisz polecenie, które uruchamia serwer.",
   "5997d8db800cf069": "Wpisz URL serwera.",
@@ -19541,20 +19633,20 @@
   "003aa9115365f752": "Sortuj według",
   "736406a96ddadcd8": "Tylko pobrane",
   "f124d31daa306eb8": [
-    "We do not recommend managing multiple ",
+    "Nie zalecamy zarządzania wieloma kontami ",
     {
       "i": 1,
       "v": "v"
     },
-    " accounts in N3 Code.",
+    " w aplikacji N3 Code.",
     " ",
     {
       "t": "a",
       "i": 2,
-      "c": "More info"
+      "c": "Więcej informacji"
     }
   ],
-  "a97ff12b8b73629d": "System alerts when a thread finishes, fails, or needs input or approval. Applies to this device while N3 Code is open.",
+  "a97ff12b8b73629d": "Alerty systemowe, gdy wątek się zakończy, zakończy się niepowodzeniem albo wymaga danych lub zatwierdzenia. Dotyczy tego urządzenia, gdy N3 Code jest otwarty.",
   "8f3543ce0f2efc8f": "Powiadomienia wymagają obsługiwanej przeglądarki przez HTTPS lub aplikacji pulpitowej. Sam dźwięk nadal jest dostępny.",
   "ef17f1556922239b": "Powiadomienia są niedostępne w tej przeglądarce. Sam dźwięk nadal jest dostępny.",
   "9ee6f063bf6f5ed6": "Zezwól na powiadomienia w ustawieniach przeglądarki lub systemu, a potem wybierz tę opcję ponownie. Sam dźwięk nadal jest dostępny.",
@@ -20028,7 +20120,7 @@
   "49c842ce00271970": "Ścieżka do pliku binarnego Kiro CLI.",
   "8c50f508a32ef536": "Ścieżka do pliku binarnego Muse Code na tym środowisku. Zaloguj się przez muse login na tym hoście.",
   "55c5e772a15a272b": "Ścieżka do pliku binarnego OpenCode.",
-  "1bbd9efb802fab4b": "Leave blank to let N3 Code spawn the server when needed.",
+  "1bbd9efb802fab4b": "Zostaw puste, aby N3 Code uruchamiało serwer w razie potrzeby.",
   "85ed7d87f9d82e97": "Przechowywane osobno na hoście.",
   "05100e67460b0231": "Ścieżka do pliku binarnego agenta kodującego Pi.",
   "0cd1d572e8d4d0de": "Dodatkowe argumenty CLI przekazywane do pi --mode rpc przy starcie sesji.",
@@ -20076,7 +20168,7 @@
   "e466d65f3252de93": ["Nie udało się zaktualizować ", ["provider"]],
   "f3d22b20bb1626fd": "Nie udało się uruchomić polecenia aktualizacji dostawcy.",
   "bf8dc75bfb03ff52": "Nie udało się zaktualizować instancji dostawcy",
-  "ad934e079ca6198e": "This environment does not support this setting. Update N3 Code on it.",
+  "ad934e079ca6198e": "To środowisko nie obsługuje tego ustawienia. Zaktualizuj na nim N3 Code.",
   "169deb753849aaea": ["Usunąć instancję dostawcy ", ["provider"], "?"],
   "c7cbf68c5346e288": "Nie udało się usunąć instancji dostawcy",
   "e2b388715f77b641": "Dostawca usunięty, ale zarządzane pliki pozostały",
@@ -20264,7 +20356,7 @@
   "a7ed9f047a895afc": "Pomijaj bloki kodu podczas czytania",
   "c4bc14284dfb850e": "Podgląd",
   "327315889483ee44": "Odtwórz krótką próbkę z użyciem wybranego dostawcy mowy.",
-  "babf7f86d29bd29d": "This is N3 Code. Your agent’s response is ready to read aloud.",
+  "babf7f86d29bd29d": "To jest N3 Code. Odpowiedź Twojego agenta jest gotowa do przeczytania na głos.",
   "95be9183d2878d55": "Zatrzymaj podgląd",
   "92d17671e6a4dff8": "Odtwórz podgląd",
   "41713934f94f2521": [
@@ -20310,7 +20402,7 @@
   "172bd168010e1783": "Żaden model mowy nie pasuje.",
   "15cf1e5f6faf65ee": "Żaden głos nie pasuje.",
   "add9fe899cdbb545": "Połącz się z tym środowiskiem, aby zmienić jego nazwę.",
-  "644534f8a5892f9c": "Update N3 Code on this environment to rename it.",
+  "644534f8a5892f9c": "Zaktualizuj N3 Code w tym środowisku, aby zmienić jego nazwę.",
   "d9b307729a2ddeaf": "Nazwa komputera",
   "7a5b4572ef7aeae7": "Zmień nazwę środowiska",
   "5316e9d9a5da0eb9": [["value"], "s"],
@@ -20567,7 +20659,7 @@
   "62af7bbbac72b205": "T3 Connect jest włączone. Dostępność nie została jeszcze sprawdzona.",
   "fecead165d17a845": "T3 Connect jest poza synchronizacją. To środowisko jest powiązane tylko w celu publikowania aktywności agenta, więc inne urządzenia nie mogą się połączyć. Włącz T3 Connect, aby to naprawić.",
   "96c9afd98d0a44c0": "To środowisko zostało usunięte z T3 Connect. Uruchom `t3 connect link` na hoście, aby powiązać je ponownie.",
-  "521c7315145660a4": "Run `t3 connect link` on the host, then restart N3 Code there.",
+  "521c7315145660a4": "Uruchom `t3 connect link` na hoście, a następnie uruchom tam ponownie N3 Code.",
   "6e2e0ba1e1976ebf": "Zaloguj się, aby wysyłać aktywność do powiadomień mobilnych i Live Activities.",
   "ca17332d83eb1bd3": "Wysyła aktywność do powiadomień mobilnych i Live Activities bez T3 Connect.",
   "d7034d415686736e": "Publikuj aktywność agenta do klientów mobilnych",
@@ -20692,7 +20784,7 @@
   "4f24fa4f183c947d": "Nieprawidłowy interwał",
   "20ff7cde5d7004c3": "Podaj interwał wynoszący co najmniej minutę.",
   "5e234c337a1af33b": "Jednorazowo nie jest tutaj dostępne",
-  "e777818cccebb35a": "This environment runs an older N3 Code. Update it to schedule a one-time task, or pick another schedule.",
+  "e777818cccebb35a": "To środowisko uruchamia starszy N3 Code. Zaktualizuj go, aby zaplanować zadanie jednorazowe, lub wybierz inny harmonogram.",
   "99799e968e7056d2": "Ścieżka checkoutu jest wymagana",
   "cab08d42617e77cc": "Podaj ścieżkę checkoutu, w którym uruchamiać.",
   "e9cb2528597b7ea5": "Nie udało się zapisać zaplanowanego zadania",
@@ -20843,12 +20935,12 @@
   "89f807b5e63060fe": "Przełącz widoczność konta",
   "c65abbd37077ac5b": ["Nieobsługiwany dostawca (", ["kind"], ")"],
   "cede17d65bd9dd7b": [
-    "Update N3 Code on ",
+    "Zaktualizuj N3 Code na ",
     {
       "i": 1,
       "v": "v"
     },
-    " to manage its secret providers."
+    " i zarządzaj jego dostawcami sekretów."
   ],
   "13d4f258e93f1dc1": "Połącz środowisko, aby zarządzać dostawcami sekretów, które odczytują jego zmienne dostawcy.",
   "88466f5a03be2419": "Ustawienie dla całego środowiska. Wybierz środowisko, aby je zmienić.",
@@ -21195,9 +21287,10 @@
   "bc3bebe2f976680a": "Updated to scriptc by Vercel by Jason Kneen. Unofficial fork of T3 Code.",
   "f21837892a7c1322": "Zobacz swoje agenty, zaimportuj projekty i skonfiguruj telefon.",
   "4caaafb5bd6e5556": "Informacje prawne",
-  "5afa8e32a8cb8f0d": "How we handle your data, including the pseudonymous product usage data N3 Code collects.",
+  "5afa8e32a8cb8f0d": "Jak postępujemy z Twoimi danymi, w tym z pseudonimowymi danymi o użytkowaniu produktu, które zbiera N3 Code.",
   "839480a750be0623": ["Jak przetwarzamy Twoje dane. ", ["telemetryOff"]],
-  "3a8689bb3be332c4": "Notices for dependencies, assets, and optional tools used by N3 Code.",
+  "3a8689bb3be332c4": "Uwagi o zależnościach, zasobach i opcjonalnych narzędziach używanych przez N3 Code.",
+  "bfd4ecb7c3b3287e": "Otwórz stronę pobierania",
   "e39a57514be028e9": "Przegląd",
   "7c0512387c3a42ea": "Stable",
   "3476687eaa175b32": "Nightly",
@@ -21403,6 +21496,18 @@
   "776b57ff6b80a04d": "Szukaj w ustawieniach",
   "9576ed9e37ba8a78": "Wyczyść wyszukiwanie ustawień",
   "df39fd80b3b9e7e7": "Wyniki wyszukiwania ustawień",
+  "88159ef0732ea254": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " serwer MCP wymaga uwagi"],
+        "other": ["Serwery MCP wymagające uwagi (", ["count"], ")"],
+        "few": [["count"], " serwery MCP wymagają uwagi"],
+        "many": [["count"], " serwerów MCP wymaga uwagi"]
+      }
+    ]
+  ],
   "be82bbfef472ab44": "Nie znaleziono ustawień",
   "6dc60d2bf74253b3": "Pokaż wszystkie elementy nawigacji",
   "4ffc7bec32e0b867": ["Elementy nawigacji: włączone ", ["enabled"], " z ", ["total"]],
@@ -21562,7 +21667,7 @@
   "7c4ba57761477cff": "Nie udało się zezwolić na przechwytywanie tekstu aplikacji",
   "f39eb68f8fe1edc6": "Nie udało się sprawdzić tego skrótu.",
   "33de3826e1268c6a": "Naciśnij swój skrót. Esc anuluje.",
-  "e3358256b16f0d8f": ["N3 Code already uses this for \"", ["command"], "\"."],
+  "e3358256b16f0d8f": ["N3 Code używa już tego dla \"", ["command"], "\"."],
   "eb34ce091b425e55": "Sprawdzanie skrótu…",
   "8babdbdd84de9c84": "Gotowe do zapisania.",
   "3f6cbae9912730a2": "Wypróbuj skrót, np. Ctrl+Shift+2.",
@@ -21601,7 +21706,7 @@
   "2d192f49e02b8859": "Dostęp",
   "17c269657b2c23a1": "Skrót",
   "1815b62081d354ef": "Zainstaluj rozszerzenie",
-  "cf1bc32c664f89c1": "The N3 Code GNOME extension lets you capture other windows and bring them into your draft. Sign out once after installing.",
+  "cf1bc32c664f89c1": "Rozszerzenie GNOME N3 Code pozwala przechwytywać inne okna i przenosić je do Twojego szkicu. Wyloguj się raz po instalacji.",
   "08a52827eb121ee5": "Rozszerzenie zainstalowane",
   "82803d4b15897dd5": "Zapisz swoją pracę, a następnie wyloguj się i zaloguj ponownie. Twoja konfiguracja poczeka tutaj.",
   "7fa9827113b721e0": "Zaktualizuj rozszerzenie",
@@ -21609,13 +21714,13 @@
   "c0b46f14d6e28750": "Zezwalaj na rozszerzenia GNOME",
   "18d968335ebca0e2": "Otwórz GNOME Extensions i włącz rozszerzenia, a następnie sprawdź ponownie.",
   "9f3f07294dea7d56": "Włącz rozszerzenie",
-  "697d410be806153e": "Enable N3 Code SnapShots to start capturing windows.",
+  "697d410be806153e": "Włącz N3 Code SnapShots, aby zacząć przechwytywać okna.",
   "a89203266254bb69": "Przechwytywanie jest gotowe",
   "f9e09253d998c3a3": "Następnie wybierz swój skrót.",
   "76a265aaea458a65": "Automatyczne przechwytywanie jest niedostępne",
   "a34017c7bb90d72b": "Użyj opcji Zrób snapshot z palety poleceń, aby wybrać okno.",
   "9368ba432b822921": "Nie udało się skonfigurować rozszerzenia",
-  "ece0f1693c87513f": "Check N3 Code SnapShots in GNOME Extensions, then try again.",
+  "ece0f1693c87513f": "Sprawdź N3 Code SnapShots w GNOME Extensions, a następnie spróbuj ponownie.",
   "b330a212b79494e3": "Spróbujmy ponownie",
   "b2ade4e31e35e148": "Nie udało się sprawdzić snapshotów. Spróbuj ponownie, aby kontynuować.",
   "40ad1b4baf743921": "Sprawdź dostęp przechwytywania",
@@ -21624,7 +21729,7 @@
   "0cc7fef8947a1735": "Spróbuj przeinstalować pomocnika przechwytywania, a następnie sprawdź ponownie.",
   "09b4a36d585552d2": "Zaktualizuj pomocnika przechwytywania",
   "b360e6afc4560223": "Zezwalaj na snapshoty",
-  "51bc63c0b44f2e49": "N3 Code's capture helper lets you capture other apps and return to your draft. It's included with N3 Code.",
+  "51bc63c0b44f2e49": "Pomocnik przechwytywania N3 Code pozwala przechwytywać inne aplikacje i wracać do Twojego szkicu. Jest dołączony do N3 Code.",
   "1c17416799e52ded": "Wybieraj okno za każdym razem",
   "83c414f0c86928ae": "Twój pulpit nie obsługuje automatycznego przechwytywania. Zamiast tego będziesz wybierać okno do przechwycenia.",
   "f23678ed61f02362": "Twój pulpit może poprosić o uprawnienie przy pierwszym przechwyceniu.",
@@ -21655,7 +21760,7 @@
   "065d4e8c98bf7fd1": "Przeinstaluj pomocnika",
   "96f626130ea0ccc5": "Przechwytywanie wymaga uwagi. Wróć, aby sprawdzić dostęp.",
   "435b1ca4e061c17d": "Nie udało się ukończyć tego kroku. Spróbuj ponownie albo zajrzyj do sekcji Zaawansowane po pomoc.",
-  "adbfc9db0b8b6009": "Included with N3 Code. No download needed.",
+  "adbfc9db0b8b6009": "Dołączone do N3 Code. Bez pobierania.",
   "e67452f247cc5272": "Wyłącz rozszerzenie",
   "199401965e68b97b": "Usuń pomocnika przechwytywania",
   "1da20f6040c60f86": [
@@ -22200,7 +22305,6 @@
   "bd4222786f070821": "Usuwaj zapisane przechwyty przeglądarki po tylu dniach. Starsze linki do przechwytów już się nie otworzą.",
   "2c7c50c2fa083703": "Usuwaj stare rotowane logi",
   "9b4cb2120752a649": "Usuwaj nieaktywne rotowane pliki logów po tylu dniach. Bieżące logi są zachowywane.",
-  "80d58a3fd4e4212a": "Projekt",
   "de770505be25f1ff": "Folder",
   "ada7b9a4d96959d2": "Wątek",
   "3c0300c97b7abfeb": [
@@ -22517,7 +22621,7 @@
   "2d5c2ae988aab0e2": "Ten plik motywu jest nieprawidłowy.",
   "e0dba26c06830eb7": "Wybierz pliki",
   "7a0519cb192a9918": "Czytanie…",
-  "c5cc3ec35033c392": "Drop N3 Code or VS Code .json files",
+  "c5cc3ec35033c392": "Upuść pliki .json N3 Code lub VS Code",
   "d9b33fc9ec6e71e5": "Dodaj motyw",
   "bd980445dcea2bc1": "albo zaimportuj plik",
   "00980f2deaad3a4c": "JSON motywu",
@@ -22660,25 +22764,28 @@
   "4a1a459e284d0d3e": "Ograniczaj tytuły do kilku słów. Zaczynaj od głównego tematu.",
   "66029954dc3532cb": "Serwery MCP",
   "c5f83d20a9dc96d6": "Serwery MCP dotyczą całego środowiska. Wybierz Wszystkie projekty, aby je zmienić.",
-  "f0636125267e255b": ["Nie udało się wylogować z ", ["server"]],
-  "7f29049c25857579": ["Wylogowano z ", ["server"]],
+  "969c6dfdfacd5f51": "Wymaga uwagi",
+  "7acaee18e3a7470e": ["Wymagane logowanie w ", ["provider"]],
+  "30a9a76e5bc07697": ["Nie udało się uruchomić w ", ["provider"]],
   "50c4ca8304c74866": ["Nie udało się usunąć ", ["server"]],
   "e63d54d19bfab6c5": ["Usunięto ", ["server"]],
+  "903283fb59559453": ["Usuń ", ["server"], " z N3 Code"],
+  "68175de4e6df4d1d": ["Usunąć ", ["server"], "?"],
+  "f0636125267e255b": ["Nie udało się wylogować z ", ["server"]],
+  "7f29049c25857579": ["Wylogowano z ", ["server"]],
   "3945df5ce3096fc9": ["Wyloguj z ", ["server"]],
   "ca1bdac0c5379462": ["Sprawdź ponownie ", ["server"]],
-  "4f9386d0bebc066a": ["Więcej dla ", ["server"]],
-  "68175de4e6df4d1d": ["Usunąć ", ["server"], "?"],
-  "2354a8fa6832f30f": ["Włącz ponownie ", ["server"], " dla agentów w T3 Code"],
+  "2872d9a8f29a598d": ["Włącz ponownie ", ["server"], " dla agentów w N3 Code"],
   "ed16b7112186fcee": "Znalezione u Twoich agentów",
   "ac0e43322ffe0fa7": "Pokaż serwery z",
-  "f310ffb23c352d78": "Already in N3 Code.",
-  "56729fea170f921e": "Uses SSE, which N3 Code doesn't support.",
+  "f310ffb23c352d78": "Już w N3 Code.",
+  "56729fea170f921e": "Używa SSE, którego N3 Code nie obsługuje.",
   "62f675cebd956a18": "Wyłączony",
-  "502a14b8b0c669e6": "Turned off in settings. N3 Code still holds its sign-in.",
+  "502a14b8b0c669e6": "Wyłączony w ustawieniach. N3 Code nadal przechowuje logowanie.",
   "0462bb0803bc46c8": "Lokalny",
-  "1615f961ef3e28d9": "Runs on this machine. N3 Code still holds its sign-in.",
+  "1615f961ef3e28d9": "Działa na tym komputerze. N3 Code nadal przechowuje logowanie.",
   "4fb23f60717d69d3": "Zwykłe HTTP",
-  "ef507b3a7c6e09b0": "Plain HTTP to another machine; N3 Code won't send it a sign-in. N3 Code still holds its sign-in.",
+  "ef507b3a7c6e09b0": "Nieszyfrowane HTTP do innego komputera; N3 Code nie wyśle tam logowania. N3 Code nadal przechowuje logowanie.",
   "eb18941d08cbd941": "Nieosiągalny",
   "56f2dbd498ad43c7": "Nie udało się z nim połączyć, aby sprawdzić logowanie.",
   "6e26e63dc5feafca": "Używa nagłówków",
@@ -22686,7 +22793,7 @@
   "599789f783e8fee1": "Bez logowania",
   "9eac33b5dfe37339": "Nie wymaga logowania. Każdy agent go dostaje.",
   "df44fd2648fe2216": "Działa na tym komputerze; agenci uruchamiają go sami.",
-  "c990f0cd1a511f47": "Plain HTTP to another machine; N3 Code won't send it a sign-in.",
+  "c990f0cd1a511f47": "Nieszyfrowane HTTP do innego komputera; N3 Code nie wyśle tam logowania.",
   "87f474254f5564fe": "Wyłączony w ustawieniach.",
   "d7bf7c4fdd617190": "Sprawdzanie serwerów MCP…",
   "0b5843cf39b250c2": "Nie udało się sprawdzić serwerów MCP",
@@ -22702,11 +22809,12 @@
   "1513719fec2eab1c": "Zalogowane",
   "09699211838572a5": "Wymagają logowania",
   "4cfc9c05b5b568d7": "Inne serwery",
+  "e9166f1347950b07": "Agenci w N3 Code przestaną wczytywać ten serwer. Oryginalna konfiguracja pozostanie bez zmian. Możesz go ponownie włączyć w sekcji „Znalezione u Twoich agentów”.",
+  "84fc07a620edca47": "N3 Code wyloguje Cię, chyba że inna konfiguracja korzysta z tego logowania.",
+  "c68a32f191d2278e": "Agenci przestają go dostawać od N3 Code.",
   "ce3e67b64d87bb9c": "Wylogowywanie…",
-  "224596b5f7738aae": "Agents stop getting it from N3 Code, and N3 Code signs out of it.",
-  "c68a32f191d2278e": "Agents stop getting it from N3 Code.",
   "6e033e6754f40bdd": "Włącz",
-  "aef37baf4a22624f": "Servers from your agents' own configs. Adding one copies it to N3 Code without changing their files.",
+  "aef37baf4a22624f": "Serwery z własnych konfiguracji Twoich agentów. Dodanie kopiuje serwer do N3 Code bez zmieniania ich plików.",
   "7d15dc75ec276b91": "Odczytywanie konfiguracji agentów…",
   "14f96c8b70800339": "Nie udało się odczytać konfiguracji agentów",
   "afa0931235ed3081": "Nie znaleziono serwerów MCP",
@@ -22759,7 +22867,7 @@
   ],
   "203b0c7de6b8a59b": ["Przełączyć na ", ["label"], "?"],
   "b12bea69716ccd10": "Aktualizacje tej aplikacji są tu wyłączone, więc przeinstaluj ją sam, aby przełączyć.",
-  "0314eea0fc4d1bee": "If N3 Code does not reopen after it restarts, open it again.",
+  "0314eea0fc4d1bee": "Jeśli N3 Code nie otworzy się ponownie po restarcie, otwórz go jeszcze raz.",
   "af1ffbe630449b72": ["Przełącz na ", ["label"]],
   "3f2a49a89d19f97d": [
     "Przełącz na ",
@@ -22983,12 +23091,11 @@
   "d0e96f3fe761fab8": "Niestandardowy punkt końcowy API",
   "8666717172688da8": "Sprawdzanie statusu dostawcy",
   "e855a298a345f695": "Oczekiwanie, aż serwer zgłosi szczegóły instalacji i uwierzytelnienia.",
-  "64d4062234157f19": "This provider is installed but disabled for new sessions in N3 Code.",
+  "64d4062234157f19": "Ten dostawca jest zainstalowany, ale wyłączony dla nowych sesji w N3 Code.",
   "0e32cc7d63961210": "Nie znaleziono",
   "f07b905ec4f8c3cb": "Nie wykryto CLI w PATH.",
   "08edaeb8f59af541": ["Brak uwierzytelnienia · ", ["method"]],
   "95ed222ecd6d69b3": "Zainstalowano · logowanie niesprawdzone",
-  "969c6dfdfacd5f51": "Wymaga uwagi",
   "847d799e8022d258": "Dostawca jest zainstalowany, ale serwer nie mógł go w pełni zweryfikować.",
   "93195db6f63012c0": "Niedostępne",
   "0beaafddbbdc15ea": "Dostawca nie przeszedł sprawdzeń startowych.",
@@ -23124,7 +23231,7 @@
   "97159b8f9c3349a4": "użycie limit limit zapytań reset odzyskaj kontynuuj",
   "cac7d70a0cd22347": "ukryj zwiń uruchomione monitorowane wątki skrzynka panel boczny półka",
   "743dda5e37bdd614": "beta foldery drzewo projektu klasyczny panel boczny",
-  "cb6e8342b756a092": "beta grupa powiązane wątki panel boczny komputery",
+  "5e44213d3518a6cd": "beta grupa powiązane wątki panel boczny komputery dodaj do grupy przenieś do grupy organizuj uporządkuj według tematu projekty forki subagenci",
   "43eeee8c6cc810b8": "beta nudny panel boczny foldery wiersze wielolinijkowe gałąź pull request szczegóły",
   "0419a86dcbff1088": "beta popout odłącz pływające osobne wątek okno",
   "87826b0c9c56666e": "ukryj wywołania narzędzi komendy edycje wyszukiwania dziennik pracy aktywność cichy czat zen tylko ostateczne odpowiedzi",
@@ -23372,7 +23479,7 @@
   "5d79960ab601b701": "Wybierz skrót",
   "2fbd421139ce3c29": "Wstecz",
   "c4828c33d09ed09c": "Do przodu",
-  "e94be7d408abd780": "N3 Code home",
+  "e94be7d408abd780": "Strona główna N3 Code",
   "aba2fe3ecdb4e1ed": [
     [
       "count",
@@ -23392,11 +23499,10 @@
   "559c03ba240f117f": "Serwer tego komputera nie jest jeszcze połączony",
   "4f9941ad8ed5c541": "Spróbuj ponownie, kiedy się połączy.",
   "9a31dcf7a4717ebd": ["Nie udało się dodać „", ["name"], "”"],
-  "0d16dd05f3d9e30e": "N3 Code could not read the folder's path.",
+  "0d16dd05f3d9e30e": "N3 Code nie mógł odczytać ścieżki folderu.",
   "975137f883225ea8": "Tylko foldery można dodawać jako projekty",
   "b1334089f58d4000": "Upuść pliki na wątek, aby je załączyć.",
   "ba96aa0a018ba351": "Upuść foldery, aby dodać projekty",
-  "48fd5559566d388a": "Odrzuć powiadomienie",
   "8331636ba4228be0": [["agent"], " (współdzielony)"],
   "c153f5c952ec25fd": [
     [
@@ -23452,8 +23558,9 @@
   "cc68f10e6c5a1150": "Agenci ciągle czekają, aż system zwolni pamięć, więc mogą przestać odpowiadać. Zatrzymanie największego agenta pomoże pozostałym.",
   "86bfd4007360f1b2": "Gdy dysk się zapełni, agenci przestaną działać. Usuń niepotrzebne worktree.",
   "8e72799d8813d30d": [
+    "Zostało ",
     ["free"],
-    " left where N3 Code keeps its data and worktrees. Agents fail once it is full. Remove worktrees you no longer need."
+    " tam, gdzie N3 Code trzyma dane i worktree. Gdy miejsce się skończy, agenci przestaną działać. Usuń niepotrzebne worktree."
   ],
   "79c1175191d93fb9": "Praca przez większość czasu czeka na wolny procesor, więc agenci i kompilacje działają wolno.",
   "a6932d527b6e3772": "Praca przez większość czasu czeka na odczyty i zapisy dysku, więc agenci działają wolno.",
@@ -23494,6 +23601,17 @@
     ]
   ],
   "0d3c18666db35887": ["Działania dla grupy ", ["name"]],
+  "9440a93941cd8f94": "Konfigurowanie",
+  "9d97a7f9e1151ede": "Cel",
+  "a64bf8a49e0b84ca": "Pracuje",
+  "9842880493c5d4b3": "Czeka",
+  "4e36ecfa529e06a6": "Zatwierdzenie",
+  "853f8ef3cf7eddc8": "Wejście",
+  "6a2627f2d443b9d1": "Żądanie",
+  "4e2cda7e59c8b279": "Ograniczone",
+  "f2c2d92538d121a6": "Niepowodzenie",
+  "615d2fdc0a93bb24": "Obudzony",
+  "3289313a9cc92802": "Gotowe",
   "fff4e0dabbb7668d": "Nowy wątek w grupie",
   "e63f39d2dec63ede": "Odepnij grupę",
   "9f574222c0dc9b59": "Przypnij grupę",
@@ -23533,17 +23651,6 @@
   ],
   "5b43574dce682f85": "Wystąpił błąd",
   "f923e3ed6cf7fd31": "Uśpij wątek",
-  "9440a93941cd8f94": "Konfigurowanie",
-  "9d97a7f9e1151ede": "Cel",
-  "a64bf8a49e0b84ca": "Pracuje",
-  "9842880493c5d4b3": "Czeka",
-  "4e36ecfa529e06a6": "Zatwierdzenie",
-  "853f8ef3cf7eddc8": "Wejście",
-  "6a2627f2d443b9d1": "Żądanie",
-  "4e2cda7e59c8b279": "Ograniczone",
-  "f2c2d92538d121a6": "Niepowodzenie",
-  "615d2fdc0a93bb24": "Obudzony",
-  "3289313a9cc92802": "Gotowe",
   "915c92ecde05b381": "Oczekujące",
   "5d951bbad16901a1": "Przypięty",
   "c44f94c59e5d5430": [
@@ -23655,6 +23762,11 @@
   "f2b9f0ec0a0cdd88": "Nie udało się rozpocząć pobierania aktualizacji",
   "090e7070ddac5217": "Sprawdzanie aktualizacji…",
   "8c7ca771b5379228": "Nie udało się zaktualizować wszystkiego",
+  "f463760dbdf1e4fa": [
+    "Zaktualizuj ręcznie T3 Code do wersji ",
+    ["version"],
+    " na tym komputerze."
+  ],
   "59872434619c8cae": [["tooltip"], ": ", ["detail"]],
   "27800417c1db21cd": "Informacje o wydaniu aktualizacji",
   "9dd53d8800e2c835": "Wersja Intel na Apple Silicon",
@@ -23796,7 +23908,7 @@
   "3d9a2f6b9c114039": "Dostawcy",
   "f4baf8deafbb227d": "Pominięte",
   "f938bb483eb3d189": "uruchamia się ponownie jako ostatni",
-  "2e36e343f2da96ee": "update N3 Code on that machine",
+  "2e36e343f2da96ee": "zaktualizuj N3 Code na tym komputerze",
   "4a537961b4c9ed6d": "niepołączony",
   "b65827a0bb2842d9": "wymaga ręcznej aktualizacji",
   "034c3b83bc55849a": ["na kanale ", ["channel"]],
@@ -24104,11 +24216,11 @@
   "a7be9c004ebea0fa": ["Nie wróciła po ", ["minutes"], " minutach"],
   "2d7f09fb99b5c4a9": "Aktualizacja nie została zastosowana",
   "d66908068df84c36": [
-    "N3 Code is still on ",
+    "N3 Code jest nadal na ",
     ["current"],
-    ". Install ",
+    ". Zainstaluj ",
     ["version"],
-    " again from the update button."
+    " ponownie z przycisku aktualizacji."
   ],
   "9e415f0ae5ad30e1": "Aktualizacja dostawcy przerwana",
   "aed147971ae54e39": "Nie udało się skopiować",
@@ -24136,13 +24248,13 @@
   "e7bc1ae8c3cc7ad1": [["step"], ", krok ", ["number"], ", ", ["summary"]],
   "714f828e9d55616b": [["step"], ", krok ", ["number"]],
   "8d802467f2a7f93b": "Pokazać użycie agentów?",
-  "a42890422f2a32fc": "N3 Code reads these from each agent, system-wide. Pick which agents to allow.",
+  "a42890422f2a32fc": "N3 Code odczytuje te dane z każdego agenta w całym systemie. Wybierz, którym agentom na to pozwolić.",
   "d0eb90f0a42166b7": "Nie zezwalaj",
   "c23c1f8ee3808edb": "Zezwól",
   "bdce0ad68690fdc1": "Odczytuje historię sesji oraz dane logowania, aby przypisać limity do Twojego konta i zapytać Anthropic o Twoje kredyty resetu.",
   "693a46777fff9c2c": "Odczytuje bazę danych użycia oraz klucz Go, aby zapytać OpenCode o Twoje limity Go.",
   "642b2fc0473884a4": "Odczytuje historię konwersacji oraz dane logowania, aby zapytać Google o Twoje limity.",
-  "d40c45a333231908": "Asks Grok Build for your account's usage, using the API key you gave N3 Code.",
+  "d40c45a333231908": "Pyta Grok Build o użycie Twojego konta przy użyciu klucza API podanego w N3 Code.",
   "dd05e52097323d6a": "Odczytuje historię sesji.",
   "7c9ec5cf59c9dbda": "Przed tempem: zużywanie szybciej niż mija okno",
   "5c8b7faca2aff2b3": "W tempie okna",
@@ -24200,8 +24312,6 @@
   "41f3328940bf1211": ["Konto ", ["initials"]],
   "21fbd82ecb2862c7": "Plan",
   "542b6cc324265cb6": "Przez",
-  "1d28859f957f9a4b": "Wykorzystano",
-  "b542cf2e60ab1a0a": "Zostało",
   "d842db45f35ec58e": "Resetuje się",
   "e686e0ac1986b577": "Równe tempo",
   "4817dcff4ca87b3a": ["Do tej pory wykorzystano ", ["elapsed"], "%"],
@@ -24236,7 +24346,7 @@
       "v": "v"
     }
   ],
-  "467c47e43b0a45fc": "N3 Code cannot show limits for ChatGPT connections. View your usage in ChatGPT, or use a Codex CLI subscription login to see limits here.",
+  "467c47e43b0a45fc": "N3 Code nie może pokazać limitów dla połączeń ChatGPT. Sprawdź użycie w ChatGPT albo użyj logowania subskrypcją Codex CLI, aby zobaczyć limity tutaj.",
   "8bd6f07136317c8f": "Żaden dostawca w wybranych środowiskach nie raportuje limitów subskrypcji.",
   "d57eef71f53204b9": "Koszt",
   "794c799ae95f95cd": "Bez ceny",
@@ -24427,6 +24537,7 @@
   "28b61d66af6934a2": "Odczyt cache",
   "8a51da6d48b38844": "Zapis cache",
   "0d0ebe731397aaf5": "Wyjście",
+  "df402692553d8fd4": "Pozostałe wyjście",
   "d1d1a52cef61e4ec": "Standard",
   "713e62905a105d79": "Szybki",
   "b451c62a2d45932a": "Ultra szybki",

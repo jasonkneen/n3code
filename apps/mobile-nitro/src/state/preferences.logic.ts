@@ -1,3 +1,7 @@
+import {
+  DEFAULT_THREAD_SWIPES,
+  ThreadSwipePreferences,
+} from "@t3tools/client-runtime/state/thread-list";
 import { HostPressureDismissal } from "@t3tools/client-runtime/host-pressure-dismissals";
 import {
   PullRequestListControls,
@@ -277,10 +281,13 @@ const Preferences = Schema.Struct({
   issueSavedViews: Schema.Array(IssueSavedView),
   workingShelfEnabled: Schema.Boolean,
   boringSidebarEnabled: Schema.Boolean,
+  /** Set once the Labs page's unstable-features warning is accepted. */
+  labsWarningAccepted: Schema.Boolean,
   useLastProjectForNewThreads: Schema.Boolean,
   lastThreadProject: Schema.NullOr(ThreadProjectRef),
   navigationTabOrder: Schema.Array(NavigationTabSchema),
   hiddenNavigationTabs: Schema.Array(NavigationTabSchema),
+  threadSwipes: ThreadSwipePreferences,
   threadRowLayout: ThreadRowLayoutSchema,
   connectionTracesEnabled: Schema.Boolean,
   threadListWorkingShelfExpanded: Schema.Boolean,
@@ -300,6 +307,8 @@ const Preferences = Schema.Struct({
   dictationEnabled: Schema.Boolean,
   /** Whether iOS Live Activities / Android ongoing agent activity updates are enabled. */
   liveActivitiesEnabled: Schema.Boolean,
+  /** Push only approvals, questions and failures; finished turns stay quiet. */
+  notificationsOnlyWhenNeeded: Schema.Boolean,
   /** Whether haptic ticks play while assistant replies stream in. */
   streamingHapticsEnabled: Schema.Boolean,
   /** Scale attached images down to 2000px on the longest edge. */
@@ -335,10 +344,12 @@ export const DEFAULT_PREFERENCES: Preferences = {
   issueSavedViews: [],
   workingShelfEnabled: true,
   boringSidebarEnabled: false,
+  labsWarningAccepted: false,
   useLastProjectForNewThreads: true,
   lastThreadProject: null,
   navigationTabOrder: [],
   hiddenNavigationTabs: [],
+  threadSwipes: DEFAULT_THREAD_SWIPES,
   threadRowLayout: {},
   connectionTracesEnabled: true,
   threadListWorkingShelfExpanded: false,
@@ -352,6 +363,7 @@ export const DEFAULT_PREFERENCES: Preferences = {
   microphones: [],
   dictationEnabled: true,
   liveActivitiesEnabled: true,
+  notificationsOnlyWhenNeeded: false,
   streamingHapticsEnabled: false,
   resizeImageAttachments: true,
   usageLimitsShowUsed: false,
@@ -470,6 +482,11 @@ export function decodePreferences(raw: string | undefined): Preferences {
       record.boringSidebarEnabled,
       DEFAULT_PREFERENCES.boringSidebarEnabled,
     ),
+    labsWarningAccepted: fieldOr(
+      Schema.Boolean,
+      record.labsWarningAccepted,
+      DEFAULT_PREFERENCES.labsWarningAccepted,
+    ),
     useLastProjectForNewThreads: fieldOr(
       Schema.Boolean,
       record.useLastProjectForNewThreads,
@@ -482,6 +499,7 @@ export function decodePreferences(raw: string | undefined): Preferences {
     ),
     navigationTabOrder: decodeNavigationTabs(record.navigationTabOrder),
     hiddenNavigationTabs: decodeNavigationTabs(record.hiddenNavigationTabs),
+    threadSwipes: fieldOr(ThreadSwipePreferences, record.threadSwipes, DEFAULT_THREAD_SWIPES),
     threadRowLayout: decodeThreadRowLayout(record.threadRowLayout),
     connectionTracesEnabled: fieldOr(
       Schema.Boolean,
@@ -542,6 +560,11 @@ export function decodePreferences(raw: string | undefined): Preferences {
       Schema.Boolean,
       record.liveActivitiesEnabled,
       DEFAULT_PREFERENCES.liveActivitiesEnabled,
+    ),
+    notificationsOnlyWhenNeeded: fieldOr(
+      Schema.Boolean,
+      record.notificationsOnlyWhenNeeded,
+      DEFAULT_PREFERENCES.notificationsOnlyWhenNeeded,
     ),
     streamingHapticsEnabled: fieldOr(
       Schema.Boolean,
