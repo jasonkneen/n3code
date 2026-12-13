@@ -198,7 +198,9 @@ class DptyProcess implements PtyAdapter.PtyProcess {
   private readonly socket: NodeNet.Socket;
   private readonly dataListeners = new Set<(data: string) => void>();
   private readonly exitListeners = new Set<(event: PtyAdapter.PtyExitEvent) => void>();
+  private static readonly MAX_PENDING_OUTPUT_BYTES = 1024 * 1024;
   private pendingOutput: string[] = [];
+  private pendingOutputBytes = 0;
   private exitEvent: PtyAdapter.PtyExitEvent | undefined;
   private closed = false;
   private buf: Buffer;
@@ -225,7 +227,23 @@ class DptyProcess implements PtyAdapter.PtyProcess {
   private emitData(text: string): void {
     if (text.length === 0) return;
     if (this.dataListeners.size === 0) {
+      let bytes = Buffer.byteLength(text);
+      if (bytes > DptyProcess.MAX_PENDING_OUTPUT_BYTES) {
+        const encoded = Buffer.from(text);
+        let start = bytes - DptyProcess.MAX_PENDING_OUTPUT_BYTES;
+        while ((encoded[start]! & 0xc0) === 0x80) start++;
+        text = encoded.toString("utf8", start);
+        bytes -= start;
+      }
       this.pendingOutput.push(text);
+      this.pendingOutputBytes += bytes;
+      while (
+        this.pendingOutputBytes > DptyProcess.MAX_PENDING_OUTPUT_BYTES &&
+        this.pendingOutput.length > 1
+      ) {
+        const dropped = this.pendingOutput.shift()!;
+        this.pendingOutputBytes -= Buffer.byteLength(dropped);
+      }
       return;
     }
     for (const listener of this.dataListeners) listener(text);
@@ -235,20 +253,24 @@ class DptyProcess implements PtyAdapter.PtyProcess {
     if (this.exitEvent !== undefined) return;
     this.exitEvent = event;
     this.closed = true;
+    // A short-lived command can exit before onData receives its initial output.
+    this.buf = Buffer.alloc(0);
     for (const listener of this.exitListeners) listener(event);
     this.exitListeners.clear();
     this.dataListeners.clear();
   }
 
   private drain(): void {
-    while (this.buf.length >= 5) {
-      const len = this.buf.readUInt32BE(1);
-      if (this.buf.length < 5 + len) return;
-      const frameType = this.buf[0];
-      const payload = this.buf.subarray(5, 5 + len);
-      this.buf = Buffer.from(this.buf.subarray(5 + len));
+    let offset = 0;
+    while (this.buf.length - offset >= 5) {
+      const len = this.buf.readUInt32BE(offset + 1);
+      if (this.buf.length - offset < 5 + len) break;
+      const frameType = this.buf[offset];
+      const payload = this.buf.subarray(offset + 5, offset + 5 + len);
+      offset += 5 + len;
       if (frameType === S_DATA) {
         this.emitData(payload.toString("utf8"));
+        if (this.closed) return;
       } else if (frameType === S_EXIT) {
         const exitCode = payload.length >= 4 ? payload.readInt32BE(0) : 0;
         this.emitExit({ exitCode, signal: null });
@@ -256,6 +278,10 @@ class DptyProcess implements PtyAdapter.PtyProcess {
         void rpcCall("rm", { id: this.sessionId }).catch(() => undefined);
         return;
       }
+    }
+    if (offset > 0) {
+      this.buf =
+        offset === this.buf.length ? Buffer.alloc(0) : Buffer.from(this.buf.subarray(offset));
     }
   }
 
@@ -294,6 +320,7 @@ class DptyProcess implements PtyAdapter.PtyProcess {
     if (this.pendingOutput.length > 0) {
       const queued = this.pendingOutput;
       this.pendingOutput = [];
+      this.pendingOutputBytes = 0;
       for (const chunk of queued) callback(chunk);
     }
     return () => {
