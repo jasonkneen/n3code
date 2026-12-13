@@ -23,7 +23,7 @@ import {
 import {
   previewNavStatus,
   previewStateAtom,
-  previewThreadRefsAtom,
+  followPreviewThreads,
   setActivePreviewTab,
   type ThreadPreviewState,
 } from "../../previewStateStore";
@@ -491,15 +491,7 @@ export function startEnvironmentDeviceWatches(deps: {
  * in a background thread can open either.
  */
 export function startAgentOpenedPreviews(): () => void {
-  const followed = new Map<string, () => void>();
-  const followNewThreads = (refs: ReadonlyMap<string, ScopedThreadRef>) => {
-    for (const [threadKey, threadRef] of refs) {
-      if (!followed.has(threadKey)) followed.set(threadKey, followThread(threadKey, threadRef));
-    }
-  };
-  const stopIndex = appAtomRegistry.subscribe(previewThreadRefsAtom, followNewThreads, {
-    immediate: true,
-  });
+  const stopIndex = followPreviewThreads(followThread);
   const stopDeviceWatches = startEnvironmentDeviceWatches({
     registry: appAtomRegistry,
     connectedEnvironmentIdsAtom: environmentSummaries.connectedEnvironmentIdsAtom,
@@ -509,6 +501,5 @@ export function startAgentOpenedPreviews(): () => void {
   return () => {
     stopIndex();
     stopDeviceWatches();
-    for (const stop of followed.values()) stop();
   };
 }

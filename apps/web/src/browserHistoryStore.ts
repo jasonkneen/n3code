@@ -17,7 +17,7 @@ import { isWildcardHost } from "@t3tools/shared/hostClassification";
 import { normalizePreviewUrl } from "@t3tools/shared/preview";
 import {
   previewStateAtom,
-  previewThreadRefsAtom,
+  followPreviewThreads,
   readThreadPreviewState,
   type ThreadPreviewState,
 } from "~/previewStateStore";
@@ -690,30 +690,16 @@ function recordPreviewTitles(
 
 /** Records settled page titles for every thread with previews, for the life of the page. */
 export function startPreviewTitleRecording(): () => void {
-  const followed = new Map<string, () => void>();
-  const followNewThreads = (refs: ReadonlyMap<string, ScopedThreadRef>) => {
-    for (const [threadKey, threadRef] of refs) {
-      if (followed.has(threadKey)) continue;
-      const atom = previewStateAtom(threadKey);
-      let previousSessions = appAtomRegistry.get(atom).sessions;
-      followed.set(
-        threadKey,
-        appAtomRegistry.subscribe(atom, (next) => {
-          if (next.sessions === previousSessions) return;
-          const changedSince = previousSessions;
-          previousSessions = next.sessions;
-          recordPreviewTitles(threadRef, next, { changedSince });
-        }),
-      );
-    }
-  };
-  const stopIndex = appAtomRegistry.subscribe(previewThreadRefsAtom, followNewThreads, {
-    immediate: true,
+  return followPreviewThreads((threadKey, threadRef) => {
+    const atom = previewStateAtom(threadKey);
+    let previousSessions = appAtomRegistry.get(atom).sessions;
+    return appAtomRegistry.subscribe(atom, (next) => {
+      if (next.sessions === previousSessions) return;
+      const changedSince = previousSessions;
+      previousSessions = next.sessions;
+      recordPreviewTitles(threadRef, next, { changedSince });
+    });
   });
-  return () => {
-    stopIndex();
-    for (const stop of followed.values()) stop();
-  };
 }
 
 export function removeUrlForThread(ref: ScopedThreadRef, url: string): void {

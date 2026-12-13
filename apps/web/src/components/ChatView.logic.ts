@@ -477,7 +477,9 @@ export function peekRememberedThreadTimeline<T extends readonly unknown[]>(
   }
   if (entry.expiresAt <= Date.now()) {
     rememberedThreadTimelines.delete(threadKey);
-    rememberedThreadTimelineOrder = rememberedThreadTimelineOrder.filter((key) => key !== threadKey);
+    rememberedThreadTimelineOrder = rememberedThreadTimelineOrder.filter(
+      (key) => key !== threadKey,
+    );
     return null;
   }
   return entry.held.entries as T;

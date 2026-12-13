@@ -65,7 +65,6 @@ const emptyPreviewStateAtom = Atom.make<ThreadPreviewState>(EMPTY_THREAD_PREVIEW
 
 export const previewStateAtom = Atom.family((threadKey: string) =>
   Atom.make<ThreadPreviewState>(EMPTY_THREAD_PREVIEW_STATE).pipe(
-    Atom.keepAlive,
     Atom.withLabel(`preview:thread:${threadKey}`),
   ),
 );
@@ -96,9 +95,34 @@ const activePreviewSessionsAtom = Atom.make((get) => {
  * (rightPanelStore -> closedViewStore -> lib/utils -> composerDraftStore ->
  * previewStateStore is a cycle), so they subscribe through this index.
  */
-export const previewThreadRefsAtom = Atom.make<ReadonlyMap<string, ScopedThreadRef>>(
-  new Map(),
-).pipe(Atom.keepAlive, Atom.withLabel("preview:thread-refs"));
+type PreviewThread = { ref: ScopedThreadRef; release: () => void };
+const previewThreadRefsAtom = Atom.make<ReadonlyMap<string, PreviewThread>>(new Map()).pipe(
+  Atom.keepAlive,
+  Atom.withLabel("preview:thread-refs"),
+);
+
+export function followPreviewThreads(follow: (key: string, ref: ScopedThreadRef) => () => void) {
+  const followed = new Map<string, () => void>();
+  const stopIndex = appAtomRegistry.subscribe(
+    previewThreadRefsAtom,
+    (refs) => {
+      for (const [key, stop] of followed) {
+        if (!refs.has(key)) {
+          stop();
+          followed.delete(key);
+        }
+      }
+      for (const [key, { ref }] of refs) {
+        if (!followed.has(key)) followed.set(key, follow(key, ref));
+      }
+    },
+    { immediate: true },
+  );
+  return () => {
+    stopIndex();
+    for (const stop of followed.values()) stop();
+  };
+}
 
 function syncActivePreviewThread(threadKey: string, state: ThreadPreviewState): void {
   const active = Object.keys(state.sessions).length > 0;
@@ -116,11 +140,13 @@ function updateThreadPreviewState(
   update: (current: ThreadPreviewState) => ThreadPreviewState,
 ): void {
   const threadKey = scopedThreadKey(ref);
+  const atom = previewStateAtom(threadKey);
   // Indexed before the write so a new thread's subscribers see this change.
   appAtomRegistry.update(previewThreadRefsAtom, (refs) =>
-    refs.has(threadKey) ? refs : new Map(refs).set(threadKey, ref),
+    refs.has(threadKey)
+      ? refs
+      : new Map(refs).set(threadKey, { ref, release: appAtomRegistry.mount(atom) }),
   );
-  const atom = previewStateAtom(threadKey);
   let nextState = appAtomRegistry.get(atom);
   const changed = appAtomRegistry.modify(atom, (current) => {
     nextState = update(current);
@@ -568,8 +594,8 @@ export function isPreviewSupportedInRuntime(): boolean {
 /** Releases desktop-host pages as well as local session state. */
 export function clearThreadPreviewState(ref: ScopedThreadRef): void {
   const threadKey = scopedThreadKey(ref);
-  const refs = appAtomRegistry.get(previewThreadRefsAtom);
-  if (!refs.has(threadKey)) return;
+  const entry = appAtomRegistry.get(previewThreadRefsAtom).get(threadKey);
+  if (!entry) return;
   appAtomRegistry.set(previewStateAtom(threadKey), EMPTY_THREAD_PREVIEW_STATE);
   syncActivePreviewThread(threadKey, EMPTY_THREAD_PREVIEW_STATE);
   appAtomRegistry.update(previewThreadRefsAtom, (current) => {
@@ -578,11 +604,13 @@ export function clearThreadPreviewState(ref: ScopedThreadRef): void {
     next.delete(threadKey);
     return next;
   });
+  entry.release();
 }
 
 export function resetPreviewStateForTests(): void {
-  for (const threadKey of appAtomRegistry.get(previewThreadRefsAtom).keys()) {
+  for (const [threadKey, entry] of appAtomRegistry.get(previewThreadRefsAtom)) {
     appAtomRegistry.set(previewStateAtom(threadKey), EMPTY_THREAD_PREVIEW_STATE);
+    entry.release();
   }
   appAtomRegistry.set(previewThreadRefsAtom, new Map());
   appAtomRegistry.set(activePreviewThreadKeysAtom, { keys: new Set<string>() });

@@ -13,6 +13,8 @@ import {
   applyPreviewServerEvent as applyPreviewServerEventImpl,
   applyPreviewServerSnapshot,
   beginPreviewSessionClose,
+  clearThreadPreviewState,
+  followPreviewThreads,
   previewStateAtom,
   readThreadPreviewState,
   reconcilePreviewServerSessions,
@@ -57,6 +59,29 @@ beforeEach(() => {
 });
 
 describe("previewStateStore (single-tab)", () => {
+  it("releases preview followers on delete and follows a reopened thread once", () => {
+    let started = 0;
+    let stopped = 0;
+    const stop = followPreviewThreads(() => {
+      started++;
+      return () => {
+        stopped++;
+      };
+    });
+    try {
+      applyPreviewServerSnapshot(ref, makeSnapshot());
+      clearThreadPreviewState(ref);
+      clearThreadPreviewState(ref);
+      expect(stopped).toBe(1);
+      expect(readThreadPreviewState(ref).sessions).toEqual({});
+      applyPreviewServerSnapshot(ref, makeSnapshot());
+      expect(started).toBe(2);
+    } finally {
+      stop();
+    }
+    expect(stopped).toBe(2);
+  });
+
   it("resized event updates tab viewport without changing the active tab", () => {
     const active = makeSnapshot({ tabId: "tab_a" });
     const background = makeSnapshot({ tabId: "tab_b" });
