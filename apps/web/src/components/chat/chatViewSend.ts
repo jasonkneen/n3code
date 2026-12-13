@@ -208,6 +208,8 @@ export async function rewindToMessage(input: {
   | { readonly error: null; readonly prompt: string }
 > {
   const { message, environmentId, draftTarget } = input;
+  const images: ComposerImageAttachment[] = [];
+  let handedToStore = false;
   try {
     if (input.composerHasPendingAttachments) {
       throw new Error(m(msg("Wait for attachments to finish preparing before rewinding.")));
@@ -266,7 +268,6 @@ export async function rewindToMessage(input: {
         ),
       });
     }
-    const images: ComposerImageAttachment[] = [];
     const restoredFiles: ComposerFileAttachment[] = [];
     const chipsByAttachmentId = new Map<string, string>();
     files.forEach((file, index) => {
@@ -371,9 +372,13 @@ export async function rewindToMessage(input: {
       }
     }
     store.addImages(draftTarget, images, { allowDuplicates: true });
+    handedToStore = true;
     store.addFiles(draftTarget, restoredFiles, { allowDuplicates: true });
     return { error: null, prompt: nextPrompt };
   } catch (error) {
+    if (!handedToStore) {
+      for (const image of images) URL.revokeObjectURL(image.previewUrl);
+    }
     return {
       error: error instanceof Error ? error.message : m(msg("Failed to revert thread state.")),
     };
