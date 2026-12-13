@@ -38,6 +38,8 @@ NodeChildProcess.execFileSync(
     "-framework",
     "QuartzCore",
     "-framework",
+    "ImageIO",
+    "-framework",
     "Security",
     "-lc++",
     "-lm",

@@ -69,6 +69,10 @@ static NSString *firstExistingDir(NSArray<NSString *> *candidates) {
 }
 
 int main(int argc, char **argv) {
+  node_start_fn start_fn = NULL;
+  BOOL nodePassthrough = NO;
+  char *serverEntryDup = NULL;
+
   @autoreleasepool {
     srvcore_set_panic_sink(srv_panic_sink, NULL);
     srvcore_init();
@@ -176,7 +180,7 @@ int main(int argc, char **argv) {
       return 1;
     }
 
-    BOOL nodePassthrough = [action isEqualToString:@"node_passthrough"];
+    nodePassthrough = [action isEqualToString:@"node_passthrough"];
     if (!nodePassthrough && argc > 1 && argv[1][0] != '-') {
       NSString *firstArg = [NSString stringWithUTF8String:argv[1]];
       BOOL isDir = NO;
@@ -191,30 +195,40 @@ int main(int argc, char **argv) {
       return 1;
     }
 
-    node_start_fn start_fn = (node_start_fn)dlsym(handle, "_ZN4node5StartEiPPc");
+    start_fn = (node_start_fn)dlsym(handle, "_ZN4node5StartEiPPc");
     if (!start_fn) {
       fprintf(stderr, "[n3-server] dlsym(_ZN4node5StartEiPPc) failed: %s\n", dlerror());
       return 1;
     }
 
-    if (nodePassthrough) {
-      return start_fn(argc, argv);
+    if (!nodePassthrough) {
+      NSString *serverEntry = firstExistingFile(plan[@"serverEntryCandidates"]);
+      if (!serverEntry) {
+        fprintf(stderr, "[n3-server] could not locate server bin.mjs (set N3_SERVER_ENTRY or bundle in Contents/Resources/server/)\n");
+        return 1;
+      }
+      serverEntryDup = strdup([serverEntry UTF8String]);
+      if (!serverEntryDup) return 1;
     }
-
-    NSString *serverEntry = firstExistingFile(plan[@"serverEntryCandidates"]);
-    if (!serverEntry) {
-      fprintf(stderr, "[n3-server] could not locate server bin.mjs (set N3_SERVER_ENTRY or bundle in Contents/Resources/server/)\n");
-      return 1;
-    }
-
-    int nargc = argc + 1;
-    char **nargv = (char **)calloc((size_t)nargc + 1, sizeof(char *));
-    if (!nargv) return 1;
-    nargv[0] = argv[0];
-    nargv[1] = strdup([serverEntry UTF8String]);
-    for (int i = 1; i < argc; i++) {
-      nargv[i + 1] = argv[i];
-    }
-    return start_fn(nargc, nargv);
   }
+
+  if (nodePassthrough) {
+    return start_fn(argc, argv);
+  }
+
+  int nargc = argc + 1;
+  char **nargv = (char **)calloc((size_t)nargc + 1, sizeof(char *));
+  if (!nargv) {
+    free(serverEntryDup);
+    return 1;
+  }
+  nargv[0] = argv[0];
+  nargv[1] = serverEntryDup;
+  for (int i = 1; i < argc; i++) {
+    nargv[i + 1] = argv[i];
+  }
+  int exitCode = start_fn(nargc, nargv);
+  free(serverEntryDup);
+  free(nargv);
+  return exitCode;
 }
