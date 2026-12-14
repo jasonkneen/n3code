@@ -15,7 +15,7 @@ const desktopPkg = JSON.parse(
 const appVersion =
   typeof desktopPkg.version === "string" && desktopPkg.version.trim().length > 0
     ? desktopPkg.version.trim()
-    : "0.1.16-nightly.20261212.6098";
+    : "0.1.16-nightly.20261214.6099";
 const repoRoot = NodePath.resolve(desktopDir, "../..");
 const distDir = NodePath.resolve(desktopDir, "dist");
 const binPath = NodePath.resolve(distDir, "t3-desktop");
